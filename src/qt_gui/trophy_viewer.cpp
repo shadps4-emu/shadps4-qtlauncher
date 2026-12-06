@@ -389,8 +389,7 @@ void TrophyViewer::PopulateTrophyWidget(QString title, QString user) {
 
     int index = 0;
     for (const auto& npCommId : npCommIds) {
-        auto trophyFilesPath =
-            Common::FS::GetUserPath(Common::FS::PathType::UserDir) / "trophy" / npCommId;
+        auto trophyFilesPath = Common::FS::GetUserPath(Common::FS::PathType::TrophyDir) / npCommId;
         QString trophyDirQt;
         Common::FS::PathToQString(trophyDirQt, trophyFilesPath);
 
@@ -407,7 +406,7 @@ void TrophyViewer::PopulateTrophyWidget(QString title, QString user) {
         index++;
 
         const std::string filename = npCommId + ".xml";
-        std::string userId = FormatUidHex(1000);
+        std::string userId = FormatUidHex(USER_ID_MIN);
         for (const auto& User : UserSettings.GetUserManager().GetAllUsers()) {
             if (User.user_name == user) {
                 userId = FormatUidHex(User.user_id);
@@ -511,7 +510,7 @@ void TrophyViewer::PopulateTrophyWidget(QString title, QString user) {
         }
 
         std::filesystem::path path = GetTrophyXmlPath(
-            Common::FS::GetUserPath(Common::FS::PathType::UserDir) / "trophy" / npCommId / "Xml",
+            Common::FS::GetUserPath(Common::FS::PathType::TrophyDir) / npCommId / "Xml",
             EmulatorSettings.GetConsoleLanguage());
         QString xmlPath;
         Common::FS::PathToQString(xmlPath, path);

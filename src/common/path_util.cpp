@@ -142,14 +142,17 @@ static auto UserPaths = [] {
         paths.insert_or_assign(shad_path, new_path);
     };
 
+    const auto user_partition_dir = user_dir / USER_PARTITION_DIR;
+
     create_path(PathType::UserDir, user_dir);
+    create_path(PathType::UserPartitionDir, user_partition_dir);
     create_path(PathType::LogDir, user_dir / LOG_DIR);
     create_path(PathType::ScreenshotsDir, user_dir / SCREENSHOTS_DIR);
     create_path(PathType::ShaderDir, user_dir / SHADER_DIR);
-    create_path(PathType::GameDataDir, user_dir / GAMEDATA_DIR);
-    create_path(PathType::TempDataDir, user_dir / TEMPDATA_DIR);
+    create_path(PathType::GameDataDir, user_partition_dir / GAMEDATA_DIR);
+    create_path(PathType::TempDataDir, user_partition_dir / TEMPDATA_DIR);
     create_path(PathType::SysModuleDir, user_dir / SYSMODULES_DIR);
-    create_path(PathType::DownloadDir, user_dir / DOWNLOAD_DIR);
+    create_path(PathType::DownloadDir, user_partition_dir / DOWNLOAD_DIR);
     create_path(PathType::CapturesDir, user_dir / CAPTURES_DIR);
     create_path(PathType::CheatsDir, user_dir / CHEATS_DIR);
     create_path(PathType::PatchesDir, user_dir / PATCHES_DIR);
@@ -158,8 +161,9 @@ static auto UserPaths = [] {
     create_path(PathType::CustomConfigs, user_dir / CUSTOM_CONFIGS);
     create_path(PathType::CacheDir, user_dir / CACHE_DIR);
     create_path(PathType::FontsDir, user_dir / FONTS_DIR);
-    create_path(PathType::HomeDir, user_dir / HOME_DIR);
-    create_path(PathType::TrophyDir, user_dir / TROPHY_DIR);
+    create_path(PathType::HomeDir, user_partition_dir / HOME_DIR);
+    create_path(PathType::TrophyDir, user_partition_dir / TROPHY_DIR / "conf");
+    create_path(PathType::LicensesDir, user_partition_dir / LICENSES_DIR);
 
     create_path(PathType::LauncherDir, launcher_dir);
     create_path(PathType::LauncherMetaData, launcher_dir / METADATA_DIR);

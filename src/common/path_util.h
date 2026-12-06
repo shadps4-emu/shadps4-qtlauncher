@@ -13,6 +13,7 @@ namespace Common::FS {
 
 enum class PathType {
     UserDir,          // Where shadPS4 stores its data.
+    UserPartitionDir, // Guest /user partition root inside UserDir.
     LogDir,           // Where log files are stored.
     ScreenshotsDir,   // Where screenshots are stored.
     ShaderDir,        // Where shaders are stored.
@@ -33,9 +34,11 @@ enum class PathType {
     FontsDir,         // Where dumped system fonts are stored.
     TrophyDir,        // Where general trophy metadata is stored.
     HomeDir,          // PS4 home directory
+    LicensesDir,      // Where license files are stored.
 };
 
 constexpr auto PORTABLE_DIR = "user";
+constexpr auto USER_PARTITION_DIR = "user";
 constexpr auto PORTABLE_LAUNCHER_DIR = "launcher";
 
 // Sub-directories contained within a user data directory
@@ -57,6 +60,7 @@ constexpr auto CACHE_DIR = "cache";
 constexpr auto FONTS_DIR = "fonts";
 constexpr auto HOME_DIR = "home";
 constexpr auto TROPHY_DIR = "trophy";
+constexpr auto LICENSES_DIR = "license";
 
 // Filenames
 constexpr auto LOG_FILE = "shad_log.txt";
