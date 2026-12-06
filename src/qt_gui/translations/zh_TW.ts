@@ -3182,11 +3182,11 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Enable Shader Patches</source>
-      <translation type="unfinished">Enable Shader Patches</translation>
+      <translation>啟用著色器修補</translation>
     </message>
     <message>
       <source>Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</source>
-      <translation type="unfinished">Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</translation>
+      <translation>啟用著色器修補:\n從使用者資料夾的 shader/patch 資料夾中載入著色器程式碼 (.spv) 代替翻譯過的程式碼。有些遊戲程式碼需要這功能。</translation>
     </message>
   </context>
   <context>
