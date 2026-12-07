@@ -1433,7 +1433,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Executa sense correccions</translation>
     </message>
   </context>
   <context>
@@ -3202,35 +3202,35 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Mode de visualització:\nEn finestra: Executa el joc en una finestra de mida ajustable.\nPantalla completa: Pantalla completa exclusiva amb el mode de vídeo actual de la pantalla.\nPantalla completa (sense vores): Finestra a pantalla completa sense vores, amb la resolució de l'escriptori.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Configuració de FSR:\nL'FSR escala la imatge del joc a la mida de la finestra, i l'RCAS n'enfoca el resultat.\nNomés tenen efecte quan la finestra és més gran que la resolució del joc.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Habilita FSR: \nEscala la imatge del joc a la mida de la finestra mitjançant FidelityFX Super Resolution. \nAquesta opció s'omet si la resolució del joc ja és tan gran com la finestra.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Activa RCAS (suavitzat):\nSuavitza la imatge després de l'escalat FSR.\nNomés s'aplica si FSR està habilitat i actiu.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Atenuació RCAS:\nControla la intensitat amb què RCAS aplica l'enfocament, de 0 a 3. El 0 correspon a l'enfocament màxim, i cada increment d'1 unitat redueix la nitidesa a la meitat.\nEl valor predeterminat és 0,25.</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Motor d'àudio:\nTria la biblioteca utilitzada per reproduir l'àudio del joc: SDL o OpenAL.\nLes llistes de dispositius d'àudio canvien segons el motor seleccionat.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Dispositiu d'àudio (general):\nEl dispositiu que reprodueix el so principal del joc.\nEl dispositu per defecte fa servir el dispositiu per defecte del sistema.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Dispositiu d'àudio (altaveu del DS4): \nEl dispositiu utilitzat per a l'àudio que el joc envia a l'altaveu del comandament. \nSi es tracta del mateix dispositiu que el general, aquest àudio es barreja amb l'àudio principal.</translation>
     </message>
   </context>
   <context>
