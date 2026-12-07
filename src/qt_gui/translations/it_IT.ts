@@ -1433,7 +1433,7 @@ Questo gioco ha una cartella di aggiornamento/patch separata. Solo il gioco di b
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Avvia senza patch</translation>
     </message>
   </context>
   <context>
@@ -3202,27 +3202,27 @@ Cartelle elaborate: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Modalità di visualizzazione:\nFinestra: Esegue il gioco in una finestra ridimensionabile.\nSchermo intero: Schermo Intero Esclusivo con la modalità video principale del monitor.\nSchermo intero (senza bordi): Finestra a schermo intero senza bordi alla risoluzione del desktop.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Impostazioni FSR:\nFSR aggiorna l'immagine di gioco alle dimensioni della finestra e RCAS affila il risultato.\nHa effetto solo mentre la finestra è più grande della risoluzione del gioco.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Abilita FSR:\nAggiorna l'immagine di gioco alla dimensione della finestra con FidelityFX Super Resolution.\nViene saltato quando la risoluzione del gioco è già grande come la finestra.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Abilita RCAS (affilatura):\nAffina l'immagine dopo l'upscaling FSR.\nSi applica solo quando FSR è abilitato e attivo.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Attenuazione RCAS:\nControlla l'intensità RCAS, da 0 a 3. 0 è il più nitido e ogni +1 dimezza la nitidezza.\nIl valore predefinito è 0.25.</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Backend audio:\nSceglie la libreria utilizzata per riprodurre audio di gioco, SDL o OpenAL.\nGli elenchi dei dispositivi audio cambiano con il backend.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
