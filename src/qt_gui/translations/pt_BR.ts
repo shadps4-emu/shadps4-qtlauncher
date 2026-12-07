@@ -1431,7 +1431,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Iniciar sem patches</translation>
     </message>
   </context>
   <context>
@@ -3220,15 +3220,15 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Backend de Áudio:\nDefine a biblioteca utilizada para reproduzir o áudio do jogo: SDL ou OpenAL.\nA lista de dispositivos de áudio varia de acordo com o backend selecionado.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Dispositivo de Áudio (geral):\nO dispositivo no qual o áudio principal do jogo é reproduzido.\nO Dispositivo Padrão utiliza a configuração padrão do sistema.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Dispositivo de Áudio (alto-falante do DS4):\nO dispositivo usado para o áudio que o jogo envia ao alto-falante do controle.\nSe for o mesmo dispositivo utilizado para o áudio geral, esse áudio é mesclado ao áudio principal.</translation>
     </message>
   </context>
   <context>
