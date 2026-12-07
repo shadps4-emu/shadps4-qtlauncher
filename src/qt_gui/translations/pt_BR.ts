@@ -3200,23 +3200,24 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Modo de Exibição:\nEm janela: Executa o jogo em uma janela com tamanho ajustável.\nTela Cheia: Tela cheia exclusiva, utilizando o modo de vídeo atual do monitor.\nTela Cheia (Sem Bordas): Janela em tela cheia sem bordas na resolução da área de trabalho.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Configurações do FSR:\nO FSR redimensiona a imagem do jogo para o tamanho da janela e o RCAS aplica nitidez ao resultado.\nEsses recursos só surtem efeito quando a janela é maior do que a resolução do jogo.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Habilitar FSR:\nAmplia a imagem do jogo para o tamanho da janela usando o FidelityFX Super Resolution.\nEssa etapa é ignorada quando a resolução do jogo já é igual ao tamanho da janela.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Habilitar RCAS (nitidez):\nAplica nitidez à imagem após o aumento de resolução via FSR.\nSó funciona enquanto o FSR estiver habilitado e ativo.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Atenuação do RCAS:\nControla a intensidade com que o RCAS aplica nitidez, em uma escala de 0 a 3. O valor 0 proporciona a nitidez máxima e cada incremento de +1 reduz a nitidez pela metade.\nO valor padrão é 0,25.
+</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
