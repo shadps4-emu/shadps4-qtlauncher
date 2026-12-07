@@ -1431,6 +1431,10 @@ This game has a separate update/patch folder. Only the base game will be archive
       <source>This game has no save path to open!</source>
       <translation type="unfinished">This game has no save path to open!</translation>
     </message>
+    <message>
+      <source>Launch without patches</source>
+      <translation type="unfinished">Launch without patches</translation>
+    </message>
   </context>
   <context>
     <name>HelpDialog</name>
@@ -3196,6 +3200,38 @@ Zgjidh cilën skedë do të hapet; parazgjedhja është General.</translation>
     <message>
       <source>Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</source>
       <translation type="unfinished">Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</translation>
+    </message>
+    <message>
+      <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
+      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+    </message>
+    <message>
+      <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
+      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+    </message>
+    <message>
+      <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
+      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+    </message>
+    <message>
+      <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
+      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+    </message>
+    <message>
+      <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
+      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+    </message>
+    <message>
+      <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
+      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+    </message>
+    <message>
+      <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
+      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+    </message>
+    <message>
+      <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
+      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
     </message>
   </context>
   <context>
