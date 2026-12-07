@@ -1820,15 +1820,15 @@ Acest joc are un dosar separat pentru actualizare/patch. Va fi arhivat doar jocu
     <name>LogFileViewer</name>
     <message>
       <source>Auto-scroll</source>
-      <translation type="unfinished">Auto-scroll</translation>
+      <translation>Derulare automată</translation>
     </message>
     <message>
       <source>Open Log File</source>
-      <translation type="unfinished">Open Log File</translation>
+      <translation>Deschide fișierul jurnal</translation>
     </message>
     <message>
       <source>Could not open the log file.</source>
-      <translation type="unfinished">Could not open the log file.</translation>
+      <translation>Fișierul jurnal nu a putut fi deschis.</translation>
     </message>
   </context>
   <context>
@@ -2235,7 +2235,7 @@ Dosare procesate: %1</translation>
     </message>
     <message>
       <source> [line truncated; see log file]</source>
-      <translation type="unfinished"> [line truncated; see log file]</translation>
+      <translation> [linie trunchiată; consultă fișierul jurnal]</translation>
     </message>
   </context>
   <context>
@@ -3190,11 +3190,11 @@ Dosare procesate: %1</translation>
     </message>
     <message>
       <source>Enable Shader Patches</source>
-      <translation type="unfinished">Enable Shader Patches</translation>
+      <translation>Activează patch-urile pentru shadere</translation>
     </message>
     <message>
       <source>Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</source>
-      <translation type="unfinished">Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</translation>
+      <translation>Activează patch-urile pentru shadere:\nÎncarcă shadere de înlocuire (.spv) din dosarul shader/patch din directorul utilizatorului în locul shaderelor traduse. Unele patch-uri pentru jocuri necesită acest lucru.</translation>
     </message>
   </context>
   <context>
