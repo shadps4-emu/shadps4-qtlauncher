@@ -3226,11 +3226,11 @@ Cartelle elaborate: %1</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Dispositivo audio (generale):\nIl dispositivo tramite il quale viene riprodotto l'audio di gioco.\nDispositivo predefinito utilizza il sistema predefinito.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Dispositivo audio (altoparlante DS4):\nIl dispositivo utilizzato per l'audio il gioco invia all'altoparlante del controller.\nSe è lo stesso dispositivo di quello generale, l'audio viene miscelato con l'audio principale.</translation>
     </message>
   </context>
   <context>
