@@ -276,6 +276,7 @@ void SteamShortcut::relaunchSteam(const QString& steamPath) {
 
 // Produces a short display name from a VersionManager version name:
 //   "Pre-release (Nightly)" → "nightly"
+//   "Canary"               → "canary"
 //   "v.0.16.0"             → "0.16"   (trailing ".0" patch stripped)
 //   "v.0.16.1"             → "0.16.1" (non-zero patch kept)
 //   anything else          → as-is
@@ -284,6 +285,8 @@ static QString friendlyVersionName(const std::string& rawName) {
     if (n.contains("nightly", Qt::CaseInsensitive) ||
         n.contains("pre-release", Qt::CaseInsensitive))
         return "nightly";
+    if (n.compare("canary", Qt::CaseInsensitive) == 0)
+        return "canary";
     // strip leading "v." or "v"
     if (n.startsWith("v.", Qt::CaseInsensitive))
         n = n.mid(2);
@@ -334,7 +337,7 @@ void SteamShortcut::requestAddToSteam(const GameInfo& selectedInfo, QString emuP
         for (const auto& v : VersionManager::GetVersionList({})) {
             if (QString::fromStdString(v.path) == emuPath) {
                 // Custom versions use exactly the name the user chose at drop-in time.
-                // Release and Nightly names are formatted for brevity.
+                // Release, Nightly and Canary names are formatted for brevity.
                 if (v.type == VersionManager::VersionType::Custom)
                     versionLabel = QString::fromStdString(v.name);
                 else

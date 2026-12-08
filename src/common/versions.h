@@ -15,6 +15,7 @@ enum VersionType {
     Release = 0,
     Nightly = 1,
     Custom = 2,
+    Canary = 3,
 };
 
 struct Version {
