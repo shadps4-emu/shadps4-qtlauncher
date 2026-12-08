@@ -998,6 +998,10 @@ int SettingsDialog::exec() {
     return QDialog::exec();
 }
 
+void SettingsDialog::OpenPathsTab() {
+    ui->tabWidgetSettings->setCurrentWidget(ui->pathsTab);
+}
+
 SettingsDialog::~SettingsDialog() {
     EmulatorSettings.Load();
 }
