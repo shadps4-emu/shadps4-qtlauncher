@@ -859,6 +859,13 @@ Please enter your keys and save them.</source>
     </message>
 </context>
 <context>
+    <name>GameGridFrame</name>
+    <message>
+        <source>Compatibility</source>
+        <translation type="unfinished">Compatibility</translation>
+    </message>
+</context>
+<context>
     <name>GameInfoClass</name>
     <message>
         <source>Loading game list, please wait :3</source>
@@ -2192,6 +2199,10 @@ Folders processed: %1</source>
         <source>Update files.json (Patches)</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Show Serial in Grid View</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QObject</name>
@@ -2213,6 +2224,18 @@ Folders processed: %1</source>
     </message>
     <message>
         <source> [line truncated; see log file]</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>English and console language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 languages selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text Input Languages</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3206,6 +3229,56 @@ Folders processed: %1</source>
         <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Text Input (IME)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Direct Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>English and console language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PS4 IME Dictionaries Path</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use English and the console language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select the IME dictionary folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Direct Input:
+Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text Input Languages:
+Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ShortcutDialog</name>
@@ -3448,6 +3521,18 @@ Folders processed: %1</source>
     </message>
     <message>
         <source>Shad&amp;Net Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text Input Languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use default input languages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text Input Languages - %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
