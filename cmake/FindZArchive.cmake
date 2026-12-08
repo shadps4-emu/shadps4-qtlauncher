@@ -3,10 +3,12 @@
 
 find_package(PkgConfig QUIET)
 pkg_search_module(ZARCHIVE QUIET IMPORTED_TARGET zarchive)
+# The archive packer compresses blocks with zstd directly.
+pkg_search_module(ZSTD QUIET IMPORTED_TARGET libzstd)
 
 include(FindPackageHandleStandardArgs)
 find_package_handle_standard_args(ZArchive
-    REQUIRED_VARS ZARCHIVE_LINK_LIBRARIES
+    REQUIRED_VARS ZARCHIVE_LINK_LIBRARIES ZSTD_LINK_LIBRARIES
     VERSION_VAR ZARCHIVE_VERSION
 )
 
