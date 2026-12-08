@@ -25,6 +25,7 @@
 #include "crypto_key_dialog.h"
 #include "dimensions_dialog.h"
 #include "game_install_dialog.h"
+#include "host_overrides_dialog.h"
 #include "hotkeys.h"
 #include "infinity_dialog.h"
 #include "input/input.h"
@@ -676,6 +677,11 @@ void MainWindow::CreateConnects() {
     connect(ui->userManager, &QAction::triggered, this, [this]() {
         auto userDialog = new UserManagerDialog(this);
         userDialog->exec();
+    });
+
+    connect(ui->hostOverridesAct, &QAction::triggered, this, [this]() {
+        HostOverridesDialog dlg(this);
+        dlg.exec();
     });
 
     connect(ui->keyManager, &QAction::triggered, this, [this]() {

@@ -3,6 +3,7 @@
 
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QPointer>
 
 #include "gui_context_menus.h"
 
@@ -22,6 +23,7 @@
 #include "create_shortcut.h"
 #include "game_info.h"
 #include "gui_settings.h"
+#include "host_overrides_dialog.h"
 #include "settings_dialog.h"
 #include "trophy_viewer.h"
 
@@ -264,6 +266,16 @@ int GuiContextMenus::RequestGameMenu(const QPoint& pos, QVector<GameInfo>& m_gam
     menu.addAction(&openCheats);
     menu.addAction(&openTrophyViewer);
     menu.addAction(&openSfoViewer);
+
+    QMenu* hostOverridesMenu = nullptr;
+    QAction* hostOverridesEdit = nullptr;
+    QAction* hostOverridesDownload = nullptr;
+    if (HostOverridesDialog::IsValidTitleId(serialStr)) {
+        hostOverridesMenu = new QMenu(tr("Network &Host Overrides"), widget);
+        hostOverridesEdit = hostOverridesMenu->addAction(tr("&Edit..."));
+        hostOverridesDownload = hostOverridesMenu->addAction(tr("&Download from shad-net"));
+        menu.addMenu(hostOverridesMenu);
+    }
 
     // "Copy" submenu.
     QMenu* copyMenu = new QMenu(tr("Copy info..."), widget);
@@ -736,6 +748,39 @@ int GuiContextMenus::RequestGameMenu(const QPoint& pos, QVector<GameInfo>& m_gam
         cheatsPatches->show();
         connect(widget->parent(), &QWidget::destroyed, cheatsPatches,
                 [cheatsPatches]() { cheatsPatches->deleteLater(); });
+    }
+
+    if (hostOverridesEdit && selected == hostOverridesEdit) {
+        HostOverridesDialog dlg(serialStr, QString::fromStdString(m_games[itemID].name), widget);
+        dlg.exec();
+    }
+
+    if (hostOverridesDownload && selected == hostOverridesDownload) {
+        const bool has_user_file = HostOverridesDialog::HasUserWrittenFile(serialStr);
+        const bool confirmed =
+            !has_user_file ||
+            QMessageBox::question(
+                widget, tr("Replace local overrides?"),
+                tr("%1 has host overrides you edited yourself. Replace them with the "
+                   "version published on shad-net?")
+                    .arg(serialStr)) == QMessageBox::Yes;
+        if (confirmed) {
+            QPointer<QWidget> guard(widget);
+            HostOverridesDialog::DownloadForTitle(
+                serialStr, this,
+                [guard](const HostOverridesDownloadResult& result) {
+                    if (!guard) {
+                        return;
+                    }
+                    if (result.status == HostOverridesDownloadResult::Status::Failed) {
+                        QMessageBox::warning(guard, tr("Download failed"), result.message);
+                    } else {
+                        QMessageBox::information(guard, tr("Network Host Overrides"),
+                                                 result.message);
+                    }
+                },
+                has_user_file);
+        }
     }
 
     if (selected == &openTrophyViewer) {
