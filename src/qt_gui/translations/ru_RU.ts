@@ -3261,51 +3261,51 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Вводите текст прямо с клавиатуры ПК. В играх ввод с внешней клавиатуры может быть отключен.</translation>
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>Прямой ввод</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Английский язык и язык консоли</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>Выбрать язык...</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+      <translation>Путь к словарям PS4 IME</translation>
     </message>
     <message>
       <source>Use English and the console language</source>
-      <translation type="unfinished">Use English and the console language</translation>
+      <translation>Использовать английский и язык консоли</translation>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation type="unfinished">Select the IME dictionary folder</translation>
+      <translation>Выберите папку словаря IME</translation>
     </message>
     <message>
       <source>Direct Input:
 Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Direct Input:
-Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Прямой ввод:
+Вводите текст непосредственно с помощью клавиатуры ПК. В играх возможность использования внешней клавиатуры может быть отключена.</translation>
     </message>
     <message>
       <source>Text Input Languages:
 Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
-      <translation type="unfinished">Text Input Languages:
-Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+      <translation>Языки ввода текста:
+Выберите клавиатуры, доступные для ввода текста. Игры могут ограничивать использование этих языков или запрашивать другой набор.</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+      <translation>Путь к словарям IME на PS4:\nПапка, содержащая словари IME для консоли. Выберите `preinst/priv/ime/dic` из дампа вашей консоли.</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>Обзор:\nВыберите папку, которая будет использоваться в качестве пути к словарям IME.</translation>
     </message>
   </context>
   <context>
@@ -3553,15 +3553,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>Языки ввода текста...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>Использовать языки ввода по умолчанию</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>Языки ввода текста - %1</translation>
     </message>
   </context>
   <context>
