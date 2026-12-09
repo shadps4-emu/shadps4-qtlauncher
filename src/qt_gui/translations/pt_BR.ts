@@ -869,7 +869,7 @@ Por favor, digite suas chaves e salve-as.</translation>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Compatibilidade</translation>
     </message>
   </context>
   <context>
@@ -2225,7 +2225,7 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>Mostrar Série na Visualização em Grade</translation>
     </message>
   </context>
   <context>
@@ -2252,15 +2252,15 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Inglês e idioma do console</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>%1 idiomas selecionados</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>Idiomas de Entrada de Texto</translation>
     </message>
   </context>
   <context>
@@ -3256,55 +3256,55 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Text Input (IME)</source>
-      <translation type="unfinished">Text Input (IME)</translation>
+      <translation>Entrada de Texto (IME)</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Digita diretamente usando um teclado de PC. Jogos podem desativar a entrada via teclado externo.</translation>
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>Entrada Direta</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Inglês e idioma do console</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>Selecionar idiomas...</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+      <translation>Caminho de Dicionários IME do PS4</translation>
     </message>
     <message>
       <source>Use English and the console language</source>
-      <translation type="unfinished">Use English and the console language</translation>
+      <translation>Utilizar Inglês e o idioma do console</translation>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation type="unfinished">Select the IME dictionary folder</translation>
+      <translation>Selecionar a pasta de dicionário IME</translation>
     </message>
     <message>
       <source>Direct Input:
 Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Direct Input:
-Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Entrada Direta:
+Digita diretamente usando um teclado de PC. Os jogos podem desativar a entrada via teclado externo.</translation>
     </message>
     <message>
       <source>Text Input Languages:
 Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
-      <translation type="unfinished">Text Input Languages:
-Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+      <translation>Idiomas de Entrada de Texto:
+Selecione os teclados disponíveis para a inserção de texto. Os jogos podem restringir esses idiomas ou solicitar um conjunto diferente.</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+      <translation>Caminho de Dicionários IME do PS4:\nA pasta que contém os dicionários IME do console. Selecione preinst/priv/ime/dic a partir do despejo do seu console.</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>Procurar:\nBusca uma pasta para definir como caminho de dicionários IME.</translation>
     </message>
   </context>
   <context>
@@ -3552,15 +3552,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>Idiomas de Entrada de Texto...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>Utilizar idiomas da entrada padrão</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>Idiomas de Entrada de Texto - %1</translation>
     </message>
   </context>
   <context>
