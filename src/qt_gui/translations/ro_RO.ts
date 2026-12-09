@@ -869,7 +869,7 @@ Introduceți cheile și salvați-le.</translation>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Compatibilitate</translation>
     </message>
   </context>
   <context>
@@ -1440,7 +1440,7 @@ Acest joc are un dosar separat pentru actualizare/patch. Va fi arhivat doar jocu
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Pornește fără patch-uri</translation>
     </message>
   </context>
   <context>
@@ -2227,7 +2227,7 @@ Dosare procesate: %1</translation>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>Afișează seria în vizualizarea grilă</translation>
     </message>
   </context>
   <context>
@@ -2254,15 +2254,15 @@ Dosare procesate: %1</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Engleză și limba consolei</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>Limbi selectate: %1</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>Limbi pentru introducerea textului</translation>
     </message>
   </context>
   <context>
@@ -3225,87 +3225,87 @@ Dosare procesate: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Mod de afișare:\nÎn fereastră: Rulează jocul într-o fereastră redimensionabilă.\nEcran complet: Mod exclusiv pe ecran complet, la modul video curent al ecranului.\nEcran complet fără margini: Fereastră pe ecran complet fără margini, la rezoluția desktopului.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Setări FSR:\nFSR scalează imaginea jocului la dimensiunea ferestrei, iar RCAS accentuează claritatea rezultatului.\nAcestea au efect numai când fereastra este mai mare decât rezoluția jocului.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Activează FSR:\nScalează imaginea jocului la dimensiunea ferestrei cu FidelityFX Super Resolution.\nScalarea este omisă dacă rezoluția jocului este deja cel puțin egală cu dimensiunea ferestrei.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Activează RCAS (claritate):\nAccentuează claritatea imaginii după scalarea FSR.\nSe aplică numai când FSR este activat și utilizat pentru scalare.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Atenuare RCAS:\nControlează intensitatea accentuării clarității, de la 0 la 3. La 0, claritatea este maximă, iar fiecare creștere cu +1 înjumătățește efectul.\nValoarea implicită este 0,25.</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Backend audio:\nAlege biblioteca folosită pentru redarea sunetului din joc: SDL sau OpenAL.\nListele dispozitivelor audio se schimbă în funcție de backend.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Dispozitiv audio (general):\nDispozitivul pe care este redat sunetul principal al jocului.\n„Dispozitiv implicit” folosește dispozitivul implicit al sistemului.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Dispozitiv audio (difuzor DS4):\nDispozitivul folosit pentru sunetul trimis de joc către difuzorul controlerului.\nDacă este același cu dispozitivul audio general, sunetul este mixat cu sunetul principal.</translation>
     </message>
     <message>
       <source>Text Input (IME)</source>
-      <translation type="unfinished">Text Input (IME)</translation>
+      <translation>Introducere text (IME)</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Tastează direct cu o tastatură PC. Jocurile pot dezactiva introducerea de la tastatura externă.</translation>
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>Introducere directă</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Engleză și limba consolei</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>Selectează limbile...</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+      <translation>Calea către dicționarele IME PS4</translation>
     </message>
     <message>
       <source>Use English and the console language</source>
-      <translation type="unfinished">Use English and the console language</translation>
+      <translation>Folosește engleza și limba consolei</translation>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation type="unfinished">Select the IME dictionary folder</translation>
+      <translation>Selectează dosarul dicționarelor IME</translation>
     </message>
     <message>
       <source>Direct Input:
 Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Direct Input:
-Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Introducere directă:
+Tastează direct cu o tastatură PC. Jocurile pot dezactiva introducerea de la tastatura externă.</translation>
     </message>
     <message>
       <source>Text Input Languages:
 Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
-      <translation type="unfinished">Text Input Languages:
-Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+      <translation>Limbi pentru introducerea textului:
+Selectează tastaturile disponibile pentru introducerea textului. Jocurile pot restricționa aceste limbi sau pot solicita un alt set.</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+      <translation>Calea către dicționarele IME PS4:\nDosarul care conține dicționarele IME ale consolei. Selectează preinst/priv/ime/dic din dump-ul consolei.</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>Răsfoiește:\nAlege un dosar pe care să îl folosești drept cale pentru dicționarele IME.</translation>
     </message>
   </context>
   <context>
@@ -3553,15 +3553,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>Limbi pentru introducerea textului...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>Folosește limbile de introducere implicite</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>Limbi pentru introducerea textului – %1</translation>
     </message>
   </context>
   <context>
