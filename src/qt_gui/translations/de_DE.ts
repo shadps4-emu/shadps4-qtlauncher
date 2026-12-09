@@ -868,7 +868,7 @@ Bitte gib die Schlüssel ein und speicher diese.</translation>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Kompatibilität</translation>
     </message>
   </context>
   <context>
@@ -1439,7 +1439,7 @@ Dieses Spiel hat einen separaten Update/Patch-Ordner. Nur das Basisspiel wird ar
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Ohne Patches starten</translation>
     </message>
   </context>
   <context>
@@ -2226,7 +2226,7 @@ Ordner verarbeitet: %1</translation>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>Seriennummer in der Gitteransicht anzeigen</translation>
     </message>
   </context>
   <context>
@@ -2253,15 +2253,15 @@ Ordner verarbeitet: %1</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Englisch und Konsolensprache</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>Ausgewählte Sprachen: %1</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>Sprachen für die Texteingabe</translation>
     </message>
   </context>
   <context>
@@ -3228,87 +3228,87 @@ Hinweis: Der Sound funktioniert nur in Qt-Versionen.</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Anzeigemodus:\nFenster: Startet das Spiel in einem Fenster mit veränderbarer Größe.\nVollbild: Exklusiver Vollbildmodus im aktuellen Videomodus des Bildschirms.\nVollbild (randlos): Randloses Vollbildfenster in der Desktopauflösung.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>FSR-Einstellungen:\nFSR skaliert das Spielbild auf die Fenstergröße hoch, und RCAS schärft das Ergebnis.\nBeide wirken nur, wenn das Fenster größer als die Spielauflösung ist.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>FSR aktivieren:\nSkaliert das Spielbild mit FidelityFX Super Resolution auf die Fenstergröße hoch.\nDie Hochskalierung entfällt, wenn die Spielauflösung bereits der Fenstergröße entspricht.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>RCAS aktivieren (Schärfe):\nSchärft das Bild nach der FSR-Hochskalierung.\nWirkt nur, wenn FSR aktiviert und aktiv ist.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>RCAS-Dämpfung:\nLegt fest, wie stark RCAS schärft (0 bis 3). Bei 0 ist die Schärfung am stärksten; jeder Schritt um +1 halbiert sie.\nDer Standardwert ist 0,25.</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Audio-Backend:\nWählt die Bibliothek für die Spielaudioausgabe aus: SDL oder OpenAL.\nDie Liste der Audiogeräte ändert sich je nach Backend.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Audiogerät (Allgemein):\nGerät für die Hauptaudioausgabe des Spiels.\n„Standardgerät“ verwendet das Standardgerät des Systems.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Audiogerät (DS4-Lautsprecher):\nGerät für die Audioausgabe, die das Spiel an den Controller-Lautsprecher sendet.\nWenn dasselbe Gerät wie für die allgemeine Audioausgabe ausgewählt ist, wird der Ton mit dem Hauptton gemischt.</translation>
     </message>
     <message>
       <source>Text Input (IME)</source>
-      <translation type="unfinished">Text Input (IME)</translation>
+      <translation>Texteingabe (IME)</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Text direkt über eine PC-Tastatur eingeben. Spiele können die Eingabe über externe Tastaturen deaktivieren.</translation>
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>Direkte Eingabe</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Englisch und Konsolensprache</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>Sprachen auswählen...</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+      <translation>Pfad zu den PS4-IME-Wörterbüchern</translation>
     </message>
     <message>
       <source>Use English and the console language</source>
-      <translation type="unfinished">Use English and the console language</translation>
+      <translation>Englisch und die Konsolensprache verwenden</translation>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation type="unfinished">Select the IME dictionary folder</translation>
+      <translation>Ordner mit den IME-Wörterbüchern auswählen</translation>
     </message>
     <message>
       <source>Direct Input:
 Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Direct Input:
-Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Direkte Eingabe:
+Text direkt über eine PC-Tastatur eingeben. Spiele können die Eingabe über externe Tastaturen deaktivieren.</translation>
     </message>
     <message>
       <source>Text Input Languages:
 Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
-      <translation type="unfinished">Text Input Languages:
-Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+      <translation>Sprachen für die Texteingabe:
+Wähle die für die Texteingabe verfügbaren Tastaturen aus. Spiele können diese Sprachen einschränken oder eine andere Auswahl anfordern.</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+      <translation>Pfad zu den PS4-IME-Wörterbüchern:\nOrdner mit den IME-Wörterbüchern der Konsole. Wähle im Dump deiner Konsole preinst/priv/ime/dic aus.</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>Durchsuchen:\nWähle einen Ordner als Pfad für die IME-Wörterbücher aus.</translation>
     </message>
   </context>
   <context>
@@ -3556,15 +3556,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>Sprachen für die Texteingabe...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>Standardeingabesprachen verwenden</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>Sprachen für die Texteingabe – %1</translation>
     </message>
   </context>
   <context>
