@@ -869,7 +869,7 @@ Please enter your keys and save them.</source>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Совместимость</translation>
     </message>
   </context>
   <context>
@@ -2227,7 +2227,7 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>Отображать серийный номер в табличном представлении</translation>
     </message>
   </context>
   <context>
@@ -2254,15 +2254,15 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Английский и язык консоли</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>%1 языков выбрано</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>Языки ввода текста</translation>
     </message>
   </context>
   <context>
@@ -3257,7 +3257,7 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Text Input (IME)</source>
-      <translation type="unfinished">Text Input (IME)</translation>
+      <translation>Ввод текста (IME)</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
