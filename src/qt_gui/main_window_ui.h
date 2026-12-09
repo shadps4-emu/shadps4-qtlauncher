@@ -41,6 +41,7 @@ public:
     QAction* skylanderPortalAction;
     QAction* infinityFiguresAction;
     QAction* dimensionsToypadAction;
+    QAction* hostOverridesAct;
 #ifdef ENABLE_UPDATER
     QAction* updaterAct;
 #endif
@@ -186,6 +187,8 @@ public:
         updaterAct->setObjectName("updaterAct");
         updaterAct->setIcon(QIcon(":images/update_icon.png"));
 #endif
+        hostOverridesAct = new QAction(MainWindow);
+        hostOverridesAct->setObjectName("hostOverridesAct");
         aboutAct = new QAction(MainWindow);
         aboutAct->setObjectName("aboutAct");
         aboutAct->setIcon(QIcon(":images/about_icon.png"));
@@ -389,6 +392,7 @@ public:
         menuUtils->addAction(skylanderPortalAction);
         menuUtils->addAction(infinityFiguresAction);
         menuUtils->addAction(dimensionsToypadAction);
+        menuUtils->addAction(hostOverridesAct);
 #ifdef ENABLE_UPDATER
         menuHelp->addAction(updaterAct);
 #endif
@@ -456,6 +460,10 @@ public:
             QCoreApplication::translate("MainWindow", "Dump Game List", nullptr));
         trophyViewerAct->setText(
             QCoreApplication::translate("MainWindow", "Trophy Viewer", nullptr));
+        hostOverridesAct->setText(
+            QCoreApplication::translate("MainWindow", "Network Host Overrides", nullptr));
+        hostOverridesAct->setToolTip(QCoreApplication::translate(
+            "MainWindow", "Redirect game network traffic to another server", nullptr));
         skylanderPortalAction->setText(
             QCoreApplication::translate("MainWindow", "Manage Skylanders", nullptr));
         infinityFiguresAction->setText(
