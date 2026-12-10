@@ -24,6 +24,7 @@
 #include "core/file_sys/game_backend.h"
 #include "crypto_key_dialog.h"
 #include "dimensions_dialog.h"
+#include "host_overrides_dialog.h"
 #include "hotkeys.h"
 #include "infinity_dialog.h"
 #include "input/input.h"
@@ -104,6 +105,7 @@ bool MainWindow::Init() {
     if (m_gui_settings->GetValue(gui::vm_checkOnStartup).toBool()) {
         auto versionDialog = new VersionDialog(m_gui_settings, this);
         versionDialog->checkUpdatePre(false);
+        versionDialog->checkUpdateCanary(false);
     }
 
     auto end = std::chrono::steady_clock::now();
@@ -608,6 +610,11 @@ void MainWindow::CreateConnects() {
     connect(ui->userManager, &QAction::triggered, this, [this]() {
         auto userDialog = new UserManagerDialog(this);
         userDialog->exec();
+    });
+
+    connect(ui->hostOverridesAct, &QAction::triggered, this, [this]() {
+        HostOverridesDialog dlg(this);
+        dlg.exec();
     });
 
     connect(ui->keyManager, &QAction::triggered, this, [this]() {
@@ -1690,12 +1697,14 @@ void MainWindow::LoadVersionComboBox() {
             switch (type) {
             case 1: // Pre-release
                 return 0;
-            case 0: // Release
+            case 3: // Canary
                 return 1;
-            case 2: // Local
+            case 0: // Release
                 return 2;
-            default:
+            case 2: // Local
                 return 3;
+            default:
+                return 4;
             }
         };
 

@@ -365,6 +365,8 @@ set(QT_GUI src/qt_gui/about_dialog.cpp
            src/qt_gui/right_click_button.h
            src/qt_gui/crypto_key_dialog.cpp
            src/qt_gui/crypto_key_dialog.h
+           src/qt_gui/host_overrides_dialog.cpp
+           src/qt_gui/host_overrides_dialog.h
            src/qt_gui/hex_plain_text_edit.h
            src/qt_gui/user_manager_dialog.cpp
            src/qt_gui/user_manager_dialog.h

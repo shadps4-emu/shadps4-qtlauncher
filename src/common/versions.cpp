@@ -123,14 +123,18 @@ void RemoveVersion(Version const& v, std::filesystem::path const& path) {
     RemoveVersion(v.name, path);
 }
 
+// Replaces the installed entry of the same channel (Nightly or Canary) with `v`,
+// or adds it if that channel isn't installed yet.
 void UpdatePrerelease(Version const& v, std::filesystem::path const& path) {
     auto versions = GetVersionList(path);
     auto it = std::find_if(versions.begin(), versions.end(),
-                           [&](const Version& i) { return i.type == VersionType::Nightly; });
+                           [&](const Version& i) { return i.type == v.type; });
     if (it != versions.end()) {
         auto const id = it->id;
         *it = v;
         it->id = id;
+    } else {
+        versions.push_back(v);
     }
     SaveVersionList(versions, path);
 }
