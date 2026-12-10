@@ -869,7 +869,7 @@ Por favor, introduza as suas chaves e guarde-as.</translation>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Compatibilidade</translation>
     </message>
   </context>
   <context>
@@ -1440,7 +1440,7 @@ Este jogo tem uma atualização/pasta de correções separada. Apenas o jogo bas
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Executar sem correções</translation>
     </message>
   </context>
   <context>
@@ -2227,7 +2227,7 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>Mostrar o Número de Série na Vista de Grelha</translation>
     </message>
   </context>
   <context>
@@ -2254,15 +2254,15 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Inglês e idioma da consola</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>%1 idiomas selecionados</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>Idiomas de Introdução de Texto</translation>
     </message>
   </context>
   <context>
@@ -3267,7 +3267,7 @@ Atualmente provoca instabilidade numa abundância de jogos testados.</translatio
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>Entrada Direta</translation>
     </message>
     <message>
       <source>English and console language</source>
@@ -3275,7 +3275,7 @@ Atualmente provoca instabilidade numa abundância de jogos testados.</translatio
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>Selecionar idiomas...</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
@@ -3307,7 +3307,7 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>Procurar:\nProcure por uma pasta para definir como o diretório dos dicionários IME.</translation>
     </message>
   </context>
   <context>
@@ -3555,15 +3555,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>Idiomas de Introdução de Texto...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>Usar idiomas de entrada por omissão</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>Idiomas de Introdução de Texto - %1</translation>
     </message>
   </context>
   <context>
