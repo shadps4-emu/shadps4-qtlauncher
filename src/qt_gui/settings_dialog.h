@@ -34,6 +34,7 @@ public:
     void updateNoteTextEdit(const QString& groupName);
 
     int exec() override;
+    void OpenPathsTab();
 
 signals:
     void LanguageChanged(const QString& locale);

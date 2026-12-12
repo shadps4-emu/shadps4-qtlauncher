@@ -82,6 +82,7 @@ private:
     void SetLastIconSizeBullet();
     void SetUiIcons(bool isWhite);
     void BootGame();
+    void OpenSettingsDialog(bool open_paths_tab = false);
     void AddRecentFiles(QString filePath);
     void LoadTranslation();
     void PlayBackgroundMusic();

@@ -24,7 +24,6 @@
 #include "core/file_sys/game_backend.h"
 #include "crypto_key_dialog.h"
 #include "dimensions_dialog.h"
-#include "game_install_dialog.h"
 #include "host_overrides_dialog.h"
 #include "hotkeys.h"
 #include "infinity_dialog.h"
@@ -567,75 +566,8 @@ void MainWindow::CreateConnects() {
     connect(m_game_list_frame.get(), &QTableWidget::cellDoubleClicked, this,
             &MainWindow::StartGame);
 
-    connect(ui->configureAct, &QAction::triggered, this, [this]() {
-        auto settingsDialog = new SettingsDialog(m_gui_settings, m_compat_info, m_ipc_client, this,
-                                                 EmulatorState::GetInstance()->IsGameRunning());
-
-        connect(settingsDialog, &SettingsDialog::LanguageChanged, this,
-                &MainWindow::OnLanguageChanged);
-
-        connect(settingsDialog, &SettingsDialog::CompatibilityChanged, this,
-                &MainWindow::RefreshGameTable);
-
-        connect(settingsDialog, &SettingsDialog::accepted, this, &MainWindow::RefreshGameTable);
-        connect(settingsDialog, &SettingsDialog::rejected, this, &MainWindow::RefreshGameTable);
-        connect(settingsDialog, &SettingsDialog::close, this, &MainWindow::RefreshGameTable);
-
-        connect(settingsDialog, &SettingsDialog::BackgroundOpacityChanged, this,
-                [this](int opacity) {
-                    m_gui_settings->SetValue(gui::gl_backgroundImageOpacity,
-                                             std::clamp(opacity, 0, 100));
-                    if (m_game_list_frame) {
-                        QTableWidgetItem* current = m_game_list_frame->GetCurrentItem();
-                        if (current) {
-                            m_game_list_frame->SetListBackgroundImage(current);
-                        }
-                    }
-                    if (m_game_grid_frame) {
-                        if (m_game_grid_frame->IsValidCellSelected()) {
-                            m_game_grid_frame->SetGridBackgroundImage(m_game_grid_frame->crtRow,
-                                                                      m_game_grid_frame->crtColumn);
-                        }
-                    }
-                });
-
-        settingsDialog->exec();
-    });
-
-    connect(ui->settingsButton, &QPushButton::clicked, this, [this]() {
-        auto settingsDialog = new SettingsDialog(m_gui_settings, m_compat_info, m_ipc_client, this,
-                                                 EmulatorState::GetInstance()->IsGameRunning());
-
-        connect(settingsDialog, &SettingsDialog::LanguageChanged, this,
-                &MainWindow::OnLanguageChanged);
-
-        connect(settingsDialog, &SettingsDialog::CompatibilityChanged, this,
-                &MainWindow::RefreshGameTable);
-
-        connect(settingsDialog, &SettingsDialog::accepted, this, &MainWindow::RefreshGameTable);
-        connect(settingsDialog, &SettingsDialog::rejected, this, &MainWindow::RefreshGameTable);
-        connect(settingsDialog, &SettingsDialog::close, this, &MainWindow::RefreshGameTable);
-
-        connect(settingsDialog, &SettingsDialog::BackgroundOpacityChanged, this,
-                [this](int opacity) {
-                    m_gui_settings->SetValue(gui::gl_backgroundImageOpacity,
-                                             std::clamp(opacity, 0, 100));
-                    if (m_game_list_frame) {
-                        QTableWidgetItem* current = m_game_list_frame->GetCurrentItem();
-                        if (current) {
-                            m_game_list_frame->SetListBackgroundImage(current);
-                        }
-                    }
-                    if (m_game_grid_frame) {
-                        if (m_game_grid_frame->IsValidCellSelected()) {
-                            m_game_grid_frame->SetGridBackgroundImage(m_game_grid_frame->crtRow,
-                                                                      m_game_grid_frame->crtColumn);
-                        }
-                    }
-                });
-
-        settingsDialog->exec();
-    });
+    connect(ui->configureAct, &QAction::triggered, this, [this]() { OpenSettingsDialog(); });
+    connect(ui->settingsButton, &QPushButton::clicked, this, [this]() { OpenSettingsDialog(); });
 
     connect(ui->controllerButton, &QPushButton::clicked, this, [this]() {
         ControlSettings* remapWindow = new ControlSettings(
@@ -1291,9 +1223,43 @@ void MainWindow::BootGame() {
 }
 
 void MainWindow::InstallDirectory() {
-    GameInstallDialog dlg;
-    dlg.exec();
-    RefreshGameTable();
+    OpenSettingsDialog(true);
+}
+
+void MainWindow::OpenSettingsDialog(bool open_paths_tab) {
+    auto settingsDialog = new SettingsDialog(m_gui_settings, m_compat_info, m_ipc_client, this,
+                                             EmulatorState::GetInstance()->IsGameRunning());
+
+    connect(settingsDialog, &SettingsDialog::LanguageChanged, this, &MainWindow::OnLanguageChanged);
+
+    connect(settingsDialog, &SettingsDialog::CompatibilityChanged, this,
+            &MainWindow::RefreshGameTable);
+
+    connect(settingsDialog, &SettingsDialog::accepted, this, &MainWindow::RefreshGameTable);
+    connect(settingsDialog, &SettingsDialog::rejected, this, &MainWindow::RefreshGameTable);
+    connect(settingsDialog, &SettingsDialog::close, this, &MainWindow::RefreshGameTable);
+
+    connect(settingsDialog, &SettingsDialog::BackgroundOpacityChanged, this, [this](int opacity) {
+        m_gui_settings->SetValue(gui::gl_backgroundImageOpacity, std::clamp(opacity, 0, 100));
+        if (m_game_list_frame) {
+            QTableWidgetItem* current = m_game_list_frame->GetCurrentItem();
+            if (current) {
+                m_game_list_frame->SetListBackgroundImage(current);
+            }
+        }
+        if (m_game_grid_frame) {
+            if (m_game_grid_frame->IsValidCellSelected()) {
+                m_game_grid_frame->SetGridBackgroundImage(m_game_grid_frame->crtRow,
+                                                          m_game_grid_frame->crtColumn);
+            }
+        }
+    });
+
+    if (open_paths_tab) {
+        settingsDialog->OpenPathsTab();
+    }
+
+    settingsDialog->exec();
 }
 
 void MainWindow::SetLastUsedTheme() {
