@@ -1662,15 +1662,15 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Replace All</source>
-      <translation type="unfinished">Replace All</translation>
+      <translation>Заменить все</translation>
     </message>
     <message>
       <source>Append</source>
-      <translation type="unfinished">Append</translation>
+      <translation>Добавить</translation>
     </message>
     <message>
       <source>Import complete</source>
-      <translation type="unfinished">Import complete</translation>
+      <translation>Импорт завершен</translation>
     </message>
     <message>
       <source>Replaced the list with %1 imported entry/entries.</source>
@@ -4230,15 +4230,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>No release notes.</source>
-      <translation type="unfinished">No release notes.</translation>
+      <translation>Нет примечаний к релизу.</translation>
     </message>
     <message>
       <source>Downloading %1, please wait...</source>
-      <translation type="unfinished">Downloading %1, please wait...</translation>
+      <translation>Загрузка %1, пожалуйста, подождите...</translation>
     </message>
     <message>
       <source>Canary updated successfully</source>
-      <translation type="unfinished">Canary updated successfully</translation>
+      <translation>Канал обновлен успешно</translation>
     </message>
   </context>
   <context>
