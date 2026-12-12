@@ -866,6 +866,13 @@ Por favor, digite suas chaves e salve-as.</translation>
     </message>
   </context>
   <context>
+    <name>GameGridFrame</name>
+    <message>
+      <source>Compatibility</source>
+      <translation>Compatibilidade</translation>
+    </message>
+  </context>
+  <context>
     <name>GameInfoClass</name>
     <message>
       <source>Loading game list, please wait :3</source>
@@ -1431,7 +1438,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Iniciar sem patches</translation>
     </message>
   </context>
   <context>
@@ -2216,6 +2223,10 @@ Pastas processadas: %1</translation>
       <source>Update files.json (Patches)</source>
       <translation>Atualizar files.json (Patches)</translation>
     </message>
+    <message>
+      <source>Show Serial in Grid View</source>
+      <translation>Mostrar Série na Visualização em Grade</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2238,6 +2249,18 @@ Pastas processadas: %1</translation>
     <message>
       <source> [line truncated; see log file]</source>
       <translation> [linha encurtada; veja o arquivo de log]</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation>Inglês e idioma do console</translation>
+    </message>
+    <message>
+      <source>%1 languages selected</source>
+      <translation>%1 idiomas selecionados</translation>
+    </message>
+    <message>
+      <source>Text Input Languages</source>
+      <translation>Idiomas de Entrada de Texto</translation>
     </message>
   </context>
   <context>
@@ -3200,35 +3223,88 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Modo de Exibição:\nEm janela: Executa o jogo em uma janela com tamanho ajustável.\nTela Cheia: Tela cheia exclusiva, utilizando o modo de vídeo atual do monitor.\nTela Cheia (Sem Bordas): Janela em tela cheia sem bordas na resolução da área de trabalho.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Configurações do FSR:\nO FSR redimensiona a imagem do jogo para o tamanho da janela e o RCAS aplica nitidez ao resultado.\nEsses recursos só surtem efeito quando a janela é maior do que a resolução do jogo.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Habilitar FSR:\nAmplia a imagem do jogo para o tamanho da janela usando o FidelityFX Super Resolution.\nEssa etapa é ignorada quando a resolução do jogo já é igual ao tamanho da janela.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Habilitar RCAS (nitidez):\nAplica nitidez à imagem após o aumento de resolução via FSR.\nSó funciona enquanto o FSR estiver habilitado e ativo.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Atenuação do RCAS:\nControla a intensidade com que o RCAS aplica nitidez, em uma escala de 0 a 3. O valor 0 proporciona a nitidez máxima e cada incremento de +1 reduz a nitidez pela metade.\nO valor padrão é 0,25.
+</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Backend de Áudio:\nDefine a biblioteca utilizada para reproduzir o áudio do jogo: SDL ou OpenAL.\nA lista de dispositivos de áudio varia de acordo com o backend selecionado.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Dispositivo de Áudio (geral):\nO dispositivo no qual o áudio principal do jogo é reproduzido.\nO Dispositivo Padrão utiliza a configuração padrão do sistema.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Dispositivo de Áudio (alto-falante do DS4):\nO dispositivo usado para o áudio que o jogo envia ao alto-falante do controle.\nSe for o mesmo dispositivo utilizado para o áudio geral, esse áudio é mesclado ao áudio principal.</translation>
+    </message>
+    <message>
+      <source>Text Input (IME)</source>
+      <translation>Entrada de Texto (IME)</translation>
+    </message>
+    <message>
+      <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation>Digita diretamente usando um teclado de PC. Jogos podem desativar a entrada via teclado externo.</translation>
+    </message>
+    <message>
+      <source>Direct Input</source>
+      <translation>Entrada Direta</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation>Inglês e idioma do console</translation>
+    </message>
+    <message>
+      <source>Select languages...</source>
+      <translation>Selecionar idiomas...</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path</source>
+      <translation>Caminho de Dicionários IME do PS4</translation>
+    </message>
+    <message>
+      <source>Use English and the console language</source>
+      <translation>Utilizar Inglês e o idioma do console</translation>
+    </message>
+    <message>
+      <source>Select the IME dictionary folder</source>
+      <translation>Selecionar a pasta de dicionário IME</translation>
+    </message>
+    <message>
+      <source>Direct Input:
+Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation>Entrada Direta:
+Digita diretamente usando um teclado de PC. Os jogos podem desativar a entrada via teclado externo.</translation>
+    </message>
+    <message>
+      <source>Text Input Languages:
+Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
+      <translation>Idiomas de Entrada de Texto:
+Selecione os teclados disponíveis para a inserção de texto. Os jogos podem restringir esses idiomas ou solicitar um conjunto diferente.</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
+      <translation>Caminho de Dicionários IME do PS4:\nA pasta que contém os dicionários IME do console. Selecione preinst/priv/ime/dic a partir do despejo do seu console.</translation>
+    </message>
+    <message>
+      <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
+      <translation>Procurar:\nBusca uma pasta para definir como caminho de dicionários IME.</translation>
     </message>
   </context>
   <context>
@@ -3473,6 +3549,18 @@ Pastas processadas: %1</translation>
     <message>
       <source>Shad&amp;Net Settings...</source>
       <translation>Configurações da Shad&amp;Net...</translation>
+    </message>
+    <message>
+      <source>Text Input Languages...</source>
+      <translation>Idiomas de Entrada de Texto...</translation>
+    </message>
+    <message>
+      <source>Use default input languages</source>
+      <translation>Utilizar idiomas da entrada padrão</translation>
+    </message>
+    <message>
+      <source>Text Input Languages - %1</source>
+      <translation>Idiomas de Entrada de Texto - %1</translation>
     </message>
   </context>
   <context>

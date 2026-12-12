@@ -866,6 +866,13 @@ Please enter your keys and save them.</source>
     </message>
   </context>
   <context>
+    <name>GameGridFrame</name>
+    <message>
+      <source>Compatibility</source>
+      <translation>Совместимость</translation>
+    </message>
+  </context>
+  <context>
     <name>GameInfoClass</name>
     <message>
       <source>Loading game list, please wait :3</source>
@@ -1433,7 +1440,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Запуск без патчей</translation>
     </message>
   </context>
   <context>
@@ -2218,6 +2225,10 @@ Folders processed: %1</source>
       <source>Update files.json (Patches)</source>
       <translation>Обновить files.json (Патчи)</translation>
     </message>
+    <message>
+      <source>Show Serial in Grid View</source>
+      <translation>Отображать серийный номер в табличном представлении</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2240,6 +2251,18 @@ Folders processed: %1</source>
     <message>
       <source> [line truncated; see log file]</source>
       <translation> [строка усечена; см. файл журнала]</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation>Английский и язык консоли</translation>
+    </message>
+    <message>
+      <source>%1 languages selected</source>
+      <translation>%1 языков выбрано</translation>
+    </message>
+    <message>
+      <source>Text Input Languages</source>
+      <translation>Языки ввода текста</translation>
     </message>
   </context>
   <context>
@@ -3194,43 +3217,95 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Enable Shader Patches</source>
-      <translation type="unfinished">Enable Shader Patches</translation>
+      <translation>Включить исправления шейдеров</translation>
     </message>
     <message>
       <source>Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</source>
-      <translation type="unfinished">Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</translation>
+      <translation>Включить исправления шейдеров:\nзагружает заменяющие шейдеры (.spv) из папки shader/patch в пользовательской директории вместо переведенных версий. Это необходимо для работы некоторых игровых патчей.</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Режим отображения:\nВ окне: игра запускается в окне, размер которого можно изменять.\nПолноэкранный: эксклюзивный полноэкранный режим с текущими параметрами видеосигнала дисплея.\nПолноэкранный (без рамок): полноэкранное окно без рамок, соответствующее разрешению рабочего стола.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Настройки FSR:\nFSR масштабирует изображение игры до размера окна, а RCAS повышает его резкость.\nЭти настройки работают только в том случае, если размер окна превышает разрешение игры.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Включить FSR:\nМасштабирует изображение игры до размера окна с помощью технологии FidelityFX Super Resolution.\nЭта функция пропускается, если разрешение игры уже соответствует размеру окна.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Включить RCAS (повышение резкости):\nповышает резкость изображения после масштабирования с помощью FSR.\nРаботает только тогда, когда FSR включен и активен.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Ослабление RCAS:\nРегулирует степень резкости, обеспечиваемую алгоритмом RCAS; диапазон значений от 0 до 3. При значении 0 резкость максимальна, а каждое увеличение на 1 единицу уменьшает её вдвое.\nЗначение по умолчанию 0,25.</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Аудио-бэкенд:\nВыбор библиотеки, используемой для воспроизведения игрового звука — SDL или OpenAL.\nСписок доступных аудиоустройств меняется в зависимости от выбранного бэкенда.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Аудиоустройство (общее): \nУстройство, через которое воспроизводится основной звук в игре. \nУстройство по умолчанию - используемое системное устройство, заданное по умолчанию.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Аудиоустройство (динамик DS4): \nУстройство, используемое для воспроизведения звука, который игра отправляет на динамик контроллера. \nЕсли это то же самое устройство, что и основное, то данный звук смешивается с общим аудиопотоком.</translation>
+    </message>
+    <message>
+      <source>Text Input (IME)</source>
+      <translation>Ввод текста (IME)</translation>
+    </message>
+    <message>
+      <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation>Вводите текст прямо с клавиатуры ПК. В играх ввод с внешней клавиатуры может быть отключен.</translation>
+    </message>
+    <message>
+      <source>Direct Input</source>
+      <translation>Прямой ввод</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation>Английский язык и язык консоли</translation>
+    </message>
+    <message>
+      <source>Select languages...</source>
+      <translation>Выбрать язык...</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path</source>
+      <translation>Путь к словарям PS4 IME</translation>
+    </message>
+    <message>
+      <source>Use English and the console language</source>
+      <translation>Использовать английский и язык консоли</translation>
+    </message>
+    <message>
+      <source>Select the IME dictionary folder</source>
+      <translation>Выберите папку словаря IME</translation>
+    </message>
+    <message>
+      <source>Direct Input:
+Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation>Прямой ввод:
+Вводите текст непосредственно с помощью клавиатуры ПК. В играх возможность использования внешней клавиатуры может быть отключена.</translation>
+    </message>
+    <message>
+      <source>Text Input Languages:
+Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
+      <translation>Языки ввода текста:
+Выберите клавиатуры, доступные для ввода текста. Игры могут ограничивать использование этих языков или запрашивать другой набор.</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
+      <translation>Путь к словарям IME на PS4:\nПапка, содержащая словари IME для консоли. Выберите `preinst/priv/ime/dic` из дампа вашей консоли.</translation>
+    </message>
+    <message>
+      <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
+      <translation>Обзор:\nВыберите папку, которая будет использоваться в качестве пути к словарям IME.</translation>
     </message>
   </context>
   <context>
@@ -3475,6 +3550,18 @@ Folders processed: %1</source>
     <message>
       <source>Shad&amp;Net Settings...</source>
       <translation>Настройки Shad&amp;Net...</translation>
+    </message>
+    <message>
+      <source>Text Input Languages...</source>
+      <translation>Языки ввода текста...</translation>
+    </message>
+    <message>
+      <source>Use default input languages</source>
+      <translation>Использовать языки ввода по умолчанию</translation>
+    </message>
+    <message>
+      <source>Text Input Languages - %1</source>
+      <translation>Языки ввода текста - %1</translation>
     </message>
   </context>
   <context>

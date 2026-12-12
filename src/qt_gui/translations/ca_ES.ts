@@ -866,6 +866,13 @@ Si us plau, introdueix les teves claus per desar-les.</translation>
     </message>
   </context>
   <context>
+    <name>GameGridFrame</name>
+    <message>
+      <source>Compatibility</source>
+      <translation>Compatibilitat</translation>
+    </message>
+  </context>
+  <context>
     <name>GameInfoClass</name>
     <message>
       <source>Loading game list, please wait :3</source>
@@ -1433,7 +1440,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Executa sense correccions</translation>
     </message>
   </context>
   <context>
@@ -2218,6 +2225,10 @@ Carpetes processades: %1</translation>
       <source>Update files.json (Patches)</source>
       <translation>Actualitza files.json (Correccions)</translation>
     </message>
+    <message>
+      <source>Show Serial in Grid View</source>
+      <translation>Mostra el número de sèrie a la visualització de graella</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2240,6 +2251,18 @@ Carpetes processades: %1</translation>
     <message>
       <source> [line truncated; see log file]</source>
       <translation> [línia truncada; mira el fitxer de registre]</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation>Anglès i l'idioma de la consola</translation>
+    </message>
+    <message>
+      <source>%1 languages selected</source>
+      <translation>S'han seleccionat %1 idiomes</translation>
+    </message>
+    <message>
+      <source>Text Input Languages</source>
+      <translation>Idioma del text d'entrada</translation>
     </message>
   </context>
   <context>
@@ -3202,35 +3225,87 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>Mode de visualització:\nEn finestra: Executa el joc en una finestra de mida ajustable.\nPantalla completa: Pantalla completa exclusiva amb el mode de vídeo actual de la pantalla.\nPantalla completa (sense vores): Finestra a pantalla completa sense vores, amb la resolució de l'escriptori.</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>Configuració de FSR:\nL'FSR escala la imatge del joc a la mida de la finestra, i l'RCAS n'enfoca el resultat.\nNomés tenen efecte quan la finestra és més gran que la resolució del joc.</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>Habilita FSR: \nEscala la imatge del joc a la mida de la finestra mitjançant FidelityFX Super Resolution. \nAquesta opció s'omet si la resolució del joc ja és tan gran com la finestra.</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>Activa RCAS (suavitzat):\nSuavitza la imatge després de l'escalat FSR.\nNomés s'aplica si FSR està habilitat i actiu.</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>Atenuació RCAS:\nControla la intensitat amb què RCAS aplica l'enfocament, de 0 a 3. El 0 correspon a l'enfocament màxim, i cada increment d'1 unitat redueix la nitidesa a la meitat.\nEl valor predeterminat és 0,25.</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>Motor d'àudio:\nTria la biblioteca utilitzada per reproduir l'àudio del joc: SDL o OpenAL.\nLes llistes de dispositius d'àudio canvien segons el motor seleccionat.</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>Dispositiu d'àudio (general):\nEl dispositiu que reprodueix el so principal del joc.\nEl dispositu per defecte fa servir el dispositiu per defecte del sistema.</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>Dispositiu d'àudio (altaveu del DS4): \nEl dispositiu utilitzat per a l'àudio que el joc envia a l'altaveu del comandament. \nSi es tracta del mateix dispositiu que el general, aquest àudio es barreja amb l'àudio principal.</translation>
+    </message>
+    <message>
+      <source>Text Input (IME)</source>
+      <translation>Entrada de text (IME)</translation>
+    </message>
+    <message>
+      <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation>Escriu directament fes servir un teclat d'ordinador. Els jocs poden desactivar l'entrada de teclat.</translation>
+    </message>
+    <message>
+      <source>Direct Input</source>
+      <translation>Entrada directa</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation>Anglès i l'idioma de la consola</translation>
+    </message>
+    <message>
+      <source>Select languages...</source>
+      <translation>Selecciona l'idioma...</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path</source>
+      <translation>Carpeta dels diccionaris PS4 IME</translation>
+    </message>
+    <message>
+      <source>Use English and the console language</source>
+      <translation>Fes servir l'anglès i l'idioma de la consola</translation>
+    </message>
+    <message>
+      <source>Select the IME dictionary folder</source>
+      <translation>Selecciona la carpeta del diccionari IME</translation>
+    </message>
+    <message>
+      <source>Direct Input:
+Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation>Entrada directa:
+Escriu directament fes servir un teclat d'ordinador. Els jocs poden desactivar l'entrada de teclat.</translation>
+    </message>
+    <message>
+      <source>Text Input Languages:
+Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
+      <translation>Idiomes del text d'entrada:
+Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restringir els idiomes o les peticions per una selecció diferent.</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
+      <translation>Direcció dels diccionaris PS4 IME:\nLa carpeta conté els diccionaris de la consola IME. Selecciona preinst/priv/ime/dic per l'abocat de la teva consola.</translation>
+    </message>
+    <message>
+      <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
+      <translation>Cerca:\nCerca per una carpeta per escollir-la com a carpeta del diccionari IME.</translation>
     </message>
   </context>
   <context>
@@ -3475,6 +3550,18 @@ Carpetes processades: %1</translation>
     <message>
       <source>Shad&amp;Net Settings...</source>
       <translation>Configuració Shad&amp;Net...</translation>
+    </message>
+    <message>
+      <source>Text Input Languages...</source>
+      <translation>Idioma del text d'entrada...</translation>
+    </message>
+    <message>
+      <source>Use default input languages</source>
+      <translation>Fes servir l'idioma d'entrada per defecte</translation>
+    </message>
+    <message>
+      <source>Text Input Languages - %1</source>
+      <translation>Idioma del text d'entrada - %1</translation>
     </message>
   </context>
   <context>

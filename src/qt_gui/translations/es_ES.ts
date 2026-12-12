@@ -866,6 +866,13 @@ Debes introducir tus claves y guardarlas.</translation>
     </message>
   </context>
   <context>
+    <name>GameGridFrame</name>
+    <message>
+      <source>Compatibility</source>
+      <translation type="unfinished">Compatibility</translation>
+    </message>
+  </context>
+  <context>
     <name>GameInfoClass</name>
     <message>
       <source>Loading game list, please wait :3</source>
@@ -2218,6 +2225,10 @@ Carpetas procesadas: %1</translation>
       <source>Update files.json (Patches)</source>
       <translation>Actualizar files.json (parches)</translation>
     </message>
+    <message>
+      <source>Show Serial in Grid View</source>
+      <translation type="unfinished">Show Serial in Grid View</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2240,6 +2251,18 @@ Carpetas procesadas: %1</translation>
     <message>
       <source> [line truncated; see log file]</source>
       <translation> [línea recortada, ver archivo de registro]</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation type="unfinished">English and console language</translation>
+    </message>
+    <message>
+      <source>%1 languages selected</source>
+      <translation type="unfinished">%1 languages selected</translation>
+    </message>
+    <message>
+      <source>Text Input Languages</source>
+      <translation type="unfinished">Text Input Languages</translation>
     </message>
   </context>
   <context>
@@ -3232,6 +3255,58 @@ Carpetas procesadas: %1</translation>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
       <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
     </message>
+    <message>
+      <source>Text Input (IME)</source>
+      <translation type="unfinished">Text Input (IME)</translation>
+    </message>
+    <message>
+      <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+    </message>
+    <message>
+      <source>Direct Input</source>
+      <translation type="unfinished">Direct Input</translation>
+    </message>
+    <message>
+      <source>English and console language</source>
+      <translation type="unfinished">English and console language</translation>
+    </message>
+    <message>
+      <source>Select languages...</source>
+      <translation type="unfinished">Select languages...</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path</source>
+      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+    </message>
+    <message>
+      <source>Use English and the console language</source>
+      <translation type="unfinished">Use English and the console language</translation>
+    </message>
+    <message>
+      <source>Select the IME dictionary folder</source>
+      <translation type="unfinished">Select the IME dictionary folder</translation>
+    </message>
+    <message>
+      <source>Direct Input:
+Type directly using a PC keyboard. Games can disable external keyboard input.</source>
+      <translation type="unfinished">Direct Input:
+Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+    </message>
+    <message>
+      <source>Text Input Languages:
+Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
+      <translation type="unfinished">Text Input Languages:
+Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+    </message>
+    <message>
+      <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
+      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+    </message>
+    <message>
+      <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
+      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+    </message>
   </context>
   <context>
     <name>ShortcutDialog</name>
@@ -3475,6 +3550,18 @@ Carpetas procesadas: %1</translation>
     <message>
       <source>Shad&amp;Net Settings...</source>
       <translation>Configuración de Shad&amp;Net...</translation>
+    </message>
+    <message>
+      <source>Text Input Languages...</source>
+      <translation type="unfinished">Text Input Languages...</translation>
+    </message>
+    <message>
+      <source>Use default input languages</source>
+      <translation type="unfinished">Use default input languages</translation>
+    </message>
+    <message>
+      <source>Text Input Languages - %1</source>
+      <translation type="unfinished">Text Input Languages - %1</translation>
     </message>
   </context>
   <context>
