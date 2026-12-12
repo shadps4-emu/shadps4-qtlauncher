@@ -244,6 +244,8 @@ set(COMMON src/common/logging/classes.h
            src/common/path_util.cpp
            src/common/path_util.h
            src/common/sha1.h
+           src/common/sha256.cpp
+           src/common/sha256.h
            src/common/types.h
            src/common/memory_patcher.cpp
            src/common/memory_patcher.h
@@ -407,6 +409,11 @@ endif()
 create_target_directory_groups(shadPS4QtLauncher)
 
 target_link_libraries(shadPS4QtLauncher PRIVATE fmt::fmt toml11::toml11 SDL3::SDL3 spdlog::spdlog ZArchive::zarchive)
+if (TARGET libzstd_static)
+    target_link_libraries(shadPS4QtLauncher PRIVATE libzstd_static)
+else()
+    target_link_libraries(shadPS4QtLauncher PRIVATE PkgConfig::ZSTD)
+endif()
 if (NOT APPLE)
     target_link_libraries(shadPS4QtLauncher PRIVATE Vulkan::Headers volk_headers)
 endif()
