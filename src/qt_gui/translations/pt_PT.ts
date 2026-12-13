@@ -1444,23 +1444,23 @@ Este jogo tem uma atualização/pasta de correções separada. Apenas o jogo bas
     </message>
     <message>
       <source>Network &amp;Host Overrides</source>
-      <translation type="unfinished">Network &amp;Host Overrides</translation>
+      <translation>Substituições de Anfitrião &amp; Rede</translation>
     </message>
     <message>
       <source>&amp;Edit...</source>
-      <translation type="unfinished">&amp;Edit...</translation>
+      <translation>&amp;Editar...</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;Transferir a partir da shad-net</translation>
     </message>
     <message>
       <source>Replace local overrides?</source>
-      <translation type="unfinished">Replace local overrides?</translation>
+      <translation>Substituir substituições locais?</translation>
     </message>
     <message>
       <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
-      <translation type="unfinished">%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</translation>
+      <translation>%1 tem substituições de anfitrião criadas por si. Deseja as substituir pela versão publicada na shad-net?</translation>
     </message>
     <message>
       <source>Download failed</source>
@@ -1468,7 +1468,7 @@ Este jogo tem uma atualização/pasta de correções separada. Apenas o jogo bas
     </message>
     <message>
       <source>Network Host Overrides</source>
-      <translation type="unfinished">Network Host Overrides</translation>
+      <translation>Substituições de Rede do Anfitrião</translation>
     </message>
   </context>
   <context>
@@ -1498,7 +1498,7 @@ Este jogo tem uma atualização/pasta de correções separada. Apenas o jogo bas
     <name>HostOverridesDialog</name>
     <message>
       <source>&apos;%1&apos; is not a valid title id.</source>
-      <translation type="unfinished">&apos;%1&apos; is not a valid title id.</translation>
+      <translation>&apos;%1&apos; não é um id de título válido.</translation>
     </message>
     <message>
       <source>%1 already has locally edited host overrides; they were left unchanged.</source>
