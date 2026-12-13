@@ -1674,133 +1674,133 @@ Deseja substituir a lista atual por inteiro, ou adicionar estes valores à mesma
     </message>
     <message>
       <source>Replaced the list with %1 imported entry/entries.</source>
-      <translation type="unfinished">Replaced the list with %1 imported entry/entries.</translation>
+      <translation>Lista substituída com %1 registo(s) importados.</translation>
     </message>
     <message>
       <source>Added %1 new entry/entries. Skipped %2 already in the list.</source>
-      <translation type="unfinished">Added %1 new entry/entries. Skipped %2 already in the list.</translation>
+      <translation>%1 novo(s) registo(s) adicionado(s). A ignorar %2 já presente(s) na lista.</translation>
     </message>
     <message>
       <source>Added %1 new entry/entries.</source>
-      <translation type="unfinished">Added %1 new entry/entries.</translation>
+      <translation>%1 novo(s) registo(s) adicionado(s).</translation>
     </message>
     <message>
       <source>Cannot export</source>
-      <translation type="unfinished">Cannot export</translation>
+      <translation>Não é possível exportar</translation>
     </message>
     <message>
       <source>Please fix the following before exporting:
 
 %1</source>
-      <translation type="unfinished">Please fix the following before exporting:
+      <translation>Por favor, corrija o seguinte antes de exportar:
 
 %1</translation>
     </message>
     <message>
       <source>Nothing to export</source>
-      <translation type="unfinished">Nothing to export</translation>
+      <translation>Nada para exportar</translation>
     </message>
     <message>
       <source>The list doesn&apos;t have any entries yet.</source>
-      <translation type="unfinished">The list doesn&apos;t have any entries yet.</translation>
+      <translation>A lista não tem nenhum registo ainda.</translation>
     </message>
     <message>
       <source>Export Host Overrides</source>
-      <translation type="unfinished">Export Host Overrides</translation>
+      <translation>Exportar Substituições de Anfitrião</translation>
     </message>
     <message>
       <source>Export failed</source>
-      <translation type="unfinished">Export failed</translation>
+      <translation>Exportação falhada</translation>
     </message>
     <message>
       <source>Could not open the selected file for writing.</source>
-      <translation type="unfinished">Could not open the selected file for writing.</translation>
+      <translation>Não foi possível abrir o ficheiro selecionado para escrita.</translation>
     </message>
     <message>
       <source>An error occurred while writing.</source>
-      <translation type="unfinished">An error occurred while writing.</translation>
+      <translation>Ocorreu um erro ao escrever.</translation>
     </message>
     <message>
       <source>Export complete</source>
-      <translation type="unfinished">Export complete</translation>
+      <translation>Exportação concluída</translation>
     </message>
     <message>
       <source>Exported %1 entry/entries.</source>
-      <translation type="unfinished">Exported %1 entry/entries.</translation>
+      <translation>%1 registo(s) exportado(s).</translation>
     </message>
     <message>
       <source>No per-game file yet: this game uses the global host overrides.</source>
-      <translation type="unfinished">No per-game file yet: this game uses the global host overrides.</translation>
+      <translation>Ainda não há ficheiro por jogo; este jogo usa as substituições globais de anfitrião.</translation>
     </message>
     <message>
       <source>Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</source>
-      <translation type="unfinished">Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</translation>
+      <translation>Fonte: transferido a partir da shad-net. O emulador poderá atualizá-lo automaticamente; guardar edições torna-o local.</translation>
     </message>
     <message>
       <source>Source: local file (edited by you). It is never replaced automatically.</source>
-      <translation type="unfinished">Source: local file (edited by you). It is never replaced automatically.</translation>
+      <translation>Fonte: ficheiro local (editado por si). Nunca é substituído automaticamente.</translation>
     </message>
     <message>
       <source>The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</source>
-      <translation type="unfinished">The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</translation>
+      <translation>O ficheiro host_overrides.json existente não pôde ser interpretado. A começar com uma lista vazia; guardar substituirá o ficheiro.</translation>
     </message>
     <message>
       <source>host_overrides.json must be a JSON object. Starting empty.</source>
-      <translation type="unfinished">host_overrides.json must be a JSON object. Starting empty.</translation>
+      <translation>O ficheiro host_overrides.json deve ser um objeto JSON. A começar vazio.</translation>
     </message>
     <message>
       <source>Cannot save</source>
-      <translation type="unfinished">Cannot save</translation>
+      <translation>Não é possível guardar</translation>
     </message>
     <message>
       <source>Please fix the following before saving:
 
 %1</source>
-      <translation type="unfinished">Please fix the following before saving:
+      <translation>Por favor, corrija o seguinte antes de guardar:
 
 %1</translation>
     </message>
     <message>
       <source>Save failed</source>
-      <translation type="unfinished">Save failed</translation>
+      <translation>Falha ao guardar</translation>
     </message>
     <message>
       <source>Could not open the file for writing:
 %1</source>
-      <translation type="unfinished">Could not open the file for writing:
+      <translation>Não foi possível abrir o ficheiro para escrita:
 %1</translation>
     </message>
     <message>
       <source>Replace local overrides?</source>
-      <translation type="unfinished">Replace local overrides?</translation>
+      <translation>Substituir substituições locais?</translation>
     </message>
     <message>
       <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
-      <translation type="unfinished">This game has host overrides you edited yourself. Replace them with the version published on shad-net?</translation>
+      <translation>Este jogo tem substituições de anfitrião editadas por si. Deseja as substituir pela versão publicada na shad-net?</translation>
     </message>
     <message>
       <source>Downloading...</source>
-      <translation type="unfinished">Downloading...</translation>
+      <translation>A transferir...</translation>
     </message>
     <message>
       <source>Download complete</source>
-      <translation type="unfinished">Download complete</translation>
+      <translation>Transferência concluída</translation>
     </message>
     <message>
       <source>%1
 
 Loaded %2 entry/entries.</source>
-      <translation type="unfinished">%1
+      <translation>%1
 
-Loaded %2 entry/entries.</translation>
+%2 registo(s) lido(s).</translation>
     </message>
     <message>
       <source>Nothing to download</source>
-      <translation type="unfinished">Nothing to download</translation>
+      <translation>Nada para transferir</translation>
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>Transferência falhada</translation>
     </message>
   </context>
   <context>
@@ -2568,11 +2568,11 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
-      <translation type="unfinished">Network Host Overrides</translation>
+      <translation>Substituições de Rede do Anfitrião</translation>
     </message>
     <message>
       <source>Redirect game network traffic to another server</source>
-      <translation type="unfinished">Redirect game network traffic to another server</translation>
+      <translation>Redirecionar o tráfego de rede do jogo para outro servidor</translation>
     </message>
   </context>
   <context>
@@ -2611,43 +2611,43 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Redirect target is empty.</source>
-      <translation type="unfinished">Redirect target is empty.</translation>
+      <translation>O alvo de redirecionamento está vazio.</translation>
     </message>
     <message>
       <source>Target scheme must be http or https.</source>
-      <translation type="unfinished">Target scheme must be http or https.</translation>
+      <translation>O esquema de alvo deve ser http ou https.</translation>
     </message>
     <message>
       <source>Redirect target has no host.</source>
-      <translation type="unfinished">Redirect target has no host.</translation>
+      <translation>O alvo de redirecionamento não tem anfitrião.</translation>
     </message>
     <message>
       <source>Port must be a number between 1 and 65535.</source>
-      <translation type="unfinished">Port must be a number between 1 and 65535.</translation>
+      <translation>A porta deve ser um número entre 1 e 65535.</translation>
     </message>
     <message>
       <source>Match host is empty.</source>
-      <translation type="unfinished">Match host is empty.</translation>
+      <translation>O anfitrião da correspondência está vazio.</translation>
     </message>
     <message>
       <source>Match scheme must be http or https (or omit it).</source>
-      <translation type="unfinished">Match scheme must be http or https (or omit it).</translation>
+      <translation>O esquema de correspondência deve ser http ou https (ou omita-lo).</translation>
     </message>
     <message>
       <source>Match has no host.</source>
-      <translation type="unfinished">Match has no host.</translation>
+      <translation>A correspondência não tem anfitrião.</translation>
     </message>
     <message>
       <source>Match port must be a number between 1 and 65535.</source>
-      <translation type="unfinished">Match port must be a number between 1 and 65535.</translation>
+      <translation>A porta de correspondência deve ser um número entre 1 e 65535.</translation>
     </message>
     <message>
       <source>Row %1: %2</source>
-      <translation type="unfinished">Row %1: %2</translation>
+      <translation>Linha %1: %2</translation>
     </message>
     <message>
       <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
-      <translation type="unfinished">Row %1: duplicate entry for &apos;%2&apos;.</translation>
+      <translation>Linha %1: registo duplicado para &apos;%2&apos;.</translation>
     </message>
   </context>
   <context>
@@ -4212,35 +4212,35 @@ Selecione os teclados disponíveis para a introdução de texto. Os jogos poder�
     </message>
     <message>
       <source>Check for Pre-release and Canary updates at startup</source>
-      <translation type="unfinished">Check for Pre-release and Canary updates at startup</translation>
+      <translation>Verificar atualizações de Pré-lançamento e Experimentais no arranque</translation>
     </message>
     <message>
       <source>Check for Canary Updates</source>
-      <translation type="unfinished">Check for Canary Updates</translation>
+      <translation>Verificar Atualizações da versão Experimental</translation>
     </message>
     <message>
       <source>No canary builds found.</source>
-      <translation type="unfinished">No canary builds found.</translation>
+      <translation>Não foi encontrada nenhuma versão experimental.</translation>
     </message>
     <message>
       <source>You already have the latest canary version.</source>
-      <translation type="unfinished">You already have the latest canary version.</translation>
+      <translation>Já tem a última versão experimental.</translation>
     </message>
     <message>
       <source>Update Available (Canary)</source>
-      <translation type="unfinished">Update Available (Canary)</translation>
+      <translation>Atualização Disponível (Experimental)</translation>
     </message>
     <message>
       <source>No release notes.</source>
-      <translation type="unfinished">No release notes.</translation>
+      <translation>Sem notas de lançamento.</translation>
     </message>
     <message>
       <source>Downloading %1, please wait...</source>
-      <translation type="unfinished">Downloading %1, please wait...</translation>
+      <translation>A transferir %1, por favor, aguarde...</translation>
     </message>
     <message>
       <source>Canary updated successfully</source>
-      <translation type="unfinished">Canary updated successfully</translation>
+      <translation>Versão Experimental atualizada com sucesso</translation>
     </message>
   </context>
   <context>
