@@ -1448,7 +1448,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>&amp;Edit...</source>
-      <translation type="unfinished">&amp;Edit...</translation>
+      <translation>&amp;Edita...</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
@@ -1464,7 +1464,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>La descàrrega ha fallat</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
@@ -1562,7 +1562,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Enabled</source>
-      <translation type="unfinished">Enabled</translation>
+      <translation>Habilitat</translation>
     </message>
     <message>
       <source>Match (host / endpoint)</source>
@@ -1570,11 +1570,11 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Redirect to</source>
-      <translation type="unfinished">Redirect to</translation>
+      <translation>Redirigeix a</translation>
     </message>
     <message>
       <source>&amp;Add</source>
-      <translation type="unfinished">&amp;Add</translation>
+      <translation>&amp;Afegir</translation>
     </message>
     <message>
       <source>Add &amp;catch-all</source>
@@ -1582,23 +1582,23 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>&amp;Remove</source>
-      <translation type="unfinished">&amp;Remove</translation>
+      <translation>&amp;Suprimeix</translation>
     </message>
     <message>
       <source>&amp;Import...</source>
-      <translation type="unfinished">&amp;Import...</translation>
+      <translation>Importa...</translation>
     </message>
     <message>
       <source>&amp;Export...</source>
-      <translation type="unfinished">&amp;Export...</translation>
+      <translation>Exporta...</translation>
     </message>
     <message>
       <source>File: %1</source>
-      <translation type="unfinished">File: %1</translation>
+      <translation>Fitxer: %1</translation>
     </message>
     <message>
       <source>Open Folder</source>
-      <translation type="unfinished">Open Folder</translation>
+      <translation>Obre la carpeta</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
@@ -1622,7 +1622,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Import failed</source>
-      <translation type="unfinished">Import failed</translation>
+      <translation>La importació ha fallat</translation>
     </message>
     <message>
       <source>Could not open the selected file.</source>
@@ -1630,7 +1630,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Parse error</source>
-      <translation type="unfinished">Parse error</translation>
+      <translation>Error d'anàlisi</translation>
     </message>
     <message>
       <source>The selected file could not be parsed as JSON.</source>
@@ -1638,7 +1638,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Format error</source>
-      <translation type="unfinished">Format error</translation>
+      <translation>Error de format</translation>
     </message>
     <message>
       <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
@@ -1646,7 +1646,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Nothing to import</source>
-      <translation type="unfinished">Nothing to import</translation>
+      <translation>Res per importar</translation>
     </message>
     <message>
       <source>The selected file doesn&apos;t contain any valid entries.</source>
@@ -1662,15 +1662,15 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Replace All</source>
-      <translation type="unfinished">Replace All</translation>
+      <translation>Substituir-ho tot</translation>
     </message>
     <message>
       <source>Append</source>
-      <translation type="unfinished">Append</translation>
+      <translation>Afegeix</translation>
     </message>
     <message>
       <source>Import complete</source>
-      <translation type="unfinished">Import complete</translation>
+      <translation>Importació completada</translation>
     </message>
     <message>
       <source>Replaced the list with %1 imported entry/entries.</source>
@@ -1686,7 +1686,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot export</source>
-      <translation type="unfinished">Cannot export</translation>
+      <translation>No s'ha pogut exportar</translation>
     </message>
     <message>
       <source>Please fix the following before exporting:
@@ -1698,7 +1698,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Nothing to export</source>
-      <translation type="unfinished">Nothing to export</translation>
+      <translation>Res per exportar</translation>
     </message>
     <message>
       <source>The list doesn&apos;t have any entries yet.</source>
@@ -1710,7 +1710,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Export failed</source>
-      <translation type="unfinished">Export failed</translation>
+      <translation>Exportació fallida</translation>
     </message>
     <message>
       <source>Could not open the selected file for writing.</source>
@@ -1722,7 +1722,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Export complete</source>
-      <translation type="unfinished">Export complete</translation>
+      <translation>Exportació completada</translation>
     </message>
     <message>
       <source>Exported %1 entry/entries.</source>
@@ -1750,7 +1750,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot save</source>
-      <translation type="unfinished">Cannot save</translation>
+      <translation>No es pot desar</translation>
     </message>
     <message>
       <source>Please fix the following before saving:
@@ -1762,7 +1762,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Save failed</source>
-      <translation type="unfinished">Save failed</translation>
+      <translation>Error al desar</translation>
     </message>
     <message>
       <source>Could not open the file for writing:
@@ -1780,11 +1780,11 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Downloading...</source>
-      <translation type="unfinished">Downloading...</translation>
+      <translation>Descarregant...</translation>
     </message>
     <message>
       <source>Download complete</source>
-      <translation type="unfinished">Download complete</translation>
+      <translation>Descàrrega completa</translation>
     </message>
     <message>
       <source>%1
@@ -1800,7 +1800,7 @@ Loaded %2 entry/entries.</translation>
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>La descàrrega ha fallat</translation>
     </message>
   </context>
   <context>
@@ -2643,7 +2643,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Row %1: %2</source>
-      <translation type="unfinished">Row %1: %2</translation>
+      <translation>Fila %1: %2</translation>
     </message>
     <message>
       <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
@@ -4230,7 +4230,7 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
     </message>
     <message>
       <source>No release notes.</source>
-      <translation type="unfinished">No release notes.</translation>
+      <translation>No hi ha notes de la versió.</translation>
     </message>
     <message>
       <source>Downloading %1, please wait...</source>
