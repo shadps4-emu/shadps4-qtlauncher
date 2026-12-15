@@ -20,7 +20,7 @@ bool UserManager::AddUser(const User& user) {
     m_users.user.push_back(user);
 
     // Create user home directory and subfolders
-    const auto user_dir = EmulatorSettings.GetHomeDir() / std::to_string(user.user_id);
+    const auto user_dir = EmulatorSettings.GetHomeDir() / FormatUidHex(user.user_id);
 
     std::error_code ec;
     if (!std::filesystem::exists(user_dir)) {
@@ -40,11 +40,16 @@ bool UserManager::RemoveUser(s32 user_id) {
     if (it == m_users.user.end())
         return false; // not found
 
-    const auto user_dir = EmulatorSettings.GetHomeDir() / std::to_string(user_id);
+    const auto user_dir = EmulatorSettings.GetHomeDir() / FormatUidHex(user_id);
+    const auto legacy_user_dir = EmulatorSettings.GetHomeDir() / std::to_string(user_id);
 
     if (std::filesystem::exists(user_dir)) {
         std::error_code ec;
         std::filesystem::remove_all(user_dir, ec);
+    }
+    if (std::filesystem::exists(legacy_user_dir)) {
+        std::error_code ec;
+        std::filesystem::remove_all(legacy_user_dir, ec);
     }
 
     m_users.user.erase(it, m_users.user.end());
@@ -91,7 +96,7 @@ Users UserManager::CreateDefaultUsers() {
     Users default_users;
     default_users.user = {
         {
-            .user_id = 1000,
+            .user_id = USER_ID_MIN,
             .user_name = "shadPS4",
             .user_color = 1,
             .player_index = 1,
@@ -102,7 +107,7 @@ Users UserManager::CreateDefaultUsers() {
             .shadnet_enabled = false,
         },
         {
-            .user_id = 1001,
+            .user_id = USER_ID_MIN + 1,
             .user_name = "shadPS4-2",
             .user_color = 2,
             .player_index = 2,
@@ -113,7 +118,7 @@ Users UserManager::CreateDefaultUsers() {
             .shadnet_enabled = false,
         },
         {
-            .user_id = 1002,
+            .user_id = USER_ID_MIN + 2,
             .user_name = "shadPS4-3",
             .user_color = 3,
             .player_index = 3,
@@ -124,7 +129,7 @@ Users UserManager::CreateDefaultUsers() {
             .shadnet_enabled = false,
         },
         {
-            .user_id = 1003,
+            .user_id = USER_ID_MIN + 3,
             .user_name = "shadPS4-4",
             .user_color = 4,
             .player_index = 4,
@@ -136,18 +141,25 @@ Users UserManager::CreateDefaultUsers() {
         },
     };
 
-    for (auto& u : default_users.user) {
-        const auto user_dir = EmulatorSettings.GetHomeDir() / std::to_string(u.user_id);
+    return default_users;
+}
 
-        if (!std::filesystem::exists(user_dir)) {
-            std::filesystem::create_directory(user_dir);
-            std::filesystem::create_directory(user_dir / "savedata");
-            std::filesystem::create_directory(user_dir / "trophy");
-            std::filesystem::create_directory(user_dir / "inputs");
+void UserManager::EnsureUserDirectories() const {
+    const auto home_dir = EmulatorSettings.GetHomeDir();
+    std::error_code ec;
+    fs::create_directories(home_dir, ec);
+
+    for (const auto& u : m_users.user) {
+        if (u.user_id < 0) {
+            continue;
+        }
+        const auto user_dir = home_dir / FormatUidHex(u.user_id);
+        if (!fs::exists(user_dir, ec)) {
+            fs::create_directories(user_dir / "savedata", ec);
+            fs::create_directories(user_dir / "trophy", ec);
+            fs::create_directories(user_dir / "inputs", ec);
         }
     }
-
-    return default_users;
 }
 
 bool UserManager::SetDefaultUser(u32 user_id) {
@@ -179,10 +191,15 @@ std::vector<User> UserManager::GetValidUsers() const {
     result.reserve(m_users.user.size());
 
     const auto home_dir = EmulatorSettings.GetHomeDir();
+    const auto legacy_home_dir = Common::FS::GetUserPath(Common::FS::PathType::UserDir) / "home";
+    std::error_code ec;
 
     for (const auto& user : m_users.user) {
-        const auto user_dir = home_dir / std::to_string(user.user_id);
-        if (std::filesystem::exists(user_dir)) {
+        const auto hex_name = FormatUidHex(user.user_id);
+        const auto dec_name = std::to_string(user.user_id);
+        if (fs::exists(home_dir / hex_name, ec) || fs::exists(home_dir / dec_name, ec) ||
+            fs::exists(legacy_home_dir / hex_name, ec) ||
+            fs::exists(legacy_home_dir / dec_name, ec)) {
             result.push_back(user);
         }
     }
