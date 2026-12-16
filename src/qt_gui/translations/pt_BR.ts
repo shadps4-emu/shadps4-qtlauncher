@@ -1528,7 +1528,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Could not write %1</source>
-      <translation type="unfinished">Could not write %1</translation>
+      <translation>Não foi possível gravar %1</translation>
     </message>
     <message>
       <source>Downloaded host overrides for %1.</source>
@@ -1560,7 +1560,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Enabled</source>
-      <translation type="unfinished">Enabled</translation>
+      <translation>Ativado</translation>
     </message>
     <message>
       <source>Match (host / endpoint)</source>
@@ -1572,7 +1572,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Add</source>
-      <translation type="unfinished">&amp;Add</translation>
+      <translation>&amp;Adicionar</translation>
     </message>
     <message>
       <source>Add &amp;catch-all</source>
@@ -1580,15 +1580,15 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Remove</source>
-      <translation type="unfinished">&amp;Remove</translation>
+      <translation>&amp;Remover</translation>
     </message>
     <message>
       <source>&amp;Import...</source>
-      <translation type="unfinished">&amp;Import...</translation>
+      <translation>&amp;Importar...</translation>
     </message>
     <message>
       <source>&amp;Export...</source>
-      <translation type="unfinished">&amp;Export...</translation>
+      <translation>&amp;Exportar...</translation>
     </message>
     <message>
       <source>File: %1</source>
@@ -1596,7 +1596,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Open Folder</source>
-      <translation type="unfinished">Open Folder</translation>
+      <translation>Abrir Pasta</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
@@ -1612,15 +1612,15 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Import Host Overrides</source>
-      <translation type="unfinished">Import Host Overrides</translation>
+      <translation>Importar Substituições de Host</translation>
     </message>
     <message>
       <source>JSON Files (*.json);;All Files (*)</source>
-      <translation type="unfinished">JSON Files (*.json);;All Files (*)</translation>
+      <translation>Arquivos JSON (*.json);;Todos os Arquivos (*)</translation>
     </message>
     <message>
       <source>Import failed</source>
-      <translation type="unfinished">Import failed</translation>
+      <translation>Falha na importação</translation>
     </message>
     <message>
       <source>Could not open the selected file.</source>
@@ -1628,7 +1628,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Parse error</source>
-      <translation type="unfinished">Parse error</translation>
+      <translation>Erro de análise</translation>
     </message>
     <message>
       <source>The selected file could not be parsed as JSON.</source>
@@ -1636,7 +1636,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Format error</source>
-      <translation type="unfinished">Format error</translation>
+      <translation>Erro de formato</translation>
     </message>
     <message>
       <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
@@ -1644,7 +1644,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Nothing to import</source>
-      <translation type="unfinished">Nothing to import</translation>
+      <translation>Nada para importar</translation>
     </message>
     <message>
       <source>The selected file doesn&apos;t contain any valid entries.</source>
@@ -1660,11 +1660,11 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Replace All</source>
-      <translation type="unfinished">Replace All</translation>
+      <translation>Substituir Todos</translation>
     </message>
     <message>
       <source>Append</source>
-      <translation type="unfinished">Append</translation>
+      <translation>Anexar</translation>
     </message>
     <message>
       <source>Import complete</source>
@@ -1684,7 +1684,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot export</source>
-      <translation type="unfinished">Cannot export</translation>
+      <translation>Não é possível exportar</translation>
     </message>
     <message>
       <source>Please fix the following before exporting:
@@ -1696,7 +1696,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Nothing to export</source>
-      <translation type="unfinished">Nothing to export</translation>
+      <translation>Nada para exportar</translation>
     </message>
     <message>
       <source>The list doesn&apos;t have any entries yet.</source>
@@ -1704,11 +1704,11 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Export Host Overrides</source>
-      <translation type="unfinished">Export Host Overrides</translation>
+      <translation>Exportar Substituições de Host</translation>
     </message>
     <message>
       <source>Export failed</source>
-      <translation type="unfinished">Export failed</translation>
+      <translation>Falha na exportação</translation>
     </message>
     <message>
       <source>Could not open the selected file for writing.</source>
@@ -1720,7 +1720,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Export complete</source>
-      <translation type="unfinished">Export complete</translation>
+      <translation>Exportação concluída</translation>
     </message>
     <message>
       <source>Exported %1 entry/entries.</source>
@@ -1748,7 +1748,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot save</source>
-      <translation type="unfinished">Cannot save</translation>
+      <translation>Não é possível salvar</translation>
     </message>
     <message>
       <source>Please fix the following before saving:
@@ -1760,7 +1760,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Save failed</source>
-      <translation type="unfinished">Save failed</translation>
+      <translation>Falha ao salvar</translation>
     </message>
     <message>
       <source>Could not open the file for writing:
@@ -1778,7 +1778,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Downloading...</source>
-      <translation type="unfinished">Downloading...</translation>
+      <translation>Transferindo...</translation>
     </message>
     <message>
       <source>Download complete</source>
@@ -2641,11 +2641,11 @@ Pastas processadas: %1</translation>
     </message>
     <message>
       <source>Row %1: %2</source>
-      <translation type="unfinished">Row %1: %2</translation>
+      <translation>Linha %1: %2</translation>
     </message>
     <message>
       <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
-      <translation type="unfinished">Row %1: duplicate entry for &apos;%2&apos;.</translation>
+      <translation>Linha %1: entrada duplicada para &apos;%2&apos;.</translation>
     </message>
   </context>
   <context>
