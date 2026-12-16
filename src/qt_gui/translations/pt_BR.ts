@@ -1520,7 +1520,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>The published file is not a JSON object.</source>
-      <translation>O arquivo publicado não é um JSON válido.</translation>
+      <translation>O arquivo publicado não é um objeto JSON.</translation>
     </message>
     <message>
       <source>The published file is not valid JSON.</source>
