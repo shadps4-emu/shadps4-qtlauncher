@@ -1510,7 +1510,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Download failed: %1</source>
-      <translation type="unfinished">Download failed: %1</translation>
+      <translation>La descàrrega ha fallat: %1</translation>
     </message>
     <message>
       <source>Download failed: unexpected HTTP status %1.</source>
@@ -1530,7 +1530,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Could not write %1</source>
-      <translation type="unfinished">Could not write %1</translation>
+      <translation>No és possible escriure %1</translation>
     </message>
     <message>
       <source>Downloaded host overrides for %1.</source>
@@ -1578,7 +1578,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Add &amp;catch-all</source>
-      <translation type="unfinished">Add &amp;catch-all</translation>
+      <translation>Afegeix una &amp;regla general</translation>
     </message>
     <message>
       <source>&amp;Remove</source>
@@ -1606,7 +1606,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Catch-all exists</source>
-      <translation type="unfinished">Catch-all exists</translation>
+      <translation>Regla general existent</translation>
     </message>
     <message>
       <source>A catch-all (*) row already exists.</source>
@@ -1614,7 +1614,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Import Host Overrides</source>
-      <translation type="unfinished">Import Host Overrides</translation>
+      <translation>Importa els reemplaçaments d'amfitrió</translation>
     </message>
     <message>
       <source>JSON Files (*.json);;All Files (*)</source>
@@ -1706,7 +1706,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Export Host Overrides</source>
-      <translation type="unfinished">Export Host Overrides</translation>
+      <translation>Exporta els reemplaçaments d'amfitrió</translation>
     </message>
     <message>
       <source>Export failed</source>
@@ -1796,7 +1796,7 @@ Loaded %2 entry/entries.</translation>
     </message>
     <message>
       <source>Nothing to download</source>
-      <translation type="unfinished">Nothing to download</translation>
+      <translation>No hi ha res per descarregar</translation>
     </message>
     <message>
       <source>Download failed</source>
@@ -2627,7 +2627,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Match host is empty.</source>
-      <translation type="unfinished">Match host is empty.</translation>
+      <translation>L'amfitrió a coincidir està buit.</translation>
     </message>
     <message>
       <source>Match scheme must be http or https (or omit it).</source>
@@ -2635,7 +2635,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Match has no host.</source>
-      <translation type="unfinished">Match has no host.</translation>
+      <translation>No hi ha correspondència en l'amfitrió.</translation>
     </message>
     <message>
       <source>Match port must be a number between 1 and 65535.</source>
