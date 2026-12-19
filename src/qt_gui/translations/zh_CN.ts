@@ -865,7 +865,7 @@ Please enter your keys and save them.</source>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>兼容性</translation>
     </message>
   </context>
   <context>
@@ -1394,51 +1394,51 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Open Game Path</source>
-      <translation type="unfinished">Open Game Path</translation>
+      <translation>打开游戏路径</translation>
     </message>
     <message>
       <source>Open Update Path</source>
-      <translation type="unfinished">Open Update Path</translation>
+      <translation>打开更新路径</translation>
     </message>
     <message>
       <source>Open Mods Path</source>
-      <translation type="unfinished">Open Mods Path</translation>
+      <translation>打开模组路径</translation>
     </message>
     <message>
       <source>Open DLC Path</source>
-      <translation type="unfinished">Open DLC Path</translation>
+      <translation>打开 DLC 路径</translation>
     </message>
     <message>
       <source>Open Save Data Path</source>
-      <translation type="unfinished">Open Save Data Path</translation>
+      <translation>打开存档数据路径</translation>
     </message>
     <message>
       <source>Open Log Path</source>
-      <translation type="unfinished">Open Log Path</translation>
+      <translation>打开日志路径</translation>
     </message>
     <message>
       <source>This game has no game path to open!</source>
-      <translation type="unfinished">This game has no game path to open!</translation>
+      <translation>此游戏没有可打开的游戏路径！</translation>
     </message>
     <message>
       <source>This game has no update path to open!</source>
-      <translation type="unfinished">This game has no update path to open!</translation>
+      <translation>此游戏没有可打开的更新路径！</translation>
     </message>
     <message>
       <source>This game has no mods path to open!</source>
-      <translation type="unfinished">This game has no mods path to open!</translation>
+      <translation>此游戏没有可打开的模组路径！</translation>
     </message>
     <message>
       <source>This game has no DLC path to open!</source>
-      <translation type="unfinished">This game has no DLC path to open!</translation>
+      <translation>此游戏没有可打开的DLC路径！</translation>
     </message>
     <message>
       <source>This game has no save path to open!</source>
-      <translation type="unfinished">This game has no save path to open!</translation>
+      <translation>此游戏没有可打开的存档数据路径！</translation>
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>以无补丁方式启动</translation>
     </message>
     <message>
       <source>Network &amp;Host Overrides</source>
@@ -1450,7 +1450,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;从shad-net上下载</translation>
     </message>
     <message>
       <source>Replace local overrides?</source>
@@ -1462,7 +1462,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>下载失败</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
@@ -1560,7 +1560,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Enabled</source>
-      <translation type="unfinished">Enabled</translation>
+      <translation>已启用</translation>
     </message>
     <message>
       <source>Match (host / endpoint)</source>
@@ -1568,7 +1568,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Redirect to</source>
-      <translation type="unfinished">Redirect to</translation>
+      <translation>重定向至</translation>
     </message>
     <message>
       <source>&amp;Add</source>
@@ -1580,7 +1580,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Remove</source>
-      <translation type="unfinished">&amp;Remove</translation>
+      <translation>&amp;删除</translation>
     </message>
     <message>
       <source>&amp;Import...</source>
@@ -1588,19 +1588,19 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Export...</source>
-      <translation type="unfinished">&amp;Export...</translation>
+      <translation>&amp;导出……</translation>
     </message>
     <message>
       <source>File: %1</source>
-      <translation type="unfinished">File: %1</translation>
+      <translation>文件：%1</translation>
     </message>
     <message>
       <source>Open Folder</source>
-      <translation type="unfinished">Open Folder</translation>
+      <translation>打开文件夹</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;从shad-net上下载</translation>
     </message>
     <message>
       <source>Catch-all exists</source>
@@ -1748,25 +1748,24 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot save</source>
-      <translation type="unfinished">Cannot save</translation>
+      <translation>无法保存</translation>
     </message>
     <message>
       <source>Please fix the following before saving:
 
 %1</source>
-      <translation type="unfinished">Please fix the following before saving:
+      <translation>请在保存前修复以下内容:
 
 %1</translation>
     </message>
     <message>
       <source>Save failed</source>
-      <translation type="unfinished">Save failed</translation>
+      <translation>保存失败</translation>
     </message>
     <message>
       <source>Could not open the file for writing:
 %1</source>
-      <translation type="unfinished">Could not open the file for writing:
-%1</translation>
+      <translation>无法打开文件进行读取：%1</translation>
     </message>
     <message>
       <source>Replace local overrides?</source>
@@ -1778,11 +1777,11 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Downloading...</source>
-      <translation type="unfinished">Downloading...</translation>
+      <translation>下载中……</translation>
     </message>
     <message>
       <source>Download complete</source>
-      <translation type="unfinished">Download complete</translation>
+      <translation>下载完成</translation>
     </message>
     <message>
       <source>%1
@@ -1798,7 +1797,7 @@ Loaded %2 entry/entries.</translation>
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>下载失败</translation>
     </message>
   </context>
   <context>
@@ -2558,7 +2557,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Update files.json (Patches)</source>
-      <translation type="unfinished">Update files.json (Patches)</translation>
+      <translation>更新 files.json(补丁)</translation>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
@@ -3554,15 +3553,15 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Red Zone CPU Patches</source>
-      <translation type="unfinished">Red Zone CPU Patches</translation>
+      <translation>CPU红区补丁</translation>
     </message>
     <message>
       <source>Enable Red Zone CPU Patches</source>
-      <translation type="unfinished">Enable Red Zone CPU Patches</translation>
+      <translation>启用CPU红区补丁</translation>
     </message>
     <message>
       <source>Network</source>
-      <translation type="unfinished">Network</translation>
+      <translation>网络</translation>
     </message>
     <message>
       <source>Network Settings</source>
@@ -3618,11 +3617,11 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>启用 FSR:\n使用FidelityFX 超级分辨率将游戏图像拉伸至窗口大小。\n当游戏分辨率和窗口相同时，跳过此操作。</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>启用 RCAS（锐化）:\n在FSR超分之后锐化画面\n只在FSR启用并有效时应用。</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
@@ -3630,7 +3629,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>音频后端：\n选择用于播放游戏音频的库，SDL或OpenAL。\n音频设备列表会随后端切换而变化。</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
@@ -3646,7 +3645,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>直接使用 PC 键盘输入。游戏可以禁用外部键盘输入。</translation>
     </message>
     <message>
       <source>Direct Input</source>
@@ -3658,7 +3657,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>选择语言……</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
