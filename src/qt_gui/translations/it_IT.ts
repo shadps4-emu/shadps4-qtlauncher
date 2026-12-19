@@ -869,7 +869,7 @@ Inserisci le chiavi e salvale.</translation>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Compatibilità</translation>
     </message>
   </context>
   <context>
@@ -1442,6 +1442,34 @@ Questo gioco ha una cartella di aggiornamento/patch separata. Solo il gioco di b
       <source>Launch without patches</source>
       <translation>Avvia senza patch</translation>
     </message>
+    <message>
+      <source>Network &amp;Host Overrides</source>
+      <translation>Override &amp;Host Di Rete</translation>
+    </message>
+    <message>
+      <source>&amp;Edit...</source>
+      <translation>&amp;Modifica...</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Scarica da shad-net</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Sostituire override locali?</translation>
+    </message>
+    <message>
+      <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>%1 ha sovrascritto l'host che hai modificato. Sostituirli con la versione pubblicata su shad-net?</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>Scaricamento fallito</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Override Host Di Rete</translation>
+    </message>
   </context>
   <context>
     <name>HelpDialog</name>
@@ -1464,6 +1492,315 @@ Questo gioco ha una cartella di aggiornamento/patch separata. Solo il gioco di b
     <message>
       <source>Keybindings</source>
       <translation>Associazioni dei pulsanti</translation>
+    </message>
+  </context>
+  <context>
+    <name>HostOverridesDialog</name>
+    <message>
+      <source>&apos;%1&apos; is not a valid title id.</source>
+      <translation>&apos;%1&apos; non è un id titolo valido.</translation>
+    </message>
+    <message>
+      <source>%1 already has locally edited host overrides; they were left unchanged.</source>
+      <translation>%1 ha già modificato localmente gli override degli host; sono rimasti invariati.</translation>
+    </message>
+    <message>
+      <source>No host overrides are published for %1 yet.</source>
+      <translation>Nessun override host è stato ancora pubblicato per %1.</translation>
+    </message>
+    <message>
+      <source>Download failed: %1</source>
+      <translation>Download non riuscito: %1</translation>
+    </message>
+    <message>
+      <source>Download failed: unexpected HTTP status %1.</source>
+      <translation>Download non riuscito: stato HTTP inatteso %1.</translation>
+    </message>
+    <message>
+      <source>The published file is too large (%1 bytes).</source>
+      <translation>Il file pubblicato è troppo grande (%1 byte).</translation>
+    </message>
+    <message>
+      <source>The published file is not a JSON object.</source>
+      <translation>Il file pubblicato non è un oggetto JSON.</translation>
+    </message>
+    <message>
+      <source>The published file is not valid JSON.</source>
+      <translation>Il file pubblicato non è un JSON valido.</translation>
+    </message>
+    <message>
+      <source>Could not write %1</source>
+      <translation>Impossibile scrivere %1</translation>
+    </message>
+    <message>
+      <source>Downloaded host overrides for %1.</source>
+      <translation>Override host scaricati per %1.</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1</source>
+      <translation>Override Host Di Rete - %1</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1 (%2)</source>
+      <translation>Override Host Di Rete - %1 (%2)</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Override Host Di Rete</translation>
+    </message>
+    <message>
+      <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
+      <translation>Reindirizza le richieste di rete di un gioco a un server diverso (ad esempio un server privato locale). Ogni riga mappa un &lt;b&gt;abbinamento&lt;/b&gt; ad un &lt;b&gt; target reindirizzato&lt;/b&gt;. Gli abbinamenti sono ordinati per prime in ordine specifico:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Gli obiettivi appaiono come &lt;tt&gt;host&lt;/tt&gt; &lt;tt&gt;host:port&lt;/tt&gt;o &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Le righe non selezionate sono salvate ma ignorate dall'emulatore.</translation>
+    </message>
+    <message>
+      <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
+      <translation>Per impostare o scaricare override per un singolo gioco, fare clic con il pulsante destro del mouse nella lista dei giochi e scegliere &lt;b&gt;Override host di rete&lt;/b&gt;.</translation>
+    </message>
+    <message>
+      <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
+      <translation>Questi override si applicano solo a questo gioco e sostituiscono la lista globale durante l'esecuzione. Usa &lt;b&gt;Download da shad-net&lt;/b&gt; per ottenere le override pubblicate per questo gioco su &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Il salvataggio di una lista vuota rimuove il file per gioco, quindi l'elenco globale viene nuovamente utilizzato.</translation>
+    </message>
+    <message>
+      <source>Enabled</source>
+      <translation>Abilitato</translation>
+    </message>
+    <message>
+      <source>Match (host / endpoint)</source>
+      <translation>Corrispondenza (host / endpoint)</translation>
+    </message>
+    <message>
+      <source>Redirect to</source>
+      <translation>Reindirizza a</translation>
+    </message>
+    <message>
+      <source>&amp;Add</source>
+      <translation>&amp;Aggiungi</translation>
+    </message>
+    <message>
+      <source>Add &amp;catch-all</source>
+      <translation>Aggiungi &amp;catch-all</translation>
+    </message>
+    <message>
+      <source>&amp;Remove</source>
+      <translation>&amp;Rimuovi</translation>
+    </message>
+    <message>
+      <source>&amp;Import...</source>
+      <translation>&amp;Importa...</translation>
+    </message>
+    <message>
+      <source>&amp;Export...</source>
+      <translation>&amp;Esporta...</translation>
+    </message>
+    <message>
+      <source>File: %1</source>
+      <translation>File: %1</translation>
+    </message>
+    <message>
+      <source>Open Folder</source>
+      <translation>Apri Cartella</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Scarica da shad-net</translation>
+    </message>
+    <message>
+      <source>Catch-all exists</source>
+      <translation>Catch-all esiste</translation>
+    </message>
+    <message>
+      <source>A catch-all (*) row already exists.</source>
+      <translation>Esiste già una riga catch-all (*).</translation>
+    </message>
+    <message>
+      <source>Import Host Overrides</source>
+      <translation>Importa Overrides Host</translation>
+    </message>
+    <message>
+      <source>JSON Files (*.json);;All Files (*)</source>
+      <translation>File JSON (*.json);;Tutti I File (*)</translation>
+    </message>
+    <message>
+      <source>Import failed</source>
+      <translation>Importazione fallita</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file.</source>
+      <translation>Impossibile aprire il file selezionato.</translation>
+    </message>
+    <message>
+      <source>Parse error</source>
+      <translation>Errore di interpretazione</translation>
+    </message>
+    <message>
+      <source>The selected file could not be parsed as JSON.</source>
+      <translation>Il file selezionato non può essere interpretato come JSON.</translation>
+    </message>
+    <message>
+      <source>Format error</source>
+      <translation>Errore formato</translation>
+    </message>
+    <message>
+      <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
+      <translation>Il file selezionato deve essere un oggetto JSON che mappa le chiavi delle corrispondenze per reindirizzare gli obiettivi, come host_overrides.json.</translation>
+    </message>
+    <message>
+      <source>Nothing to import</source>
+      <translation>Nulla da importare</translation>
+    </message>
+    <message>
+      <source>The selected file doesn&apos;t contain any valid entries.</source>
+      <translation>Il file selezionato non contiene voci valide.</translation>
+    </message>
+    <message>
+      <source>Found %1 entry/entries in the selected file.
+
+Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</source>
+      <translation>Trovate voci %1 nel file selezionato.
+
+Sostituire completamente la lista attuale, o aggiungere queste voci ad essa (le voci la cui corrispondenza esiste già nella lista saranno saltate)?</translation>
+    </message>
+    <message>
+      <source>Replace All</source>
+      <translation>Sostituisci Tutti</translation>
+    </message>
+    <message>
+      <source>Append</source>
+      <translation>Aggiungere</translation>
+    </message>
+    <message>
+      <source>Import complete</source>
+      <translation>Importazione completata</translation>
+    </message>
+    <message>
+      <source>Replaced the list with %1 imported entry/entries.</source>
+      <translation>Sostituito l'elenco con %1 ingresso/voci importate.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries. Skipped %2 already in the list.</source>
+      <translation>Aggiunto %1 nuovo ingresso/entrate. Saltato %2 già nella lista.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries.</source>
+      <translation>Aggiunto %1 nuovo ingresso/voci.</translation>
+    </message>
+    <message>
+      <source>Cannot export</source>
+      <translation>Impossibile esportare</translation>
+    </message>
+    <message>
+      <source>Please fix the following before exporting:
+
+%1</source>
+      <translation>Si prega di correggere quanto segue prima di esportare:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Nothing to export</source>
+      <translation>Niente da esportare</translation>
+    </message>
+    <message>
+      <source>The list doesn&apos;t have any entries yet.</source>
+      <translation>La lista non ha ancora nessuna voce.</translation>
+    </message>
+    <message>
+      <source>Export Host Overrides</source>
+      <translation>Esporta Overrides Host</translation>
+    </message>
+    <message>
+      <source>Export failed</source>
+      <translation>Esportazione non riuscita</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file for writing.</source>
+      <translation>Impossibile aprire il file selezionato per la scrittura.</translation>
+    </message>
+    <message>
+      <source>An error occurred while writing.</source>
+      <translation>Si è verificato un errore durante la scrittura.</translation>
+    </message>
+    <message>
+      <source>Export complete</source>
+      <translation>Esportazione completata</translation>
+    </message>
+    <message>
+      <source>Exported %1 entry/entries.</source>
+      <translation>Esportate Entrata/voci %1.</translation>
+    </message>
+    <message>
+      <source>No per-game file yet: this game uses the global host overrides.</source>
+      <translation>Non esiste ancora nessun file per-gioco: questo gioco utilizza gli override host globali.</translation>
+    </message>
+    <message>
+      <source>Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</source>
+      <translation>Fonte: scaricato da shad-net. L'emulatore può aggiornarlo automaticamente; il salvataggio delle modifiche lo rende locale.</translation>
+    </message>
+    <message>
+      <source>Source: local file (edited by you). It is never replaced automatically.</source>
+      <translation>Fonte: file locale (modificato da te). Non viene mai sostituito automaticamente.</translation>
+    </message>
+    <message>
+      <source>The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</source>
+      <translation>L'host_overrides.json esistente non può essere analizzato. A partire da una lista vuota; il salvataggio sovrascriverà il file.</translation>
+    </message>
+    <message>
+      <source>host_overrides.json must be a JSON object. Starting empty.</source>
+      <translation>host_overrides.json deve essere un oggetto JSON. Avvio vuoto.</translation>
+    </message>
+    <message>
+      <source>Cannot save</source>
+      <translation>Non è possibile salvare</translation>
+    </message>
+    <message>
+      <source>Please fix the following before saving:
+
+%1</source>
+      <translation>Si prega di correggere quanto segue prima di salvare:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Save failed</source>
+      <translation>Salvataggio fallito</translation>
+    </message>
+    <message>
+      <source>Could not open the file for writing:
+%1</source>
+      <translation>Impossibile aprire il file per la scrittura:
+%1</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Sostituire override locali?</translation>
+    </message>
+    <message>
+      <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>Questo gioco ha override host che hai modificato tu. Sostituirli con la versione pubblicata su shad-net?</translation>
+    </message>
+    <message>
+      <source>Downloading...</source>
+      <translation>Download in corso...</translation>
+    </message>
+    <message>
+      <source>Download complete</source>
+      <translation>Download completato</translation>
+    </message>
+    <message>
+      <source>%1
+
+Loaded %2 entry/entries.</source>
+      <translation>%1
+
+Entrata/Voci caricate %2.</translation>
+    </message>
+    <message>
+      <source>Nothing to download</source>
+      <translation>Nulla da scaricare</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>Scaricamento fallito</translation>
     </message>
   </context>
   <context>
@@ -2227,7 +2564,15 @@ Cartelle elaborate: %1</translation>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>Mostra seriale nella Vista Griglia</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Override Host Di Rete</translation>
+    </message>
+    <message>
+      <source>Redirect game network traffic to another server</source>
+      <translation>Reindirizza il traffico di rete di gioco a un altro server</translation>
     </message>
   </context>
   <context>
@@ -2254,15 +2599,55 @@ Cartelle elaborate: %1</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Inglese e lingua della console</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>%1 lingue selezionate</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>Lingue Di Inserimento Testo</translation>
+    </message>
+    <message>
+      <source>Redirect target is empty.</source>
+      <translation>L'obiettivo di reindirizzamento è vuoto.</translation>
+    </message>
+    <message>
+      <source>Target scheme must be http or https.</source>
+      <translation>Lo schema di destinazione deve essere http o https.</translation>
+    </message>
+    <message>
+      <source>Redirect target has no host.</source>
+      <translation>Il bersaglio di reindirizzamento non ha host.</translation>
+    </message>
+    <message>
+      <source>Port must be a number between 1 and 65535.</source>
+      <translation>La porta deve essere un numero compreso tra 1 e 65535.</translation>
+    </message>
+    <message>
+      <source>Match host is empty.</source>
+      <translation>L'host della partita è vuoto.</translation>
+    </message>
+    <message>
+      <source>Match scheme must be http or https (or omit it).</source>
+      <translation>Lo schema di corrispondenza deve essere http o https (o ometterlo).</translation>
+    </message>
+    <message>
+      <source>Match has no host.</source>
+      <translation>La partita non ha host.</translation>
+    </message>
+    <message>
+      <source>Match port must be a number between 1 and 65535.</source>
+      <translation>La porta della partita deve essere un numero compreso tra 1 e 65535.</translation>
+    </message>
+    <message>
+      <source>Row %1: %2</source>
+      <translation>Riga %1: %2</translation>
+    </message>
+    <message>
+      <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
+      <translation>Riga %1: voce duplicata per &apos;%2&apos;.</translation>
     </message>
   </context>
   <context>
@@ -3257,55 +3642,55 @@ Cartelle elaborate: %1</translation>
     </message>
     <message>
       <source>Text Input (IME)</source>
-      <translation type="unfinished">Text Input (IME)</translation>
+      <translation>Inserimento Testo (IME)</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Digitare direttamente utilizzando una tastiera del PC. I giochi possono disabilitare l'input esterno della tastiera.</translation>
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>Input Diretto</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>Inglese e lingua della console</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>Seleziona lingue...</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+      <translation>Percorso Dizionari IME PS4</translation>
     </message>
     <message>
       <source>Use English and the console language</source>
-      <translation type="unfinished">Use English and the console language</translation>
+      <translation>Usa l'inglese e la lingua della console</translation>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation type="unfinished">Select the IME dictionary folder</translation>
+      <translation>Seleziona la cartella del dizionario IME</translation>
     </message>
     <message>
       <source>Direct Input:
 Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Direct Input:
-Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>Input Diretto:
+Digita direttamente utilizzando una tastiera del PC. I giochi possono disabilitare l'input esterno della tastiera.</translation>
     </message>
     <message>
       <source>Text Input Languages:
 Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
-      <translation type="unfinished">Text Input Languages:
-Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+      <translation>Lingue di immissione testo:
+Seleziona le tastiere disponibili per la voce di testo. I giochi possono limitare queste lingue o richiedere un set diverso.</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+      <translation>Percorso Dizionari IME PS4:\nLa cartella contenente i dizionari IME della console. Seleziona preinst/priv/ime/dic dal dump proveniente dalla vostra console.</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>Esplora:\nEsplora una cartella da impostare come percorso dei dizionari IME.</translation>
     </message>
   </context>
   <context>
@@ -3553,15 +3938,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>Lingue Di Inserimento Testo...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>Usa le lingue di input predefinite</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>Lingue Di Inserimento Testo - %1</translation>
     </message>
   </context>
   <context>
@@ -3613,10 +3998,6 @@ Select the keyboards available for text entry. Games can restrict these language
     <message>
       <source>Download</source>
       <translation>Scarica</translation>
-    </message>
-    <message>
-      <source>Check for Pre-release updates at startup</source>
-      <translation>Controlla gli aggiornamenti Pre-rilascio all'avvio</translation>
     </message>
     <message>
       <source>Check for Pre-release Updates</source>
@@ -3827,6 +4208,38 @@ Select the keyboards available for text entry. Games can restrict these language
     <message>
       <source>Downloading Pre-release (Nightly), please wait...</source>
       <translation>Scaricamento versione Pre-rilascio (Nightly), attendere prego...</translation>
+    </message>
+    <message>
+      <source>Check for Pre-release and Canary updates at startup</source>
+      <translation>Controlla gli aggiornamenti di Pre-rilascio e Canary all'avvio</translation>
+    </message>
+    <message>
+      <source>Check for Canary Updates</source>
+      <translation>Controlla aggiornamenti Canary</translation>
+    </message>
+    <message>
+      <source>No canary builds found.</source>
+      <translation>Nessuna build canary trovata.</translation>
+    </message>
+    <message>
+      <source>You already have the latest canary version.</source>
+      <translation>Hai già l'ultima versione canary.</translation>
+    </message>
+    <message>
+      <source>Update Available (Canary)</source>
+      <translation>Aggiornamento Disponibile (Canary)</translation>
+    </message>
+    <message>
+      <source>No release notes.</source>
+      <translation>Nessuna nota di rilascio.</translation>
+    </message>
+    <message>
+      <source>Downloading %1, please wait...</source>
+      <translation>Scaricamento %1, attendere prego...</translation>
+    </message>
+    <message>
+      <source>Canary updated successfully</source>
+      <translation>Canary aggiornata con successo</translation>
     </message>
   </context>
   <context>
