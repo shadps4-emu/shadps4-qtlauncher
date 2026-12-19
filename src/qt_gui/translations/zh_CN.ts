@@ -1390,7 +1390,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Open Path...</source>
-      <translation type="unfinished">Open Path...</translation>
+      <translation>打开路径…</translation>
     </message>
     <message>
       <source>Open Game Path</source>
@@ -1446,7 +1446,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Edit...</source>
-      <translation type="unfinished">&amp;Edit...</translation>
+      <translation>&amp;编辑…</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
@@ -1584,11 +1584,11 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Import...</source>
-      <translation type="unfinished">&amp;Import...</translation>
+      <translation>&amp;导入…</translation>
     </message>
     <message>
       <source>&amp;Export...</source>
-      <translation>&amp;导出……</translation>
+      <translation>&amp;导出…</translation>
     </message>
     <message>
       <source>File: %1</source>
@@ -1628,7 +1628,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Parse error</source>
-      <translation type="unfinished">Parse error</translation>
+      <translation>解析错误</translation>
     </message>
     <message>
       <source>The selected file could not be parsed as JSON.</source>
@@ -1636,7 +1636,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Format error</source>
-      <translation type="unfinished">Format error</translation>
+      <translation>格式错误</translation>
     </message>
     <message>
       <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
@@ -1660,7 +1660,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Replace All</source>
-      <translation type="unfinished">Replace All</translation>
+      <translation>全部替换</translation>
     </message>
     <message>
       <source>Append</source>
@@ -1684,19 +1684,19 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot export</source>
-      <translation type="unfinished">Cannot export</translation>
+      <translation>无法导出</translation>
     </message>
     <message>
       <source>Please fix the following before exporting:
 
 %1</source>
-      <translation type="unfinished">Please fix the following before exporting:
+      <translation>请在导出前修复以下内容:
 
 %1</translation>
     </message>
     <message>
       <source>Nothing to export</source>
-      <translation type="unfinished">Nothing to export</translation>
+      <translation>没有可导出的内容</translation>
     </message>
     <message>
       <source>The list doesn&apos;t have any entries yet.</source>
@@ -2169,11 +2169,11 @@ Loaded %2 entry/entries.</translation>
     </message>
     <message>
       <source>Open Log File</source>
-      <translation type="unfinished">Open Log File</translation>
+      <translation>打开日志文件</translation>
     </message>
     <message>
       <source>Could not open the log file.</source>
-      <translation type="unfinished">Could not open the log file.</translation>
+      <translation>无法打开日志文件。</translation>
     </message>
   </context>
   <context>
@@ -2543,11 +2543,11 @@ Please install Rosetta 2 from Terminal using &apos;softwareupdate --install-rose
     </message>
     <message>
       <source>Patches directory does not exist.</source>
-      <translation type="unfinished">Patches directory does not exist.</translation>
+      <translation>补丁目录不存在。</translation>
     </message>
     <message>
       <source>Update files.json</source>
-      <translation type="unfinished">Update files.json</translation>
+      <translation>更新files.json</translation>
     </message>
     <message>
       <source>Processing complete.
@@ -3565,7 +3565,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Network Settings</source>
-      <translation type="unfinished">Network Settings</translation>
+      <translation>网络设置</translation>
     </message>
     <message>
       <source>Set Network Connected Status as True</source>
@@ -3573,7 +3573,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Disable HTTPS</source>
-      <translation type="unfinished">Disable HTTPS</translation>
+      <translation>禁用HTTPS</translation>
     </message>
     <message>
       <source>P2P Port</source>
@@ -3585,23 +3585,23 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>PS4 Fonts Path</source>
-      <translation type="unfinished">PS4 Fonts Path</translation>
+      <translation>PS4 字体路径</translation>
     </message>
     <message>
       <source>Select the fonts folder</source>
-      <translation type="unfinished">Select the fonts folder</translation>
+      <translation>选择字体文件夹</translation>
     </message>
     <message>
       <source>PS4 Fonts Path:\nThe folder where PS4 system fonts are loaded from.</source>
-      <translation type="unfinished">PS4 Fonts Path:\nThe folder where PS4 system fonts are loaded from.</translation>
+      <translation>PS4字体路径：\n用于加载PS4系统字体的文件夹。</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the fonts path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the fonts path.</translation>
+      <translation>浏览：\n浏览并选择一个文件夹以设置为字体路径。</translation>
     </message>
     <message>
       <source>Enable Shader Patches</source>
-      <translation type="unfinished">Enable Shader Patches</translation>
+      <translation>启用着色器补丁</translation>
     </message>
     <message>
       <source>Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</source>
@@ -3609,11 +3609,11 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>显示模式：\n窗口：在可调整大小的窗口中运行游戏。\n全屏：在显示平当前显示模式下的全屏。\n无边框全屏：桌面分辨率下的无边界全屏窗口。</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>FSR 设置：\nFSR 将游戏的图像放大到窗口大小，RCAS对其进行锐化。\n只有当窗口大于游戏分辨率时才会产生影响。</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
@@ -3657,7 +3657,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation>选择语言……</translation>
+      <translation>选择语言…</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
@@ -4209,35 +4209,35 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Check for Pre-release and Canary updates at startup</source>
-      <translation type="unfinished">Check for Pre-release and Canary updates at startup</translation>
+      <translation>启动时检查预发布和金丝雀版本更新</translation>
     </message>
     <message>
       <source>Check for Canary Updates</source>
-      <translation type="unfinished">Check for Canary Updates</translation>
+      <translation>检查金丝雀版本更新</translation>
     </message>
     <message>
       <source>No canary builds found.</source>
-      <translation type="unfinished">No canary builds found.</translation>
+      <translation>没有找到金丝雀版本。</translation>
     </message>
     <message>
       <source>You already have the latest canary version.</source>
-      <translation type="unfinished">You already have the latest canary version.</translation>
+      <translation>您已经是最新的金丝雀版本。</translation>
     </message>
     <message>
       <source>Update Available (Canary)</source>
-      <translation type="unfinished">Update Available (Canary)</translation>
+      <translation>可用更新(金丝雀版本)</translation>
     </message>
     <message>
       <source>No release notes.</source>
-      <translation type="unfinished">No release notes.</translation>
+      <translation>没有发布说明。</translation>
     </message>
     <message>
       <source>Downloading %1, please wait...</source>
-      <translation type="unfinished">Downloading %1, please wait...</translation>
+      <translation>正在下载 %1 ，请稍候……</translation>
     </message>
     <message>
       <source>Canary updated successfully</source>
-      <translation type="unfinished">Canary updated successfully</translation>
+      <translation>金丝雀版本已成功更新</translation>
     </message>
   </context>
   <context>
