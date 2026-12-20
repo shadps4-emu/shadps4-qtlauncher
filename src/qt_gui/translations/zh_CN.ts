@@ -1286,11 +1286,11 @@ Please enter your keys and save them.</source>
     </message>
     <message>
       <source>Add with Selected Emulator Version</source>
-      <translation>添加到选定的模拟器版本</translation>
+      <translation>添加选定的模拟器版本</translation>
     </message>
     <message>
       <source>Add with Specified Emulator Version</source>
-      <translation>使用指定的模拟器版本添加</translation>
+      <translation>添加指定的模拟器版本</translation>
     </message>
     <message>
       <source>Add to Steam</source>
