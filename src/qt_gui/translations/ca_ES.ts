@@ -1452,11 +1452,11 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;Descarrega de shad-net</translation>
     </message>
     <message>
       <source>Replace local overrides?</source>
-      <translation type="unfinished">Replace local overrides?</translation>
+      <translation>Vols reemplaçar els locals?</translation>
     </message>
     <message>
       <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
@@ -1538,11 +1538,11 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Network Host Overrides - %1</source>
-      <translation type="unfinished">Network Host Overrides - %1</translation>
+      <translation>Reemplaçaments d'amfitrió de xarxa - %1</translation>
     </message>
     <message>
       <source>Network Host Overrides - %1 (%2)</source>
-      <translation type="unfinished">Network Host Overrides - %1 (%2)</translation>
+      <translation>Reemplaçaments d'amfitrió de xarxa - %1 (%2)</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
@@ -1566,7 +1566,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Match (host / endpoint)</source>
-      <translation type="unfinished">Match (host / endpoint)</translation>
+      <translation>Coincidència (amfitrió / punt final)</translation>
     </message>
     <message>
       <source>Redirect to</source>
@@ -1602,7 +1602,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;Descarrega de shad-net</translation>
     </message>
     <message>
       <source>Catch-all exists</source>
@@ -1618,7 +1618,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>JSON Files (*.json);;All Files (*)</source>
-      <translation type="unfinished">JSON Files (*.json);;All Files (*)</translation>
+      <translation>Fitxers JSON (*.json);;Tots els fitxers (*)</translation>
     </message>
     <message>
       <source>Import failed</source>
@@ -1626,7 +1626,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Could not open the selected file.</source>
-      <translation type="unfinished">Could not open the selected file.</translation>
+      <translation>No s'ha pogut obrir el fitxer seleccionat.</translation>
     </message>
     <message>
       <source>Parse error</source>
@@ -1682,7 +1682,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Added %1 new entry/entries.</source>
-      <translation type="unfinished">Added %1 new entry/entries.</translation>
+      <translation>S'han afegit %1 entrades noves.</translation>
     </message>
     <message>
       <source>Cannot export</source>
@@ -1718,7 +1718,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>An error occurred while writing.</source>
-      <translation type="unfinished">An error occurred while writing.</translation>
+      <translation>S'ha produit un error durant l'escriptura.</translation>
     </message>
     <message>
       <source>Export complete</source>
@@ -1726,7 +1726,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Exported %1 entry/entries.</source>
-      <translation type="unfinished">Exported %1 entry/entries.</translation>
+      <translation>S'han exportat %1 entrades.</translation>
     </message>
     <message>
       <source>No per-game file yet: this game uses the global host overrides.</source>
@@ -1772,7 +1772,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Replace local overrides?</source>
-      <translation type="unfinished">Replace local overrides?</translation>
+      <translation>Vols reemplaçar els locals?</translation>
     </message>
     <message>
       <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
@@ -1790,9 +1790,9 @@ Replace the current list entirely, or append these entries to it (entries whose 
       <source>%1
 
 Loaded %2 entry/entries.</source>
-      <translation type="unfinished">%1
+      <translation>%1
 
-Loaded %2 entry/entries.</translation>
+S'han carregat %2 entrades.</translation>
     </message>
     <message>
       <source>Nothing to download</source>
@@ -2611,7 +2611,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Redirect target is empty.</source>
-      <translation type="unfinished">Redirect target is empty.</translation>
+      <translation>El destí de redirecció està en blanc.</translation>
     </message>
     <message>
       <source>Target scheme must be http or https.</source>
@@ -2619,7 +2619,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Redirect target has no host.</source>
-      <translation type="unfinished">Redirect target has no host.</translation>
+      <translation>El destí de redirecció no té amfitrió.</translation>
     </message>
     <message>
       <source>Port must be a number between 1 and 65535.</source>
@@ -4214,11 +4214,11 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
     </message>
     <message>
       <source>Check for Canary Updates</source>
-      <translation type="unfinished">Check for Canary Updates</translation>
+      <translation>Comprova si hi ha versions Canary</translation>
     </message>
     <message>
       <source>No canary builds found.</source>
-      <translation type="unfinished">No canary builds found.</translation>
+      <translation>No s'han trobat cap versió Canary</translation>
     </message>
     <message>
       <source>You already have the latest canary version.</source>
@@ -4226,7 +4226,7 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
     </message>
     <message>
       <source>Update Available (Canary)</source>
-      <translation type="unfinished">Update Available (Canary)</translation>
+      <translation>Hi ha una actualització disponible (Canary)</translation>
     </message>
     <message>
       <source>No release notes.</source>
@@ -4234,11 +4234,11 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
     </message>
     <message>
       <source>Downloading %1, please wait...</source>
-      <translation type="unfinished">Downloading %1, please wait...</translation>
+      <translation>Descarregant %1, si us plau, espera...</translation>
     </message>
     <message>
       <source>Canary updated successfully</source>
-      <translation type="unfinished">Canary updated successfully</translation>
+      <translation>S'ha fet l'actualització Canary correctament</translation>
     </message>
   </context>
   <context>
