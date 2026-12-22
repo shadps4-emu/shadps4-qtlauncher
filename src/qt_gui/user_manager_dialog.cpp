@@ -451,6 +451,7 @@ void UserManagerDialog::ShowContextMenu(const QPoint& pos) {
     QAction* shadnet_act = context_menu->addAction(tr("Shad&Net Settings..."));
     QAction* input_languages_act = context_menu->addAction(tr("Text Input Languages..."));
     QAction* show_dir_act = context_menu->addAction(tr("&Open User Directory"));
+    QAction* rebuild_db_act = context_menu->addAction(tr("Rebuild Save Database"));
 
     bool enabled = key != m_active_user; // don't allow removing or setting default on active user
 
@@ -476,6 +477,9 @@ void UserManagerDialog::ShowContextMenu(const QPoint& pos) {
         Common::FS::PathToQString(userDirPath, target_dir);
         QDesktopServices::openUrl(QUrl::fromLocalFile(userDirPath));
     });
+
+    connect(rebuild_db_act, &QAction::triggered, this,
+            [this, key]() { RebuildSaveDataDatabase(this, key); });
 
     context_menu->exec(m_table->viewport()->mapToGlobal(pos));
 }
