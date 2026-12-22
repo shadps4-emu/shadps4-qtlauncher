@@ -15,6 +15,12 @@
 #include "common/types.h"
 #include "core/user_manager.h"
 
+class QWidget;
+
+bool HasUnmigratedSaveData();
+bool PerformSaveDataMigration(QWidget* parent = nullptr);
+void CheckSaveAndTrophyMigration(QWidget* parent = nullptr);
+
 #define UserSettings (*UserSettingsImpl::GetInstance())
 
 #define UserManagement UserSettings.GetUserManager()

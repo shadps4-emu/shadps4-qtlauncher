@@ -8,6 +8,7 @@
 #include <QKeyEvent>
 #include <QProgressDialog>
 #include <QStatusBar>
+#include <QTimer>
 
 #include "about_dialog.h"
 #include "cheats_patches.h"
@@ -22,6 +23,7 @@
 #include "control_settings.h"
 #include "core/emulator_state.h"
 #include "core/file_sys/game_backend.h"
+#include "core/user_settings.h"
 #include "crypto_key_dialog.h"
 #include "dimensions_dialog.h"
 #include "host_overrides_dialog.h"
@@ -107,6 +109,7 @@ bool MainWindow::Init() {
         versionDialog->checkUpdatePre(false);
         versionDialog->checkUpdateCanary(false);
     }
+    QTimer::singleShot(0, this, [this]() { CheckSaveAndTrophyMigration(this); });
 
     auto end = std::chrono::steady_clock::now();
     auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(end - start);
