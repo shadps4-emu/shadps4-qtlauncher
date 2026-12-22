@@ -8,6 +8,7 @@
 #include <QKeyEvent>
 #include <QProgressDialog>
 #include <QStatusBar>
+#include <QTimer>
 
 #include "about_dialog.h"
 #include "cheats_patches.h"
@@ -22,6 +23,7 @@
 #include "control_settings.h"
 #include "core/emulator_state.h"
 #include "core/file_sys/game_backend.h"
+#include "core/user_settings.h"
 #include "crypto_key_dialog.h"
 #include "dimensions_dialog.h"
 #include "host_overrides_dialog.h"
@@ -107,6 +109,10 @@ bool MainWindow::Init() {
         versionDialog->checkUpdatePre(false);
         versionDialog->checkUpdateCanary(false);
     }
+    QTimer::singleShot(0, this, [this]() {
+        CheckSaveAndTrophyMigration(this, m_gui_settings);
+        LoadVersionComboBox();
+    });
 
     auto end = std::chrono::steady_clock::now();
     auto duration = std::chrono::duration_cast<std::chrono::milliseconds>(end - start);
@@ -555,6 +561,13 @@ void MainWindow::CreateConnects() {
         QString userPath;
         Common::FS::PathToQString(userPath, Common::FS::GetUserPath(Common::FS::PathType::UserDir));
         QDesktopServices::openUrl(QUrl::fromLocalFile(userPath));
+    });
+
+    auto* rebuildSaveDbAct = new QAction(tr("Rebuild Save Database"), this);
+    ui->menuFile->insertAction(ui->menuRecent->menuAction(), rebuildSaveDbAct);
+    connect(rebuildSaveDbAct, &QAction::triggered, this, [this]() {
+        RebuildSaveDataDatabase(this, std::nullopt, m_gui_settings);
+        LoadVersionComboBox();
     });
 
     connect(ui->playButton, &QPushButton::clicked, this, &MainWindow::StartGame);

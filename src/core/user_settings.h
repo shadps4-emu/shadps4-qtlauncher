@@ -7,6 +7,7 @@
 #include <functional>
 #include <memory>
 #include <mutex>
+#include <optional>
 #include <sstream>
 #include <string>
 #include <vector>
@@ -14,6 +15,17 @@
 #include "common/logging/log.h"
 #include "common/types.h"
 #include "core/user_manager.h"
+
+class QWidget;
+class gui_settings;
+
+bool HasUnmigratedSaveData();
+bool PerformSaveDataMigration(QWidget* parent = nullptr,
+                              std::shared_ptr<gui_settings> settings = nullptr);
+bool RebuildSaveDataDatabase(QWidget* parent = nullptr, std::optional<u32> user_id = std::nullopt,
+                             std::shared_ptr<gui_settings> settings = nullptr);
+void CheckSaveAndTrophyMigration(QWidget* parent = nullptr,
+                                 std::shared_ptr<gui_settings> settings = nullptr);
 
 #define UserSettings (*UserSettingsImpl::GetInstance())
 

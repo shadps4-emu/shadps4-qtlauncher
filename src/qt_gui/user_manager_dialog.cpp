@@ -137,7 +137,8 @@ void UserManagerDialog::UpdateTable(bool mark_only) {
         const User& u = users[row];
 
         // User ID
-        QTableWidgetItem* id_item = new QTableWidgetItem(QString::number(u.user_id));
+        QTableWidgetItem* id_item =
+            new QTableWidgetItem(QString::fromStdString(FormatUidHex(u.user_id)));
         id_item->setData(Qt::UserRole, u.user_id);
         id_item->setFlags(id_item->flags() & ~Qt::ItemIsEditable);
         m_table->setItem(row, 0, id_item);
@@ -210,12 +211,12 @@ u32 UserManagerDialog::GetUserKey() const {
 }
 
 void UserManagerDialog::OnUserCreate() {
-    int new_uid = 0;
+    s32 new_uid = USER_ID_MIN;
     for (auto& u : UserManagement.GetAllUsers()) {
         if (u.user_id >= new_uid)
             new_uid = u.user_id + 1;
     }
-    if (UserManagement.GetAllUsers().size() > 16) {
+    if (UserManagement.GetAllUsers().size() >= 16 || new_uid > USER_ID_MAX) {
         QMessageBox::warning(this, tr("Error"), tr("Cannot add more users."));
         return;
     }
@@ -224,7 +225,8 @@ void UserManagerDialog::OnUserCreate() {
     dialog.setWindowTitle(tr("Create New User"));
     dialog.setModal(true);
     QVBoxLayout* layout = new QVBoxLayout(&dialog);
-    layout->addWidget(new QLabel(tr("New User ID: %1").arg(new_uid)));
+    layout->addWidget(
+        new QLabel(tr("New User ID: %1").arg(QString::fromStdString(FormatUidHex(new_uid)))));
     layout->addWidget(new QLabel(tr("Username (3–16 chars, letters, numbers, _, -)")));
     QLineEdit* edit = new QLineEdit(&dialog);
     edit->setValidator(
@@ -449,6 +451,7 @@ void UserManagerDialog::ShowContextMenu(const QPoint& pos) {
     QAction* shadnet_act = context_menu->addAction(tr("Shad&Net Settings..."));
     QAction* input_languages_act = context_menu->addAction(tr("Text Input Languages..."));
     QAction* show_dir_act = context_menu->addAction(tr("&Open User Directory"));
+    QAction* rebuild_db_act = context_menu->addAction(tr("Rebuild Save Database"));
 
     bool enabled = key != m_active_user; // don't allow removing or setting default on active user
 
@@ -468,9 +471,15 @@ void UserManagerDialog::ShowContextMenu(const QPoint& pos) {
 
     connect(show_dir_act, &QAction::triggered, this, [this, key]() {
         QString userDirPath;
-        Common::FS::PathToQString(userDirPath, EmulatorSettings.GetHomeDir() / std::to_string(key));
+        const auto user_dir = EmulatorSettings.GetHomeDir() / FormatUidHex(key);
+        const auto legacy_dir = EmulatorSettings.GetHomeDir() / std::to_string(key);
+        const auto target_dir = std::filesystem::exists(user_dir) ? user_dir : legacy_dir;
+        Common::FS::PathToQString(userDirPath, target_dir);
         QDesktopServices::openUrl(QUrl::fromLocalFile(userDirPath));
     });
+
+    connect(rebuild_db_act, &QAction::triggered, this,
+            [this, key]() { RebuildSaveDataDatabase(this, key); });
 
     context_menu->exec(m_table->viewport()->mapToGlobal(pos));
 }
