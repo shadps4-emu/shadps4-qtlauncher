@@ -869,7 +869,7 @@ Lütfen anahtarlarınızı girin ve kaydedin.</translation>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>Uyumluluk</translation>
     </message>
   </context>
   <context>
@@ -1300,19 +1300,19 @@ Lütfen anahtarlarınızı girin ve kaydedin.</translation>
     </message>
     <message>
       <source>Zar Compression</source>
-      <translation type="unfinished">Zar Compression</translation>
+      <translation>Zar Sıkıştırması</translation>
     </message>
     <message>
       <source>Compress game to zar</source>
-      <translation type="unfinished">Compress game to zar</translation>
+      <translation>Oyunu zar formatına sıkıştır</translation>
     </message>
     <message>
       <source>Compress update to zar</source>
-      <translation type="unfinished">Compress update to zar</translation>
+      <translation>Güncellemeyi zar formatına sıkıştır</translation>
     </message>
     <message>
       <source>This is already packed as a ZArchive.</source>
-      <translation type="unfinished">This is already packed as a ZArchive.</translation>
+      <translation>Bu dosya zaten ZArchive formatında paketlenmiş.</translation>
     </message>
     <message>
       <source>This folder could not be found on disk.</source>
@@ -1342,9 +1342,9 @@ The original folder is left untouched until conversion succeeds, you&apos;ll be 
       <source>
 
 Continue?</source>
-      <translation type="unfinished">
+      <translation>
 
-Continue?</translation>
+Devam edilsin mi?</translation>
     </message>
     <message>
       <source>Cancel</source>
@@ -1392,7 +1392,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Open Path...</source>
-      <translation type="unfinished">Open Path...</translation>
+      <translation>Yolu Aç...</translation>
     </message>
     <message>
       <source>Open Game Path</source>
@@ -1448,7 +1448,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Edit...</source>
-      <translation type="unfinished">&amp;Edit...</translation>
+      <translation>&amp;Düzenle...</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
@@ -1574,7 +1574,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Add</source>
-      <translation type="unfinished">&amp;Add</translation>
+      <translation>&amp;Ekle</translation>
     </message>
     <message>
       <source>Add &amp;catch-all</source>
@@ -1582,11 +1582,11 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>&amp;Remove</source>
-      <translation type="unfinished">&amp;Remove</translation>
+      <translation>&amp;Kaldır</translation>
     </message>
     <message>
       <source>&amp;Import...</source>
-      <translation type="unfinished">&amp;Import...</translation>
+      <translation>&amp;İçe aktar...</translation>
     </message>
     <message>
       <source>&amp;Export...</source>
@@ -1594,11 +1594,11 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>File: %1</source>
-      <translation type="unfinished">File: %1</translation>
+      <translation>Dosya: %1</translation>
     </message>
     <message>
       <source>Open Folder</source>
-      <translation type="unfinished">Open Folder</translation>
+      <translation>Klasörü Aç</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
@@ -1670,7 +1670,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Import complete</source>
-      <translation type="unfinished">Import complete</translation>
+      <translation>İçe aktarma tamamlandı</translation>
     </message>
     <message>
       <source>Replaced the list with %1 imported entry/entries.</source>
@@ -4231,11 +4231,11 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>No release notes.</source>
-      <translation type="unfinished">No release notes.</translation>
+      <translation>Sürüm notu yok.</translation>
     </message>
     <message>
       <source>Downloading %1, please wait...</source>
-      <translation type="unfinished">Downloading %1, please wait...</translation>
+      <translation>%1 indiriliyor, lütfen bekleyin...</translation>
     </message>
     <message>
       <source>Canary updated successfully</source>
