@@ -1268,15 +1268,15 @@ Lütfen anahtarlarınızı girin ve kaydedin.</translation>
     </message>
     <message>
       <source>Delete Shader Cache</source>
-      <translation>Shader Önbelleğini Sil</translation>
+      <translation>Gölgelendirici Önbelleğini Sil</translation>
     </message>
     <message>
       <source>This game does not have any saved Shader Cache to delete!</source>
-      <translation>Bu oyunun silinecek kayıtlı bir Shader Önbelleği yok!</translation>
+      <translation>Bu oyunun silinecek kayıtlı bir Gölgelendirici Önbelleği yok!</translation>
     </message>
     <message>
       <source>Shader Cache</source>
-      <translation>Shader Önbelleği</translation>
+      <translation>Gölgelendirici Önbelleği</translation>
     </message>
     <message>
       <source>A trophy key is required to use the Trophy Viewer. This can be inputted by clicking Settings - Manage Cryptographic keys.</source>
@@ -1328,7 +1328,7 @@ Lütfen anahtarlarınızı girin ve kaydedin.</translation>
     </message>
     <message>
       <source>%1 already exists. Overwrite it?</source>
-      <translation type="unfinished">%1 already exists. Overwrite it?</translation>
+      <translation>%1 zaten mevcut. Üzerine yazılsın mı?</translation>
     </message>
     <message>
       <source>This will pack &quot;%1&quot; into a single read-only .zar archive. Depending on the size this can take a while, and the archive will temporarily need as much free disk space as the original.
@@ -1370,7 +1370,7 @@ Devam edilsin mi?</translation>
     </message>
     <message>
       <source>Packing: %1</source>
-      <translation type="unfinished">Packing: %1</translation>
+      <translation>Paketleniyor: %1</translation>
     </message>
     <message>
       <source>
@@ -1382,7 +1382,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Convert to ZArchive</source>
-      <translation type="unfinished">Convert to ZArchive</translation>
+      <translation>ZArchive formatına dönüştür</translation>
     </message>
     <message>
       <source>Unable to open the file manager for:
@@ -1440,7 +1440,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>Yamalar olmadan başlat</translation>
     </message>
     <message>
       <source>Network &amp;Host Overrides</source>
@@ -1464,7 +1464,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>İndirme başarısız</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
@@ -1510,7 +1510,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Download failed: %1</source>
-      <translation type="unfinished">Download failed: %1</translation>
+      <translation>İndirme başarısız: %1</translation>
     </message>
     <message>
       <source>Download failed: unexpected HTTP status %1.</source>
@@ -1622,15 +1622,15 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Import failed</source>
-      <translation type="unfinished">Import failed</translation>
+      <translation>İçe aktarma başarısız</translation>
     </message>
     <message>
       <source>Could not open the selected file.</source>
-      <translation type="unfinished">Could not open the selected file.</translation>
+      <translation>Seçilen dosya açılamadı.</translation>
     </message>
     <message>
       <source>Parse error</source>
-      <translation type="unfinished">Parse error</translation>
+      <translation>Ayrıştırma hatası</translation>
     </message>
     <message>
       <source>The selected file could not be parsed as JSON.</source>
@@ -1710,7 +1710,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Export failed</source>
-      <translation type="unfinished">Export failed</translation>
+      <translation>Dışa aktarma başarısız</translation>
     </message>
     <message>
       <source>Could not open the selected file for writing.</source>
@@ -1718,11 +1718,11 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>An error occurred while writing.</source>
-      <translation type="unfinished">An error occurred while writing.</translation>
+      <translation>Yazma işlemi sırasında bir hata meydana geldi.</translation>
     </message>
     <message>
       <source>Export complete</source>
-      <translation type="unfinished">Export complete</translation>
+      <translation>Dışa aktarma tamamlandı</translation>
     </message>
     <message>
       <source>Exported %1 entry/entries.</source>
@@ -1750,7 +1750,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Cannot save</source>
-      <translation type="unfinished">Cannot save</translation>
+      <translation>Kaydedilemiyor</translation>
     </message>
     <message>
       <source>Please fix the following before saving:
@@ -1762,7 +1762,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Save failed</source>
-      <translation type="unfinished">Save failed</translation>
+      <translation>Kaydetme başarısız</translation>
     </message>
     <message>
       <source>Could not open the file for writing:
@@ -1780,11 +1780,11 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Downloading...</source>
-      <translation type="unfinished">Downloading...</translation>
+      <translation>İndiriliyor...</translation>
     </message>
     <message>
       <source>Download complete</source>
-      <translation type="unfinished">Download complete</translation>
+      <translation>İndirme tamamlandı</translation>
     </message>
     <message>
       <source>%1
@@ -1796,11 +1796,11 @@ Loaded %2 entry/entries.</translation>
     </message>
     <message>
       <source>Nothing to download</source>
-      <translation type="unfinished">Nothing to download</translation>
+      <translation>İndirilecek bir şey yok</translation>
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>İndirme başarısız</translation>
     </message>
   </context>
   <context>
@@ -2077,7 +2077,7 @@ Loaded %2 entry/entries.</translation>
     </message>
     <message>
       <source>Output</source>
-      <translation type="unfinished">Output</translation>
+      <translation>Çıkış</translation>
     </message>
     <message>
       <source>Input</source>
@@ -3390,19 +3390,19 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Enable Shader Cache</source>
-      <translation>Shader Önbelleğini Etkinleştir</translation>
+      <translation>Gölgelendirici Önbelleğini Etkinleştir</translation>
     </message>
     <message>
       <source>Compress the Shader Cache files into a zip file</source>
-      <translation>Shader Önbellek dosyalarını bir zip dosyasına sıkıştır</translation>
+      <translation>Gölgelendirici Önbellek dosyalarını bir zip dosyasına sıkıştır</translation>
     </message>
     <message>
       <source>Enable Shader Cache:\nStoring compiled shaders to avoid recompilations, reduce stuttering.</source>
-      <translation>Shader Önbelleğini Etkinleştir:\nDerlenmiş shader'ları saklayarak yeniden derlemeyi önler ve takılmaları azaltır.</translation>
+      <translation>Gölgelendirici Önbelleğini Etkinleştir:\nDerlenmiş gölgelendiricleri saklayarak yeniden derlemeyi önler ve takılmaları azaltır.</translation>
     </message>
     <message>
       <source>Compress the Shader Cache files into a zip file:\nThe shader cache files are stored within a single zip file instead of multiple separate files.</source>
-      <translation>Shader Önbellek dosyalarını bir zip dosyasına sıkıştır:\nShader önbellek dosyaları, birden fazla ayrı dosya yerine tek bir zip dosyası içinde saklanır.</translation>
+      <translation>Gölgelendirici Önbellek dosyalarını bir zip dosyasına sıkıştır:\nGölgelendirici önbellek dosyaları, birden fazla ayrı dosya yerine tek bir zip dosyası içinde saklanır.</translation>
     </message>
     <message>
       <source>Readbacks Mode</source>
@@ -3574,7 +3574,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Disable HTTPS</source>
-      <translation type="unfinished">Disable HTTPS</translation>
+      <translation>HTTPS'yi devre dışı bırak</translation>
     </message>
     <message>
       <source>P2P Port</source>
@@ -3602,7 +3602,7 @@ Folders processed: %1</translation>
     </message>
     <message>
       <source>Enable Shader Patches</source>
-      <translation type="unfinished">Enable Shader Patches</translation>
+      <translation>Gölgelendirici Yamalarını Etkinleştir</translation>
     </message>
     <message>
       <source>Enable Shader Patches:\nLoads replacement shaders (.spv) from the shader/patch folder of the user folder instead of the translated ones. Some game patches need this.</source>
