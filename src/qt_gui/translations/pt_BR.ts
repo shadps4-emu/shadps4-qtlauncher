@@ -1440,6 +1440,34 @@ This game has a separate update/patch folder. Only the base game will be archive
       <source>Launch without patches</source>
       <translation>Iniciar sem patches</translation>
     </message>
+    <message>
+      <source>Network &amp;Host Overrides</source>
+      <translation>Sobrescrever &amp;Host de Rede</translation>
+    </message>
+    <message>
+      <source>&amp;Edit...</source>
+      <translation>Editar...</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Transferir da shad-net</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Substituir substituições locais?</translation>
+    </message>
+    <message>
+      <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>%1 possui substituições de host que você mesmo editou. Deseja substituí-las pela versão publicada no shad-net?</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>Falha na transferência</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Sobrescrever Host de Rede</translation>
+    </message>
   </context>
   <context>
     <name>HelpDialog</name>
@@ -1462,6 +1490,316 @@ This game has a separate update/patch folder. Only the base game will be archive
     <message>
       <source>Keybindings</source>
       <translation>Combinação de Teclas</translation>
+    </message>
+  </context>
+  <context>
+    <name>HostOverridesDialog</name>
+    <message>
+      <source>&apos;%1&apos; is not a valid title id.</source>
+      <translation>&apos;%1&apos; não é um id de título válido.</translation>
+    </message>
+    <message>
+      <source>%1 already has locally edited host overrides; they were left unchanged.</source>
+      <translation>%1 já possui substituições de host editadas localmente; elas foram mantidas inalteradas.</translation>
+    </message>
+    <message>
+      <source>No host overrides are published for %1 yet.</source>
+      <translation>Nenhuma substituição de host ainda foi publicada para %1.</translation>
+    </message>
+    <message>
+      <source>Download failed: %1</source>
+      <translation>Falha na transferência: %1</translation>
+    </message>
+    <message>
+      <source>Download failed: unexpected HTTP status %1.</source>
+      <translation>Falha na transferência: status HTTP inesperado %1.</translation>
+    </message>
+    <message>
+      <source>The published file is too large (%1 bytes).</source>
+      <translation>O arquivo publicado é muito grande (%1 bytes).</translation>
+    </message>
+    <message>
+      <source>The published file is not a JSON object.</source>
+      <translation>O arquivo publicado não é um objeto JSON.</translation>
+    </message>
+    <message>
+      <source>The published file is not valid JSON.</source>
+      <translation>O arquivo publicado não é um JSON válido.</translation>
+    </message>
+    <message>
+      <source>Could not write %1</source>
+      <translation>Não foi possível gravar %1</translation>
+    </message>
+    <message>
+      <source>Downloaded host overrides for %1.</source>
+      <translation>Substituições de host transferidas de %1.</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1</source>
+      <translation>Sobrescrever Host de Rede - %1</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1 (%2)</source>
+      <translation>Sobrescrever Host de Rede - %1 (%2)</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Sobrescrever Host de Rede</translation>
+    </message>
+    <message>
+      <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
+      <translation>Redirecione as solicitações de rede de um jogo para um servidor diferente (por exemplo, um servidor privado local). Cada linha mapeia uma &lt;b&gt;correspondência&lt;/b&gt; para um &lt;b&gt;destino de redirecionamento&lt;/b&gt;. As correspondências são testadas primeiro, da mais específica para a menos específica:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:porta&lt;/tt&gt; &amp;middot; &lt;tt&gt;protocolo://host:porta&lt;/tt&gt;&amp;middot;&lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Os destinos têm a aparência de &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:porta&lt;/tt&gt; ou &lt;tt&gt;http(s)://host[:porta]&lt;/tt&gt;. As linhas não marcadas são salvas, mas ignoradas pelo emulador.</translation>
+    </message>
+    <message>
+      <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
+      <translation>Para definir ou transferir substituições para um jogo específico, clique nele com o botão direito na lista de jogos e selecione &lt;b&gt;Substituições de Host de Rede&lt;/b&gt;.</translation>
+    </message>
+    <message>
+      <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
+      <translation>Essas substituições aplicam-se apenas a este jogo e substituem a lista global enquanto ele estiver em execução. Utilize &lt;b&gt;Transferir da shad-net&lt;/b&gt; para obter as substituições publicadas para este jogo em &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Salvar uma lista vazia remove o arquivo específico do jogo, fazendo com que a lista global volte a ser utilizada.</translation>
+    </message>
+    <message>
+      <source>Enabled</source>
+      <translation>Ativado</translation>
+    </message>
+    <message>
+      <source>Match (host / endpoint)</source>
+      <translation>Correspondência (host / destino)</translation>
+    </message>
+    <message>
+      <source>Redirect to</source>
+      <translation>Redirecionar para</translation>
+    </message>
+    <message>
+      <source>&amp;Add</source>
+      <translation>&amp;Adicionar</translation>
+    </message>
+    <message>
+      <source>Add &amp;catch-all</source>
+      <translation>Adicionar &amp;catch-all</translation>
+    </message>
+    <message>
+      <source>&amp;Remove</source>
+      <translation>&amp;Remover</translation>
+    </message>
+    <message>
+      <source>&amp;Import...</source>
+      <translation>&amp;Importar...</translation>
+    </message>
+    <message>
+      <source>&amp;Export...</source>
+      <translation>&amp;Exportar...</translation>
+    </message>
+    <message>
+      <source>File: %1</source>
+      <translation>Arquivo: %1</translation>
+    </message>
+    <message>
+      <source>Open Folder</source>
+      <translation>Abrir Pasta</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Transferir da shad-net</translation>
+    </message>
+    <message>
+      <source>Catch-all exists</source>
+      <translation>Existe catch-all</translation>
+    </message>
+    <message>
+      <source>A catch-all (*) row already exists.</source>
+      <translation>Uma linha de catch-all (*) já existe.</translation>
+    </message>
+    <message>
+      <source>Import Host Overrides</source>
+      <translation>Importar Substituições de Host</translation>
+    </message>
+    <message>
+      <source>JSON Files (*.json);;All Files (*)</source>
+      <translation>Arquivos JSON (*.json);;Todos os Arquivos (*)</translation>
+    </message>
+    <message>
+      <source>Import failed</source>
+      <translation>Falha na importação</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file.</source>
+      <translation>Não foi possível abrir o arquivo selecionado.</translation>
+    </message>
+    <message>
+      <source>Parse error</source>
+      <translation>Erro de análise</translation>
+    </message>
+    <message>
+      <source>The selected file could not be parsed as JSON.</source>
+      <translation>Não foi possível analisar o arquivo selecionado como JSON.</translation>
+    </message>
+    <message>
+      <source>Format error</source>
+      <translation>Erro de formato</translation>
+    </message>
+    <message>
+      <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
+      <translation>O arquivo selecionado deve ser um objeto JSON que mapeia chaves correspondentes para destinos de redirecionamento, como o host_overrides.json.</translation>
+    </message>
+    <message>
+      <source>Nothing to import</source>
+      <translation>Nada para importar</translation>
+    </message>
+    <message>
+      <source>The selected file doesn&apos;t contain any valid entries.</source>
+      <translation>O arquivo selecionado não contém entrada válida.</translation>
+    </message>
+    <message>
+      <source>Found %1 entry/entries in the selected file.
+
+Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</source>
+      <translation>%1 entrada(s) encontrada(s) no arquivo selecionado.
+
+Substituir a lista atual completamente ou adicionar estas entradas a ela (entradas que já existam na lista serão omitidas)?</translation>
+    </message>
+    <message>
+      <source>Replace All</source>
+      <translation>Substituir Todos</translation>
+    </message>
+    <message>
+      <source>Append</source>
+      <translation>Anexar</translation>
+    </message>
+    <message>
+      <source>Import complete</source>
+      <translation>Importação concluída</translation>
+    </message>
+    <message>
+      <source>Replaced the list with %1 imported entry/entries.</source>
+      <translation>Substituída a lista com %1 entrada(s) importada(s).</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries. Skipped %2 already in the list.</source>
+      <translation>%1 nova(s) entrada(s) adicionada(s). %2 omitidas(s) constam na lista.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries.</source>
+      <translation>%1 nova(s) entrada(s) adicionada(s).</translation>
+    </message>
+    <message>
+      <source>Cannot export</source>
+      <translation>Não é possível exportar</translation>
+    </message>
+    <message>
+      <source>Please fix the following before exporting:
+
+%1</source>
+      <translation>Por favor, corrija o seguinte antes de exportar:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Nothing to export</source>
+      <translation>Nada para exportar</translation>
+    </message>
+    <message>
+      <source>The list doesn&apos;t have any entries yet.</source>
+      <translation>A lista ainda não possui entradas.</translation>
+    </message>
+    <message>
+      <source>Export Host Overrides</source>
+      <translation>Exportar Substituições de Host</translation>
+    </message>
+    <message>
+      <source>Export failed</source>
+      <translation>Falha na exportação</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file for writing.</source>
+      <translation>Não foi possível abrir o arquivo selecionado para gravação.</translation>
+    </message>
+    <message>
+      <source>An error occurred while writing.</source>
+      <translation>Ocorreu um erro durante a gravação.</translation>
+    </message>
+    <message>
+      <source>Export complete</source>
+      <translation>Exportação concluída</translation>
+    </message>
+    <message>
+      <source>Exported %1 entry/entries.</source>
+      <translation>%1 entrada(s) exportada(s).</translation>
+    </message>
+    <message>
+      <source>No per-game file yet: this game uses the global host overrides.</source>
+      <translation>Ainda não há um arquivo específico para este jogo: ele utiliza as substituições de host global.
+</translation>
+    </message>
+    <message>
+      <source>Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</source>
+      <translation>Origem: transferido da shad-net. O emulador pode atualizá-lo automaticamente; salvar edições torna o arquivo local.</translation>
+    </message>
+    <message>
+      <source>Source: local file (edited by you). It is never replaced automatically.</source>
+      <translation>Origem: arquivo local (editado por você). Ele nunca é substituído automaticamente.</translation>
+    </message>
+    <message>
+      <source>The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</source>
+      <translation>Não foi possível analisar o arquivo host_overrides.json existente. Iniciando com uma lista vazia; ao salvar, o arquivo será sobrescrito.</translation>
+    </message>
+    <message>
+      <source>host_overrides.json must be a JSON object. Starting empty.</source>
+      <translation>host_overrides.json deve ser um objeto JSON. Iniciando vazio.</translation>
+    </message>
+    <message>
+      <source>Cannot save</source>
+      <translation>Não é possível salvar</translation>
+    </message>
+    <message>
+      <source>Please fix the following before saving:
+
+%1</source>
+      <translation>Por favor, corrija o seguinte antes de salvar:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Save failed</source>
+      <translation>Falha ao salvar</translation>
+    </message>
+    <message>
+      <source>Could not open the file for writing:
+%1</source>
+      <translation>Não foi possível abrir o arquivo para gravação:
+%1</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Substituir substituições locais?</translation>
+    </message>
+    <message>
+      <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>Este jogo possui substituições de host que você mesmo editou. Deseja substituí-las pela versão publicada no shad-net?</translation>
+    </message>
+    <message>
+      <source>Downloading...</source>
+      <translation>Transferindo...</translation>
+    </message>
+    <message>
+      <source>Download complete</source>
+      <translation>Transferência concluída</translation>
+    </message>
+    <message>
+      <source>%1
+
+Loaded %2 entry/entries.</source>
+      <translation>%1
+
+%2 entrada(s) carregadas.</translation>
+    </message>
+    <message>
+      <source>Nothing to download</source>
+      <translation>Nada para transferir</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>Falha na Transferência</translation>
     </message>
   </context>
   <context>
@@ -2227,6 +2565,14 @@ Pastas processadas: %1</translation>
       <source>Show Serial in Grid View</source>
       <translation>Mostrar Série na Visualização em Grade</translation>
     </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Sobrescrever Host de Rede</translation>
+    </message>
+    <message>
+      <source>Redirect game network traffic to another server</source>
+      <translation>Redirecionar o tráfego de rede de jogos para outro servidor</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2261,6 +2607,46 @@ Pastas processadas: %1</translation>
     <message>
       <source>Text Input Languages</source>
       <translation>Idiomas de Entrada de Texto</translation>
+    </message>
+    <message>
+      <source>Redirect target is empty.</source>
+      <translation>Destino de redirecionamento está vazio.</translation>
+    </message>
+    <message>
+      <source>Target scheme must be http or https.</source>
+      <translation>O protocolo de destino deve ser http ou https.</translation>
+    </message>
+    <message>
+      <source>Redirect target has no host.</source>
+      <translation>Destino de redirecionamento não possui host.</translation>
+    </message>
+    <message>
+      <source>Port must be a number between 1 and 65535.</source>
+      <translation>A porta deve ser um número entre 1 e 65535.</translation>
+    </message>
+    <message>
+      <source>Match host is empty.</source>
+      <translation>O host correspondente está vazio.</translation>
+    </message>
+    <message>
+      <source>Match scheme must be http or https (or omit it).</source>
+      <translation>O protocolo correspondente deve ser http ou https (ou omiti-lo).</translation>
+    </message>
+    <message>
+      <source>Match has no host.</source>
+      <translation>O correspondente não possui host.</translation>
+    </message>
+    <message>
+      <source>Match port must be a number between 1 and 65535.</source>
+      <translation>A porta correspondente deve ser um número entre 1 e 65535.</translation>
+    </message>
+    <message>
+      <source>Row %1: %2</source>
+      <translation>Linha %1: %2</translation>
+    </message>
+    <message>
+      <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
+      <translation>Linha %1: entrada duplicada para &apos;%2&apos;.</translation>
     </message>
   </context>
   <context>
@@ -3614,10 +4000,6 @@ Selecione os teclados disponíveis para a inserção de texto. Os jogos podem re
       <translation>Baixar</translation>
     </message>
     <message>
-      <source>Check for Pre-release updates at startup</source>
-      <translation>Verificar por Atualizações Pre-release ao Iniciar</translation>
-    </message>
-    <message>
       <source>Check for Pre-release Updates</source>
       <translation>Verificar por Atualizações Pre-release</translation>
     </message>
@@ -3826,6 +4208,38 @@ Selecione os teclados disponíveis para a inserção de texto. Os jogos podem re
     <message>
       <source>Downloading Pre-release (Nightly), please wait...</source>
       <translation>Baixando a versão de Pre-release (Nightly), por favor aguarde...</translation>
+    </message>
+    <message>
+      <source>Check for Pre-release and Canary updates at startup</source>
+      <translation>Verificar por atualizações Pre-release e Canary ao iniciar</translation>
+    </message>
+    <message>
+      <source>Check for Canary Updates</source>
+      <translation>Verificar por Atualizações Canary</translation>
+    </message>
+    <message>
+      <source>No canary builds found.</source>
+      <translation>Nenhuma compilação canary encontrada.</translation>
+    </message>
+    <message>
+      <source>You already have the latest canary version.</source>
+      <translation>Você já possui a versão canary mais recente.</translation>
+    </message>
+    <message>
+      <source>Update Available (Canary)</source>
+      <translation>Atualização Disponível (Canary)</translation>
+    </message>
+    <message>
+      <source>No release notes.</source>
+      <translation>Nenhuma nota de lançamento.</translation>
+    </message>
+    <message>
+      <source>Downloading %1, please wait...</source>
+      <translation>Transferindo %1. Por favor, aguarde...</translation>
+    </message>
+    <message>
+      <source>Canary updated successfully</source>
+      <translation>Canary atualizado com sucesso</translation>
     </message>
   </context>
   <context>

@@ -1442,6 +1442,34 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
       <source>Launch without patches</source>
       <translation>Executa sense correccions</translation>
     </message>
+    <message>
+      <source>Network &amp;Host Overrides</source>
+      <translation>Reemplaçaments d'amfitrió de xarxa</translation>
+    </message>
+    <message>
+      <source>&amp;Edit...</source>
+      <translation>&amp;Edita...</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Descarrega de shad-net</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Vols reemplaçar els locals?</translation>
+    </message>
+    <message>
+      <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation type="unfinished">%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>La descàrrega ha fallat</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Reemplaçaments d'amfitrió de xarxa</translation>
+    </message>
   </context>
   <context>
     <name>HelpDialog</name>
@@ -1464,6 +1492,315 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     <message>
       <source>Keybindings</source>
       <translation>Dreceres de teclat</translation>
+    </message>
+  </context>
+  <context>
+    <name>HostOverridesDialog</name>
+    <message>
+      <source>&apos;%1&apos; is not a valid title id.</source>
+      <translation>&quot;%1&quot; no és un ID de títol vàlid.</translation>
+    </message>
+    <message>
+      <source>%1 already has locally edited host overrides; they were left unchanged.</source>
+      <translation type="unfinished">%1 already has locally edited host overrides; they were left unchanged.</translation>
+    </message>
+    <message>
+      <source>No host overrides are published for %1 yet.</source>
+      <translation>Encara no s'ha publicat cap anul·lació a nivell d'amfitrió per a %1.</translation>
+    </message>
+    <message>
+      <source>Download failed: %1</source>
+      <translation>La descàrrega ha fallat: %1</translation>
+    </message>
+    <message>
+      <source>Download failed: unexpected HTTP status %1.</source>
+      <translation>La descàrrega ha fallat: estat inesperat de HTTP %1.</translation>
+    </message>
+    <message>
+      <source>The published file is too large (%1 bytes).</source>
+      <translation>El fitxer publicat és massa gran (%1 bits).</translation>
+    </message>
+    <message>
+      <source>The published file is not a JSON object.</source>
+      <translation>El fitxer publicat no és un objecte JSON vàlid.</translation>
+    </message>
+    <message>
+      <source>The published file is not valid JSON.</source>
+      <translation>El fitxer publicat no és un fitxer JSON vàlid.</translation>
+    </message>
+    <message>
+      <source>Could not write %1</source>
+      <translation>No és possible escriure %1</translation>
+    </message>
+    <message>
+      <source>Downloaded host overrides for %1.</source>
+      <translation>Descarregades les sobreescriptures d'amfitrió per %1.</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1</source>
+      <translation>Reemplaçaments d'amfitrió de xarxa - %1</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1 (%2)</source>
+      <translation>Reemplaçaments d'amfitrió de xarxa - %1 (%2)</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Reemplaçaments d'amfitrió de xarxa</translation>
+    </message>
+    <message>
+      <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
+      <translation>Redirigeix ​​les sol·licituds de xarxa d'un joc cap a un servidor diferent (per exemple, un servidor privat local). Cada fila associa una &lt;b&gt;coincidència&lt;/b&gt; amb un &lt;b&gt;destí de redirecció&lt;/b&gt;. Les coincidències es comproven començant per la més específica:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (genèric)&lt;br&gt;Els destins tenen el format &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt; o &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Les files no marcades es desen, però l'emulador les ignora.</translation>
+    </message>
+    <message>
+      <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
+      <translation type="unfinished">To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</translation>
+    </message>
+    <message>
+      <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
+      <translation>Aquestes substitucions només s'apliquen a aquest joc i substitueixen la llista global mentre s'executa. Utilitzeu &lt;b&gt;Baixa de shad-net&lt;/b&gt; per obtenir les substitucions publicades per a aquest joc a &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Si deseu una llista buida, s'eliminarà el fitxer específic per al joc i es tornarà a utilitzar la llista global.</translation>
+    </message>
+    <message>
+      <source>Enabled</source>
+      <translation>Habilitat</translation>
+    </message>
+    <message>
+      <source>Match (host / endpoint)</source>
+      <translation>Coincidència (amfitrió / punt final)</translation>
+    </message>
+    <message>
+      <source>Redirect to</source>
+      <translation>Redirigeix a</translation>
+    </message>
+    <message>
+      <source>&amp;Add</source>
+      <translation>&amp;Afegir</translation>
+    </message>
+    <message>
+      <source>Add &amp;catch-all</source>
+      <translation>Afegeix una &amp;regla general</translation>
+    </message>
+    <message>
+      <source>&amp;Remove</source>
+      <translation>&amp;Suprimeix</translation>
+    </message>
+    <message>
+      <source>&amp;Import...</source>
+      <translation>Importa...</translation>
+    </message>
+    <message>
+      <source>&amp;Export...</source>
+      <translation>Exporta...</translation>
+    </message>
+    <message>
+      <source>File: %1</source>
+      <translation>Fitxer: %1</translation>
+    </message>
+    <message>
+      <source>Open Folder</source>
+      <translation>Obre la carpeta</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Descarrega de shad-net</translation>
+    </message>
+    <message>
+      <source>Catch-all exists</source>
+      <translation>Regla general existent</translation>
+    </message>
+    <message>
+      <source>A catch-all (*) row already exists.</source>
+      <translation>Ja existeix una fila amb comodí (*).</translation>
+    </message>
+    <message>
+      <source>Import Host Overrides</source>
+      <translation>Importa els reemplaçaments d'amfitrió</translation>
+    </message>
+    <message>
+      <source>JSON Files (*.json);;All Files (*)</source>
+      <translation>Fitxers JSON (*.json);;Tots els fitxers (*)</translation>
+    </message>
+    <message>
+      <source>Import failed</source>
+      <translation>La importació ha fallat</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file.</source>
+      <translation>No s'ha pogut obrir el fitxer seleccionat.</translation>
+    </message>
+    <message>
+      <source>Parse error</source>
+      <translation>Error d'anàlisi</translation>
+    </message>
+    <message>
+      <source>The selected file could not be parsed as JSON.</source>
+      <translation type="unfinished">The selected file could not be parsed as JSON.</translation>
+    </message>
+    <message>
+      <source>Format error</source>
+      <translation>Error de format</translation>
+    </message>
+    <message>
+      <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
+      <translation type="unfinished">The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</translation>
+    </message>
+    <message>
+      <source>Nothing to import</source>
+      <translation>Res per importar</translation>
+    </message>
+    <message>
+      <source>The selected file doesn&apos;t contain any valid entries.</source>
+      <translation type="unfinished">The selected file doesn&apos;t contain any valid entries.</translation>
+    </message>
+    <message>
+      <source>Found %1 entry/entries in the selected file.
+
+Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</source>
+      <translation>S'han trobat %1 entrada/es al fitxer seleccionat.
+
+Voleu substituir completament la llista actual o bé afegir-hi aquestes entrades (s'ometran les entrades que ja tinguin una coincidència a la llista)?</translation>
+    </message>
+    <message>
+      <source>Replace All</source>
+      <translation>Substituir-ho tot</translation>
+    </message>
+    <message>
+      <source>Append</source>
+      <translation>Afegeix</translation>
+    </message>
+    <message>
+      <source>Import complete</source>
+      <translation>Importació completada</translation>
+    </message>
+    <message>
+      <source>Replaced the list with %1 imported entry/entries.</source>
+      <translation type="unfinished">Replaced the list with %1 imported entry/entries.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries. Skipped %2 already in the list.</source>
+      <translation type="unfinished">Added %1 new entry/entries. Skipped %2 already in the list.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries.</source>
+      <translation>S'han afegit %1 entrades noves.</translation>
+    </message>
+    <message>
+      <source>Cannot export</source>
+      <translation>No s'ha pogut exportar</translation>
+    </message>
+    <message>
+      <source>Please fix the following before exporting:
+
+%1</source>
+      <translation type="unfinished">Please fix the following before exporting:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Nothing to export</source>
+      <translation>Res per exportar</translation>
+    </message>
+    <message>
+      <source>The list doesn&apos;t have any entries yet.</source>
+      <translation>La llista encara no té entrades.</translation>
+    </message>
+    <message>
+      <source>Export Host Overrides</source>
+      <translation>Exporta els reemplaçaments d'amfitrió</translation>
+    </message>
+    <message>
+      <source>Export failed</source>
+      <translation>Exportació fallida</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file for writing.</source>
+      <translation>No s'ha pogut obrir el fitxer seleccionat per editar-lo.</translation>
+    </message>
+    <message>
+      <source>An error occurred while writing.</source>
+      <translation>S'ha produit un error durant l'escriptura.</translation>
+    </message>
+    <message>
+      <source>Export complete</source>
+      <translation>Exportació completada</translation>
+    </message>
+    <message>
+      <source>Exported %1 entry/entries.</source>
+      <translation>S'han exportat %1 entrades.</translation>
+    </message>
+    <message>
+      <source>No per-game file yet: this game uses the global host overrides.</source>
+      <translation type="unfinished">No per-game file yet: this game uses the global host overrides.</translation>
+    </message>
+    <message>
+      <source>Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</source>
+      <translation type="unfinished">Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</translation>
+    </message>
+    <message>
+      <source>Source: local file (edited by you). It is never replaced automatically.</source>
+      <translation type="unfinished">Source: local file (edited by you). It is never replaced automatically.</translation>
+    </message>
+    <message>
+      <source>The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</source>
+      <translation type="unfinished">The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</translation>
+    </message>
+    <message>
+      <source>host_overrides.json must be a JSON object. Starting empty.</source>
+      <translation type="unfinished">host_overrides.json must be a JSON object. Starting empty.</translation>
+    </message>
+    <message>
+      <source>Cannot save</source>
+      <translation>No es pot desar</translation>
+    </message>
+    <message>
+      <source>Please fix the following before saving:
+
+%1</source>
+      <translation>Si us plau, soluciona el següent abans de desar:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Save failed</source>
+      <translation>Error al desar</translation>
+    </message>
+    <message>
+      <source>Could not open the file for writing:
+%1</source>
+      <translation>No s'ha pogut obrir el fitxer per editar-lo:
+%1</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Vols reemplaçar els locals?</translation>
+    </message>
+    <message>
+      <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation type="unfinished">This game has host overrides you edited yourself. Replace them with the version published on shad-net?</translation>
+    </message>
+    <message>
+      <source>Downloading...</source>
+      <translation>Descarregant...</translation>
+    </message>
+    <message>
+      <source>Download complete</source>
+      <translation>Descàrrega completa</translation>
+    </message>
+    <message>
+      <source>%1
+
+Loaded %2 entry/entries.</source>
+      <translation>%1
+
+S'han carregat %2 entrades.</translation>
+    </message>
+    <message>
+      <source>Nothing to download</source>
+      <translation>No hi ha res per descarregar</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>La descàrrega ha fallat</translation>
     </message>
   </context>
   <context>
@@ -2229,6 +2566,14 @@ Carpetes processades: %1</translation>
       <source>Show Serial in Grid View</source>
       <translation>Mostra el número de sèrie a la visualització de graella</translation>
     </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Reemplaçaments d'amfitrió de xarxa</translation>
+    </message>
+    <message>
+      <source>Redirect game network traffic to another server</source>
+      <translation type="unfinished">Redirect game network traffic to another server</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2263,6 +2608,46 @@ Carpetes processades: %1</translation>
     <message>
       <source>Text Input Languages</source>
       <translation>Idioma del text d'entrada</translation>
+    </message>
+    <message>
+      <source>Redirect target is empty.</source>
+      <translation>El destí de redirecció està en blanc.</translation>
+    </message>
+    <message>
+      <source>Target scheme must be http or https.</source>
+      <translation>El protocol ha de ser http o https.</translation>
+    </message>
+    <message>
+      <source>Redirect target has no host.</source>
+      <translation>El destí de redirecció no té amfitrió.</translation>
+    </message>
+    <message>
+      <source>Port must be a number between 1 and 65535.</source>
+      <translation>El port ha de ser un valor entre 1 i 65535.</translation>
+    </message>
+    <message>
+      <source>Match host is empty.</source>
+      <translation>L'amfitrió a coincidir està buit.</translation>
+    </message>
+    <message>
+      <source>Match scheme must be http or https (or omit it).</source>
+      <translation type="unfinished">Match scheme must be http or https (or omit it).</translation>
+    </message>
+    <message>
+      <source>Match has no host.</source>
+      <translation>No hi ha correspondència en l'amfitrió.</translation>
+    </message>
+    <message>
+      <source>Match port must be a number between 1 and 65535.</source>
+      <translation type="unfinished">Match port must be a number between 1 and 65535.</translation>
+    </message>
+    <message>
+      <source>Row %1: %2</source>
+      <translation>Fila %1: %2</translation>
+    </message>
+    <message>
+      <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
+      <translation>Fila %1 : Entrada duplicada per &apos;%2&apos;.</translation>
     </message>
   </context>
   <context>
@@ -3615,10 +4000,6 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
       <translation>Descarrega</translation>
     </message>
     <message>
-      <source>Check for Pre-release updates at startup</source>
-      <translation>Comprovar si hi ha actualitzacions prèvies a l'inici</translation>
-    </message>
-    <message>
       <source>Check for Pre-release Updates</source>
       <translation>Comprovar si hi ha actualitzacions prèvies</translation>
     </message>
@@ -3826,6 +4207,38 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
     <message>
       <source>Downloading Pre-release (Nightly), please wait...</source>
       <translation>Descarregant versió prèvia, si us plau, espera...</translation>
+    </message>
+    <message>
+      <source>Check for Pre-release and Canary updates at startup</source>
+      <translation type="unfinished">Check for Pre-release and Canary updates at startup</translation>
+    </message>
+    <message>
+      <source>Check for Canary Updates</source>
+      <translation>Comprova si hi ha versions Canary</translation>
+    </message>
+    <message>
+      <source>No canary builds found.</source>
+      <translation>No s'han trobat cap versió Canary</translation>
+    </message>
+    <message>
+      <source>You already have the latest canary version.</source>
+      <translation>Ja tens l'última versió canary.</translation>
+    </message>
+    <message>
+      <source>Update Available (Canary)</source>
+      <translation>Hi ha una actualització disponible (Canary)</translation>
+    </message>
+    <message>
+      <source>No release notes.</source>
+      <translation>No hi ha notes de la versió.</translation>
+    </message>
+    <message>
+      <source>Downloading %1, please wait...</source>
+      <translation>Descarregant %1, si us plau, espera...</translation>
+    </message>
+    <message>
+      <source>Canary updated successfully</source>
+      <translation>S'ha fet l'actualització Canary correctament</translation>
     </message>
   </context>
   <context>
