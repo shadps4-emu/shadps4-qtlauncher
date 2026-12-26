@@ -1498,7 +1498,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     <name>HostOverridesDialog</name>
     <message>
       <source>&apos;%1&apos; is not a valid title id.</source>
-      <translation type="unfinished">&apos;%1&apos; is not a valid title id.</translation>
+      <translation>&quot;%1&quot; no és un ID de títol vàlid.</translation>
     </message>
     <message>
       <source>%1 already has locally edited host overrides; they were left unchanged.</source>
@@ -1506,7 +1506,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>No host overrides are published for %1 yet.</source>
-      <translation type="unfinished">No host overrides are published for %1 yet.</translation>
+      <translation>Encara no s'ha publicat cap anul·lació a nivell d'amfitrió per a %1.</translation>
     </message>
     <message>
       <source>Download failed: %1</source>
@@ -1514,19 +1514,19 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Download failed: unexpected HTTP status %1.</source>
-      <translation type="unfinished">Download failed: unexpected HTTP status %1.</translation>
+      <translation>La descàrrega ha fallat: estat inesperat de HTTP %1.</translation>
     </message>
     <message>
       <source>The published file is too large (%1 bytes).</source>
-      <translation type="unfinished">The published file is too large (%1 bytes).</translation>
+      <translation>El fitxer publicat és massa gran (%1 bits).</translation>
     </message>
     <message>
       <source>The published file is not a JSON object.</source>
-      <translation type="unfinished">The published file is not a JSON object.</translation>
+      <translation>El fitxer publicat no és un objecte JSON vàlid.</translation>
     </message>
     <message>
       <source>The published file is not valid JSON.</source>
-      <translation type="unfinished">The published file is not valid JSON.</translation>
+      <translation>El fitxer publicat no és un fitxer JSON vàlid.</translation>
     </message>
     <message>
       <source>Could not write %1</source>
@@ -1534,7 +1534,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Downloaded host overrides for %1.</source>
-      <translation type="unfinished">Downloaded host overrides for %1.</translation>
+      <translation>Descarregades les sobreescriptures d'amfitrió per %1.</translation>
     </message>
     <message>
       <source>Network Host Overrides - %1</source>
@@ -1550,7 +1550,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
-      <translation type="unfinished">Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</translation>
+      <translation>Redirigeix ​​les sol·licituds de xarxa d'un joc cap a un servidor diferent (per exemple, un servidor privat local). Cada fila associa una &lt;b&gt;coincidència&lt;/b&gt; amb un &lt;b&gt;destí de redirecció&lt;/b&gt;. Les coincidències es comproven començant per la més específica:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (genèric)&lt;br&gt;Els destins tenen el format &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt; o &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Les files no marcades es desen, però l'emulador les ignora.</translation>
     </message>
     <message>
       <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
@@ -1558,7 +1558,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
-      <translation type="unfinished">These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</translation>
+      <translation>Aquestes substitucions només s'apliquen a aquest joc i substitueixen la llista global mentre s'executa. Utilitzeu &lt;b&gt;Baixa de shad-net&lt;/b&gt; per obtenir les substitucions publicades per a aquest joc a &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Si deseu una llista buida, s'eliminarà el fitxer específic per al joc i es tornarà a utilitzar la llista global.</translation>
     </message>
     <message>
       <source>Enabled</source>
@@ -1610,7 +1610,7 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
     </message>
     <message>
       <source>A catch-all (*) row already exists.</source>
-      <translation type="unfinished">A catch-all (*) row already exists.</translation>
+      <translation>Ja existeix una fila amb comodí (*).</translation>
     </message>
     <message>
       <source>Import Host Overrides</source>
@@ -1702,7 +1702,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>The list doesn&apos;t have any entries yet.</source>
-      <translation type="unfinished">The list doesn&apos;t have any entries yet.</translation>
+      <translation>La llista encara no té entrades.</translation>
     </message>
     <message>
       <source>Export Host Overrides</source>
@@ -1714,7 +1714,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Could not open the selected file for writing.</source>
-      <translation type="unfinished">Could not open the selected file for writing.</translation>
+      <translation>No s'ha pogut obrir el fitxer seleccionat per editar-lo.</translation>
     </message>
     <message>
       <source>An error occurred while writing.</source>
@@ -1756,7 +1756,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
       <source>Please fix the following before saving:
 
 %1</source>
-      <translation type="unfinished">Please fix the following before saving:
+      <translation>Si us plau, soluciona el següent abans de desar:
 
 %1</translation>
     </message>
@@ -1767,7 +1767,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     <message>
       <source>Could not open the file for writing:
 %1</source>
-      <translation type="unfinished">Could not open the file for writing:
+      <translation>No s'ha pogut obrir el fitxer per editar-lo:
 %1</translation>
     </message>
     <message>
@@ -2615,7 +2615,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Target scheme must be http or https.</source>
-      <translation type="unfinished">Target scheme must be http or https.</translation>
+      <translation>El protocol ha de ser http o https.</translation>
     </message>
     <message>
       <source>Redirect target has no host.</source>
@@ -2623,7 +2623,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Port must be a number between 1 and 65535.</source>
-      <translation type="unfinished">Port must be a number between 1 and 65535.</translation>
+      <translation>El port ha de ser un valor entre 1 i 65535.</translation>
     </message>
     <message>
       <source>Match host is empty.</source>
@@ -2647,7 +2647,7 @@ Carpetes processades: %1</translation>
     </message>
     <message>
       <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
-      <translation type="unfinished">Row %1: duplicate entry for &apos;%2&apos;.</translation>
+      <translation>Fila %1 : Entrada duplicada per &apos;%2&apos;.</translation>
     </message>
   </context>
   <context>
@@ -4222,7 +4222,7 @@ Selcciona els teclats disponibles per l'entrada de text. Els jocs poden restring
     </message>
     <message>
       <source>You already have the latest canary version.</source>
-      <translation type="unfinished">You already have the latest canary version.</translation>
+      <translation>Ja tens l'última versió canary.</translation>
     </message>
     <message>
       <source>Update Available (Canary)</source>
