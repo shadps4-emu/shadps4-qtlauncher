@@ -1656,9 +1656,9 @@ Aquest joc té una carpeta separada d'actualitzacions/correccions. Només el joc
       <source>Found %1 entry/entries in the selected file.
 
 Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</source>
-      <translation type="unfinished">Found %1 entry/entries in the selected file.
+      <translation>S'han trobat %1 entrada/es al fitxer seleccionat.
 
-Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</translation>
+Voleu substituir completament la llista actual o bé afegir-hi aquestes entrades (s'ometran les entrades que ja tinguin una coincidència a la llista)?</translation>
     </message>
     <message>
       <source>Replace All</source>
