@@ -1624,7 +1624,7 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Could not open the selected file.</source>
-      <translation type="unfinished">Could not open the selected file.</translation>
+      <translation>无法打开选定的文件。</translation>
     </message>
     <message>
       <source>Parse error</source>
@@ -1712,7 +1712,7 @@ Replace the current list entirely, or append these entries to it (entries whose 
     </message>
     <message>
       <source>Could not open the selected file for writing.</source>
-      <translation type="unfinished">Could not open the selected file for writing.</translation>
+      <translation>无法打开选定的文件以供写入。</translation>
     </message>
     <message>
       <source>An error occurred while writing.</source>
