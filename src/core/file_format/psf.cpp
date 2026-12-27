@@ -126,9 +126,8 @@ bool PSF::Open(const std::vector<u8>& psf_buffer) {
         case PSFEntryFmt::Text: {
             const void* text_end = std::memchr(data, '\0', raw_entry.param_len);
             const size_t text_len =
-                text_end != nullptr
-                    ? static_cast<size_t>(static_cast<const u8*>(text_end) - data)
-                    : raw_entry.param_len;
+                text_end != nullptr ? static_cast<size_t>(static_cast<const u8*>(text_end) - data)
+                                    : raw_entry.param_len;
             std::string c_str{reinterpret_cast<const char*>(data), text_len};
             map_strings.emplace(i, std::move(c_str));
         } break;
