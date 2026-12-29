@@ -2640,7 +2640,7 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
-      <translation type="unfinished">Row %1: duplicate entry for &apos;%2&apos;.</translation>
+      <translation>第 %1 列：為&apos;%2&apos;的重複項目。</translation>
     </message>
   </context>
   <context>
@@ -3623,7 +3623,7 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation>音訊後端:\n選擇用於播放遊戲音效的程式庫， SDL 或 OpenAL。後端變更會影響音訊裝置列表。</translation>
+      <translation>音訊後端:\n選擇用於播放遊戲音訊的程式庫， SDL 或 OpenAL。\n後端變更會影響音訊裝置列表。</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
