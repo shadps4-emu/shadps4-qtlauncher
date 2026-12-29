@@ -867,7 +867,7 @@ Please enter your keys and save them.</source>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>相容性</translation>
     </message>
   </context>
   <context>
@@ -1436,35 +1436,35 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>不套用修補程式情況下啟動</translation>
     </message>
     <message>
       <source>Network &amp;Host Overrides</source>
-      <translation type="unfinished">Network &amp;Host Overrides</translation>
+      <translation>網路與主機覆寫</translation>
     </message>
     <message>
       <source>&amp;Edit...</source>
-      <translation type="unfinished">&amp;Edit...</translation>
+      <translation>&amp;編輯...</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;從 shad-net 下載</translation>
     </message>
     <message>
       <source>Replace local overrides?</source>
-      <translation type="unfinished">Replace local overrides?</translation>
+      <translation>取代本機覆寫？</translation>
     </message>
     <message>
       <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
-      <translation type="unfinished">%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</translation>
+      <translation>%1 包含你自行編輯的主機覆寫設定。是否要將其替換為 shad-net 上發佈的版本？</translation>
     </message>
     <message>
       <source>Download failed</source>
-      <translation type="unfinished">Download failed</translation>
+      <translation>下載失敗</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
-      <translation type="unfinished">Network Host Overrides</translation>
+      <translation>網路主機覆寫</translation>
     </message>
   </context>
   <context>
@@ -1494,143 +1494,144 @@ This game has a separate update/patch folder. Only the base game will be archive
     <name>HostOverridesDialog</name>
     <message>
       <source>&apos;%1&apos; is not a valid title id.</source>
-      <translation type="unfinished">&apos;%1&apos; is not a valid title id.</translation>
+      <translation>&apos;%1&apos;不是有效的標題 ID。</translation>
     </message>
     <message>
       <source>%1 already has locally edited host overrides; they were left unchanged.</source>
-      <translation type="unfinished">%1 already has locally edited host overrides; they were left unchanged.</translation>
+      <translation>%1 已包含本機編輯的主機覆寫設定；這些設定未經變更。</translation>
     </message>
     <message>
       <source>No host overrides are published for %1 yet.</source>
-      <translation type="unfinished">No host overrides are published for %1 yet.</translation>
+      <translation>尚未針對 %1 發佈任何主機覆寫設定。</translation>
     </message>
     <message>
       <source>Download failed: %1</source>
-      <translation type="unfinished">Download failed: %1</translation>
+      <translation>下載失敗：%1</translation>
     </message>
     <message>
       <source>Download failed: unexpected HTTP status %1.</source>
-      <translation type="unfinished">Download failed: unexpected HTTP status %1.</translation>
+      <translation>下載失敗：未預期的 HTTP 狀態 %1。</translation>
     </message>
     <message>
       <source>The published file is too large (%1 bytes).</source>
-      <translation type="unfinished">The published file is too large (%1 bytes).</translation>
+      <translation>發佈的檔案太大（%1 位元組）。</translation>
     </message>
     <message>
       <source>The published file is not a JSON object.</source>
-      <translation type="unfinished">The published file is not a JSON object.</translation>
+      <translation>發佈的檔案並非 JSON 物件。</translation>
     </message>
     <message>
       <source>The published file is not valid JSON.</source>
-      <translation type="unfinished">The published file is not valid JSON.</translation>
+      <translation>發佈的檔案並非有效的 JSON。</translation>
     </message>
     <message>
       <source>Could not write %1</source>
-      <translation type="unfinished">Could not write %1</translation>
+      <translation>無法寫入 %1</translation>
     </message>
     <message>
       <source>Downloaded host overrides for %1.</source>
-      <translation type="unfinished">Downloaded host overrides for %1.</translation>
+      <translation>已下載 %1 的主機覆寫設定。</translation>
     </message>
     <message>
       <source>Network Host Overrides - %1</source>
-      <translation type="unfinished">Network Host Overrides - %1</translation>
+      <translation>網路主機覆寫 - %1</translation>
     </message>
     <message>
       <source>Network Host Overrides - %1 (%2)</source>
-      <translation type="unfinished">Network Host Overrides - %1 (%2)</translation>
+      <translation>網路主機覆寫 - %1 (%2)</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
-      <translation type="unfinished">Network Host Overrides</translation>
+      <translation>網路主機覆寫</translation>
     </message>
     <message>
       <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
-      <translation type="unfinished">Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</translation>
+      <translation>將遊戲的網路請求重新導向至其他伺服器（例如本機私服）。每一列設定都將一個&lt;b&gt;比對條件&lt;/b&gt;對應至一個&lt;b&gt;重新導向目標&lt;/b&gt;。系統會優先嘗試最精確的比對條件：&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt;（通用比對）&lt;br&gt;目標格式可為 &lt;tt&gt;host&lt;/tt&gt;、&lt;tt&gt;host:port&lt;/tt&gt; 或 &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;。未勾選的列仍會被儲存，但模擬器將會忽略它們。</translation>
     </message>
     <message>
       <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
-      <translation type="unfinished">To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</translation>
+      <translation>若要針對單一遊戲去設定或下載覆寫項目，請在遊戲列表中對該遊戲按一下滑鼠右鍵，並選擇「&lt;b&gt;網路主機覆寫&lt;/b&gt;」。</translation>
     </message>
     <message>
       <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
-      <translation type="unfinished">These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</translation>
+      <translation>這些覆寫設定僅適用於本遊戲，並在遊戲執行期間會取代全域列表。請使用「&lt;b&gt;從 shad-net 下載&lt;/b&gt;」功能，取得發佈於 &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;、專為本遊戲提供的覆寫設定。若儲存為空列表，將會移除該遊戲專屬的設定檔，並恢復使用全域列表。</translation>
     </message>
     <message>
       <source>Enabled</source>
-      <translation type="unfinished">Enabled</translation>
+      <translation>已啟用</translation>
     </message>
     <message>
       <source>Match (host / endpoint)</source>
-      <translation type="unfinished">Match (host / endpoint)</translation>
+      <translation>對比（主機 / 端點）</translation>
     </message>
     <message>
       <source>Redirect to</source>
-      <translation type="unfinished">Redirect to</translation>
+      <translation>重新導向至</translation>
     </message>
     <message>
       <source>&amp;Add</source>
-      <translation type="unfinished">&amp;Add</translation>
+      <translation>&amp;新增</translation>
     </message>
     <message>
       <source>Add &amp;catch-all</source>
-      <translation type="unfinished">Add &amp;catch-all</translation>
+      <translation>新增 &amp;通用比對</translation>
     </message>
     <message>
       <source>&amp;Remove</source>
-      <translation type="unfinished">&amp;Remove</translation>
+      <translation>&amp;移除</translation>
     </message>
     <message>
       <source>&amp;Import...</source>
-      <translation type="unfinished">&amp;Import...</translation>
+      <translation>&amp;匯入…</translation>
     </message>
     <message>
       <source>&amp;Export...</source>
-      <translation type="unfinished">&amp;Export...</translation>
+      <translation>&amp;匯出...
+</translation>
     </message>
     <message>
       <source>File: %1</source>
-      <translation type="unfinished">File: %1</translation>
+      <translation>檔案：%1</translation>
     </message>
     <message>
       <source>Open Folder</source>
-      <translation type="unfinished">Open Folder</translation>
+      <translation>開啟資料夾</translation>
     </message>
     <message>
       <source>&amp;Download from shad-net</source>
-      <translation type="unfinished">&amp;Download from shad-net</translation>
+      <translation>&amp;從 shad-net 下載</translation>
     </message>
     <message>
       <source>Catch-all exists</source>
-      <translation type="unfinished">Catch-all exists</translation>
+      <translation>已存在通用比對</translation>
     </message>
     <message>
       <source>A catch-all (*) row already exists.</source>
-      <translation type="unfinished">A catch-all (*) row already exists.</translation>
+      <translation>已存在通用比封 (*) 列。</translation>
     </message>
     <message>
       <source>Import Host Overrides</source>
-      <translation type="unfinished">Import Host Overrides</translation>
+      <translation>匯入主機覆寫</translation>
     </message>
     <message>
       <source>JSON Files (*.json);;All Files (*)</source>
-      <translation type="unfinished">JSON Files (*.json);;All Files (*)</translation>
+      <translation>JSON 檔案 (*.json);;所有檔案 (*)</translation>
     </message>
     <message>
       <source>Import failed</source>
-      <translation type="unfinished">Import failed</translation>
+      <translation>匯入失敗</translation>
     </message>
     <message>
       <source>Could not open the selected file.</source>
-      <translation type="unfinished">Could not open the selected file.</translation>
+      <translation>無法開啟所選檔案。</translation>
     </message>
     <message>
       <source>Parse error</source>
-      <translation type="unfinished">Parse error</translation>
+      <translation>解析錯誤</translation>
     </message>
     <message>
       <source>The selected file could not be parsed as JSON.</source>
-      <translation type="unfinished">The selected file could not be parsed as JSON.</translation>
+      <translation>選取的檔案無法解析為JSON。</translation>
     </message>
     <message>
       <source>Format error</source>
