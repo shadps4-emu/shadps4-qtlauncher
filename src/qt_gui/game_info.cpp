@@ -73,9 +73,8 @@ void ScanDirectoryRecursively(const QString& dir, QStringList& filePaths, int cu
             continue;
         }
 
-        // Check if this directory contains a PS4 game (has sce_sys/param.sfo and eboot.bin)
-        if (QFile::exists(entry.filePath() + "/sce_sys/param.sfo") &&
-            QFile::exists(entry.filePath() + "/eboot.bin")) {
+        const auto entry_path = Common::FS::PathFromQString(entry.absoluteFilePath());
+        if (Core::FileSys::ResolveGameExecutable(entry_path).has_value()) {
             filePaths.append(entry.absoluteFilePath());
         } else {
             // If not a game directory, recursively scan it with increased depth
@@ -96,8 +95,7 @@ void ScanDirectoryRecursively(const QString& dir, QStringList& filePaths, int cu
         if (!Core::FileSys::IsZArchiveFile(archive_path)) {
             continue;
         }
-        if (!Core::FileSys::Exists(archive_path, "sce_sys/param.sfo") ||
-            !Core::FileSys::Exists(archive_path, "eboot.bin")) {
+        if (!Core::FileSys::ResolveGameExecutable(archive_path).has_value()) {
             continue;
         }
         filePaths.append(archive.absoluteFilePath());

@@ -6,6 +6,7 @@
 
 #include "common/logging/log.h"
 #include "common/path_util.h"
+#include "core/file_format/psf.h"
 #include "core/file_sys/backends/host_directory_backend.h"
 #include "core/file_sys/backends/zarchive_backend.h"
 #include "core/file_sys/game_backend.h"
@@ -43,6 +44,17 @@ std::filesystem::path StripZArchiveExtension(const std::filesystem::path& path) 
     return path;
 }
 
+std::optional<std::filesystem::path> BaseGameFromOverlay(const std::filesystem::path& path) {
+    const std::filesystem::path stem_path = StripZArchiveExtension(path);
+    const std::string name = Common::FS::PathToUTF8String(stem_path.filename());
+    for (const std::string_view suffix : {"-UPDATE", "-patch", "-mods"}) {
+        if (name.size() > suffix.size() && name.ends_with(suffix)) {
+            return stem_path.parent_path() / name.substr(0, name.size() - suffix.size());
+        }
+    }
+    return std::nullopt;
+}
+
 std::optional<std::filesystem::path> ResolveGameRoot(const std::filesystem::path& root) {
     std::error_code ec;
     if (std::filesystem::is_directory(root, ec)) {
@@ -55,6 +67,55 @@ std::optional<std::filesystem::path> ResolveGameRoot(const std::filesystem::path
     with_ext += ".zar";
     if (IsZArchiveFile(with_ext)) {
         return with_ext;
+    }
+    return std::nullopt;
+}
+
+std::optional<std::filesystem::path> ResolveGameExecutable(const std::filesystem::path& game_root,
+                                                           bool include_overlays) {
+    const auto base_root = ResolveGameRoot(game_root);
+    if (!base_root.has_value()) {
+        return std::nullopt;
+    }
+
+    const auto backend = OpenGameBackend(*base_root);
+    if (!backend) {
+        return std::nullopt;
+    }
+
+    const auto sfo_bytes = backend->ReadFile("sce_sys/param.sfo");
+    if (!sfo_bytes.has_value()) {
+        return std::nullopt;
+    }
+
+    bool use_eboot2 = false;
+    PSF psf;
+    if (psf.Open(*sfo_bytes)) {
+        if (const auto category = psf.GetString("CATEGORY"); category.has_value()) {
+            use_eboot2 = *category == "gdk" || *category == "gpk";
+        }
+    }
+
+    if (use_eboot2) {
+        if (include_overlays) {
+            const std::filesystem::path stem = StripZArchiveExtension(*base_root);
+            for (const std::string_view suffix : {"-UPDATE", "-patch"}) {
+                std::filesystem::path candidate = stem;
+                candidate += suffix;
+                if (const auto overlay_root = ResolveGameRoot(candidate);
+                    overlay_root.has_value() && Exists(*overlay_root, "eboot2.bin")) {
+                    return *overlay_root / "eboot2.bin";
+                }
+            }
+        }
+        if (backend->Exists("eboot2.bin")) {
+            return *base_root / "eboot2.bin";
+        }
+        return std::nullopt;
+    }
+
+    if (backend->Exists("eboot.bin")) {
+        return IsZArchiveFile(*base_root) ? *base_root : (*base_root / "eboot.bin");
     }
     return std::nullopt;
 }

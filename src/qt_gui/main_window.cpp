@@ -1066,42 +1066,45 @@ void MainWindow::StartGameWithArgs(QStringList args, bool apply_patches) {
     QString gamePath = "";
     int table_mode = m_gui_settings->GetValue(gui::gl_mode).toInt();
 
-    int itemID;
+    int itemID = -1;
+    std::optional<std::filesystem::path> launch_path;
+    const bool include_overlays = !args.contains("--ignore-game-patch");
     if (table_mode == 0) {
         if (m_game_list_frame->currentItem()) {
             itemID = m_game_list_frame->currentItem()->row();
-            Common::FS::PathToQString(gamePath, m_game_info->m_games[itemID].path / "eboot.bin");
             runningGameSerial = m_game_info->m_games[itemID].serial;
+            launch_path = Core::FileSys::ResolveGameExecutable(m_game_info->m_games[itemID].path,
+                                                               include_overlays);
         }
     } else if (table_mode == 1) {
         if (m_game_grid_frame->cellClicked) {
             itemID = (m_game_grid_frame->crtRow * m_game_grid_frame->columnCnt) +
                      m_game_grid_frame->crtColumn;
-            Common::FS::PathToQString(gamePath, m_game_info->m_games[itemID].path / "eboot.bin");
             runningGameSerial = m_game_info->m_games[itemID].serial;
+            launch_path = Core::FileSys::ResolveGameExecutable(m_game_info->m_games[itemID].path,
+                                                               include_overlays);
         }
     } else {
         if (m_elf_viewer->currentItem()) {
             itemID = m_elf_viewer->currentItem()->row();
             gamePath = m_elf_viewer->m_elf_list[itemID];
+            if (gamePath.isEmpty()) {
+                return;
+            }
+            const auto elf_path = Common::FS::PathFromQString(gamePath);
+            if (std::filesystem::exists(elf_path)) {
+                launch_path = elf_path;
+            }
         }
     }
-    if (gamePath != "") {
-        if (Core::FileSys::IsZArchiveFile(m_game_info->m_games[itemID].path)) {
-            gamePath.chop(10);
-        }
-
-        AddRecentFiles(gamePath);
-        const auto path = Common::FS::PathFromQString(gamePath);
-        const auto archive_root = path.parent_path();
-        const bool eboot_present =
-            Core::FileSys::IsZArchiveFile(archive_root)
-                ? Core::FileSys::ReadGameFile(archive_root, "eboot.bin").has_value()
-                : std::filesystem::exists(path);
-        if (!eboot_present) {
+    if (itemID >= 0) {
+        if (!launch_path.has_value()) {
             QMessageBox::critical(nullptr, tr("Run Game"), QString(tr("Eboot.bin file not found")));
             return;
         }
+        const auto& path = *launch_path;
+        Common::FS::PathToQString(gamePath, path);
+        AddRecentFiles(gamePath);
         StartEmulator(path, args, apply_patches);
 
         UpdateToolbarButtons();
@@ -1468,7 +1471,11 @@ void MainWindow::CreateRecentGameActions() {
     connect(m_recent_files_group, &QActionGroup::triggered, this, [this](QAction* action) {
         auto gamePath = Common::FS::PathFromQString(action->text());
         AddRecentFiles(action->text()); // Update the list.
-        if (!std::filesystem::exists(gamePath)) {
+        const auto parent = gamePath.parent_path();
+        const bool exists = Core::FileSys::IsZArchiveFile(parent)
+                                ? Core::FileSys::Exists(parent, gamePath.filename().string())
+                                : std::filesystem::exists(gamePath);
+        if (!exists) {
             QMessageBox::critical(nullptr, tr("Run Game"), QString(tr("Eboot.bin file not found")));
             return;
         }
@@ -1574,33 +1581,40 @@ void MainWindow::StartEmulatorExecutable(std::filesystem::path emuPath, QString 
     bool gameFound = false;
     last_game_path.clear();
     last_game_patches = true;
-    if (std::filesystem::exists(Common::FS::PathFromQString(gameArg))) {
-        last_game_path = Common::FS::PathFromQString(gameArg);
-        if (Core::FileSys::IsZArchiveFile(last_game_path)) {
-            last_game_path /= "eboot.bin";
+    const auto arg_path = Common::FS::PathFromQString(gameArg);
+    const bool include_overlays = !args.contains("--ignore-game-patch");
+    if (std::filesystem::exists(arg_path) ||
+        (Core::FileSys::IsZArchiveFile(arg_path.parent_path()) &&
+         Core::FileSys::Exists(arg_path.parent_path(), arg_path.filename().string()))) {
+        if (std::filesystem::is_directory(arg_path) || Core::FileSys::IsZArchiveFile(arg_path)) {
+            if (const auto resolved =
+                    Core::FileSys::ResolveGameExecutable(arg_path, include_overlays)) {
+                last_game_path = *resolved;
+                gameFound = true;
+            }
+        } else {
+            last_game_path = arg_path;
+            gameFound = true;
         }
-        gameFound = true;
     } else {
         // In install folders, find game folder with same name as gameArg
         for (const auto& dir : EmulatorSettings.GetGameInstallDirs()) {
             if (std::filesystem::exists(dir)) {
                 for (const auto& entry : std::filesystem::directory_iterator(dir)) {
-                    if (entry.is_directory()) {
-                        QString entry_name;
-                        Common::FS::PathToQString(entry_name, entry.path().filename());
-                        if (entry_name == gameArg) {
-                            last_game_path = entry.path() / "eboot.bin";
+                    const bool is_dir = entry.is_directory();
+                    if (!is_dir && !Core::FileSys::IsZArchiveFile(entry.path())) {
+                        continue;
+                    }
+                    QString entry_name;
+                    Common::FS::PathToQString(entry_name, is_dir ? entry.path().filename()
+                                                                 : entry.path().stem());
+                    if (entry_name == gameArg) {
+                        if (const auto resolved = Core::FileSys::ResolveGameExecutable(
+                                entry.path(), include_overlays)) {
+                            last_game_path = *resolved;
                             gameFound = true;
-                            break;
                         }
-                    } else if (Core::FileSys::IsZArchiveFile(entry.path())) {
-                        QString entry_name;
-                        Common::FS::PathToQString(entry_name, entry.path().stem());
-                        if (entry_name == gameArg) {
-                            last_game_path = entry.path() / "eboot.bin";
-                            gameFound = true;
-                            break;
-                        }
+                        break;
                     }
                 }
             }
@@ -1636,8 +1650,13 @@ void MainWindow::StartEmulatorExecutable(std::filesystem::path emuPath, QString 
 void MainWindow::RunGame() {
     auto gameInfo = GameInfoClass();
     auto dir = last_game_path;
-    if (dir.stem() == "eboot") {
+    if (dir.stem() == "eboot" || dir.stem() == "eboot2") {
         dir = dir.parent_path();
+    }
+    if (const auto base = Core::FileSys::BaseGameFromOverlay(dir)) {
+        if (const auto resolved = Core::FileSys::ResolveGameRoot(*base)) {
+            dir = *resolved;
+        }
     }
     auto info = gameInfo.readGameInfo(dir);
     auto appVersion = info.version;
