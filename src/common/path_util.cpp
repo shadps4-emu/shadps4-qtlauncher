@@ -245,17 +245,16 @@ std::optional<fs::path> FindGameByID(const fs::path& dir, const std::string& gam
     }
 
     // Check if this is the game we're looking for
-    if (dir.filename() == game_id && fs::exists(dir / "sce_sys" / "param.sfo")) {
-        auto eboot_path = dir / "eboot.bin";
-        if (fs::exists(eboot_path)) {
-            return eboot_path;
+    if (dir.filename() == game_id) {
+        if (auto exec_path = Core::FileSys::ResolveGameExecutable(dir)) {
+            return exec_path;
         }
     }
 
     if (const auto zar_candidate = dir / (game_id + ".zar");
         Core::FileSys::IsZArchiveFile(zar_candidate)) {
-        if (Core::FileSys::ReadGameFile(zar_candidate, "sce_sys/param.sfo").has_value()) {
-            return zar_candidate / "eboot.bin";
+        if (auto exec_path = Core::FileSys::ResolveGameExecutable(zar_candidate)) {
+            return exec_path;
         }
     }
 

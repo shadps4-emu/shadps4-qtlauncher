@@ -49,10 +49,19 @@ public:
 // can be appended to the game's stem regardless of the container type.
 [[nodiscard]] std::filesystem::path StripZArchiveExtension(const std::filesystem::path& path);
 
+// If path is an "-UPDATE", "-patch", or "-mods" overlay directory or archive,
+// returns the base game path without the suffix; otherwise returns std::nullopt.
+[[nodiscard]] std::optional<std::filesystem::path> BaseGameFromOverlay(
+    const std::filesystem::path& path);
+
 // Resolves a candidate game/overlay root to an existing directory or .zar
 // archive file
 [[nodiscard]] std::optional<std::filesystem::path> ResolveGameRoot(
     const std::filesystem::path& root);
+
+// Resolves the main executable path to pass to shadPS4 for a game root (directory or .zar).
+[[nodiscard]] std::optional<std::filesystem::path> ResolveGameExecutable(
+    const std::filesystem::path& game_root, bool include_overlays = true);
 
 // Opens the appropriate backend for root
 [[nodiscard]] std::unique_ptr<IGameBackend> OpenGameBackend(const std::filesystem::path& root);

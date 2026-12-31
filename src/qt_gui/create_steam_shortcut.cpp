@@ -302,12 +302,12 @@ static QString friendlyVersionName(const std::string& rawName) {
 // --- Public entry point ---
 
 void SteamShortcut::requestAddToSteam(const GameInfo& selectedInfo, QString emuPath) {
-    QString targetPath;
-    Common::FS::PathToQString(targetPath, selectedInfo.path);
-    QString ebootPath = targetPath + "/eboot.bin";
-    if (Core::FileSys::IsZArchiveFile(selectedInfo.path)) {
-        ebootPath = targetPath;
-    }
+    const auto resolved_exec = Core::FileSys::ResolveGameExecutable(selectedInfo.path)
+                                   .value_or(Core::FileSys::IsZArchiveFile(selectedInfo.path)
+                                                 ? selectedInfo.path
+                                                 : (selectedInfo.path / "eboot.bin"));
+    QString ebootPath;
+    Common::FS::PathToQString(ebootPath, resolved_exec);
 
     QString exePath = QCoreApplication::applicationFilePath();
 #ifdef Q_OS_WIN
