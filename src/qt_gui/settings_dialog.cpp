@@ -1613,9 +1613,10 @@ void SettingsDialog::GetPhysicalDevices() {
         if (vkEnumerateInstanceExtensionProperties(nullptr, &extCount, availableExts.data()) ==
             VK_SUCCESS) {
             auto isExtAvailable = [&](const char* name) {
-                return std::any_of(
-                    availableExts.begin(), availableExts.end(),
-                    [&](const VkExtensionProperties& p) { return std::strcmp(p.extensionName, name) == 0; });
+                return std::any_of(availableExts.begin(), availableExts.end(),
+                                   [&](const VkExtensionProperties& p) {
+                                       return std::strcmp(p.extensionName, name) == 0;
+                                   });
             };
 
             if (isExtAvailable("VK_KHR_surface")) {
