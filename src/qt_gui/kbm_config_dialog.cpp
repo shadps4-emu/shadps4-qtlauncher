@@ -7,7 +7,6 @@
 #include <filesystem>
 #include <fstream>
 #include <iostream>
-#include "common/path_util.h"
 #include "core/emulator_settings.h"
 #include "game_info.h"
 #include "input/input.h"
@@ -26,7 +25,8 @@ QString previous_game = "default";
 bool isHelpOpen = false;
 HelpDialog* helpDialog;
 
-EditorDialog::EditorDialog(QWidget* parent) : QDialog(parent) {
+EditorDialog::EditorDialog(std::shared_ptr<GameInfoClass> game_info_get, QWidget* parent)
+    : QDialog(parent), m_game_info(game_info_get) {
 
     setWindowTitle(tr("Edit Keyboard + Mouse and Controller input bindings"));
     resize(600, 400);
@@ -219,18 +219,9 @@ bool EditorDialog::hasUnsavedChanges() {
 }
 void EditorDialog::loadInstalledGames() {
     previous_game = "default";
-    QStringList filePaths;
-    for (const auto& installLoc : EmulatorSettings.GetGameInstallDirs()) {
-        QString installDir;
-        Common::FS::PathToQString(installDir, installLoc);
-        QDir parentFolder(installDir);
-        QFileInfoList fileList = parentFolder.entryInfoList(QDir::Dirs | QDir::NoDotAndDotDot);
-        for (const auto& fileInfo : fileList) {
-            if (fileInfo.isDir() && (!fileInfo.filePath().endsWith("-UPDATE") ||
-                                     !fileInfo.filePath().endsWith("-patch"))) {
-                gameComboBox->addItem(fileInfo.fileName()); // Add game name to combo box
-            }
-        }
+    // The input config files are named after the game serial
+    for (const auto& game : m_game_info->m_games) {
+        gameComboBox->addItem(QString::fromStdString(game.serial));
     }
 }
 void EditorDialog::onGameSelectionChanged(const QString& game) {
