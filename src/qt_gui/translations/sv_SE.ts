@@ -1463,7 +1463,7 @@ Det här spelet har en separat mapp för uppdateringar/korrigeringar. Bara grund
     </message>
     <message>
       <source>Download failed</source>
-      <translation>Nerladdning misslyckades</translation>
+      <translation>Nedladdningen misslyckades</translation>
     </message>
     <message>
       <source>Network Host Overrides</source>
@@ -1761,7 +1761,7 @@ Vill du ersätta hela den aktuella listan eller lägga till posterna i den? Post
     </message>
     <message>
       <source>Save failed</source>
-      <translation>Spara misslyckades</translation>
+      <translation>Det gick inte att spara</translation>
     </message>
     <message>
       <source>Could not open the file for writing:
@@ -1799,7 +1799,7 @@ Läste in %2 poster.</translation>
     </message>
     <message>
       <source>Download failed</source>
-      <translation>Nerladdning misslyckades</translation>
+      <translation>Nedladdningen misslyckades</translation>
     </message>
   </context>
   <context>
