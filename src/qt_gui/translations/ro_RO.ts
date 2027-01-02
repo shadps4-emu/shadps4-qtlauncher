@@ -1442,6 +1442,34 @@ Acest joc are un dosar separat pentru actualizare/patch. Va fi arhivat doar jocu
       <source>Launch without patches</source>
       <translation>Pornește fără patch-uri</translation>
     </message>
+    <message>
+      <source>Network &amp;Host Overrides</source>
+      <translation>Redirecționări ale &amp;gazdelor de rețea</translation>
+    </message>
+    <message>
+      <source>&amp;Edit...</source>
+      <translation>&amp;Editează...</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Descarcă de pe shad-net</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Înlocuiești redirecționările locale?</translation>
+    </message>
+    <message>
+      <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>Ai editat redirecționările gazdelor pentru %1. Le înlocuiești cu versiunea publicată pe shad-net?</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>Descărcarea a eșuat</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Redirecționări ale gazdelor de rețea</translation>
+    </message>
   </context>
   <context>
     <name>HelpDialog</name>
@@ -1464,6 +1492,315 @@ Acest joc are un dosar separat pentru actualizare/patch. Va fi arhivat doar jocu
     <message>
       <source>Keybindings</source>
       <translation>Asocieri de taste</translation>
+    </message>
+  </context>
+  <context>
+    <name>HostOverridesDialog</name>
+    <message>
+      <source>&apos;%1&apos; is not a valid title id.</source>
+      <translation>„%1” nu este un identificator de titlu valid.</translation>
+    </message>
+    <message>
+      <source>%1 already has locally edited host overrides; they were left unchanged.</source>
+      <translation>%1 are deja redirecționări ale gazdelor editate local; acestea au rămas neschimbate.</translation>
+    </message>
+    <message>
+      <source>No host overrides are published for %1 yet.</source>
+      <translation>Nu există încă redirecționări ale gazdelor publicate pentru %1.</translation>
+    </message>
+    <message>
+      <source>Download failed: %1</source>
+      <translation>Descărcarea a eșuat: %1</translation>
+    </message>
+    <message>
+      <source>Download failed: unexpected HTTP status %1.</source>
+      <translation>Descărcarea a eșuat: stare HTTP neașteptată %1.</translation>
+    </message>
+    <message>
+      <source>The published file is too large (%1 bytes).</source>
+      <translation>Fișierul publicat este prea mare (%1 octeți).</translation>
+    </message>
+    <message>
+      <source>The published file is not a JSON object.</source>
+      <translation>Fișierul publicat nu este un obiect JSON.</translation>
+    </message>
+    <message>
+      <source>The published file is not valid JSON.</source>
+      <translation>Fișierul publicat nu conține JSON valid.</translation>
+    </message>
+    <message>
+      <source>Could not write %1</source>
+      <translation>Nu s-a putut scrie %1</translation>
+    </message>
+    <message>
+      <source>Downloaded host overrides for %1.</source>
+      <translation>Redirecționările gazdelor pentru %1 au fost descărcate.</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1</source>
+      <translation>Redirecționări ale gazdelor de rețea – %1</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1 (%2)</source>
+      <translation>Redirecționări ale gazdelor de rețea – %1 (%2)</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Redirecționări ale gazdelor de rețea</translation>
+    </message>
+    <message>
+      <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
+      <translation>Redirecționează cererile de rețea ale unui joc către alt server (de exemplu, un server privat local). Fiecare rând asociază un &lt;b&gt;criteriu de potrivire&lt;/b&gt; cu o &lt;b&gt;destinație de redirecționare&lt;/b&gt;. Criteriile cele mai specifice sunt verificate primele:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (pentru toate celelalte)&lt;br&gt;Destinațiile au forma &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt; sau &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Rândurile nebifate sunt salvate, dar ignorate de emulator.</translation>
+    </message>
+    <message>
+      <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
+      <translation>Pentru a configura sau descărca redirecționările unui singur joc, dă clic dreapta pe joc în lista de jocuri și alege &lt;b&gt;Redirecționări ale gazdelor de rețea&lt;/b&gt;.</translation>
+    </message>
+    <message>
+      <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
+      <translation>Aceste redirecționări se aplică numai acestui joc și înlocuiesc lista globală cât timp rulează. Folosește &lt;b&gt;Descarcă de pe shad-net&lt;/b&gt; pentru a obține redirecționările publicate pentru acest joc la &lt;a href="%1"&gt;shad-net/http_host_overrides&lt;/a&gt;. Salvarea unei liste goale șterge fișierul specific jocului, astfel încât lista globală este folosită din nou.</translation>
+    </message>
+    <message>
+      <source>Enabled</source>
+      <translation>Activat</translation>
+    </message>
+    <message>
+      <source>Match (host / endpoint)</source>
+      <translation>Criteriu de potrivire (gazdă / punct final)</translation>
+    </message>
+    <message>
+      <source>Redirect to</source>
+      <translation>Redirecționează către</translation>
+    </message>
+    <message>
+      <source>&amp;Add</source>
+      <translation>&amp;Adaugă</translation>
+    </message>
+    <message>
+      <source>Add &amp;catch-all</source>
+      <translation>Adaugă regulă &amp;generală</translation>
+    </message>
+    <message>
+      <source>&amp;Remove</source>
+      <translation>&amp;Elimină</translation>
+    </message>
+    <message>
+      <source>&amp;Import...</source>
+      <translation>&amp;Importă...</translation>
+    </message>
+    <message>
+      <source>&amp;Export...</source>
+      <translation>&amp;Exportă...</translation>
+    </message>
+    <message>
+      <source>File: %1</source>
+      <translation>Fișier: %1</translation>
+    </message>
+    <message>
+      <source>Open Folder</source>
+      <translation>Deschide dosarul</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;Descarcă de pe shad-net</translation>
+    </message>
+    <message>
+      <source>Catch-all exists</source>
+      <translation>Regula generală există deja</translation>
+    </message>
+    <message>
+      <source>A catch-all (*) row already exists.</source>
+      <translation>Există deja un rând pentru toate celelalte cazuri (*).</translation>
+    </message>
+    <message>
+      <source>Import Host Overrides</source>
+      <translation>Importă redirecționările gazdelor</translation>
+    </message>
+    <message>
+      <source>JSON Files (*.json);;All Files (*)</source>
+      <translation>Fișiere JSON (*.json);;Toate fișierele (*)</translation>
+    </message>
+    <message>
+      <source>Import failed</source>
+      <translation>Importul a eșuat</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file.</source>
+      <translation>Nu s-a putut deschide fișierul selectat.</translation>
+    </message>
+    <message>
+      <source>Parse error</source>
+      <translation>Eroare de analiză</translation>
+    </message>
+    <message>
+      <source>The selected file could not be parsed as JSON.</source>
+      <translation>Fișierul selectat nu a putut fi analizat ca JSON.</translation>
+    </message>
+    <message>
+      <source>Format error</source>
+      <translation>Eroare de format</translation>
+    </message>
+    <message>
+      <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
+      <translation>Fișierul selectat trebuie să fie un obiect JSON care asociază cheile de potrivire cu destinațiile de redirecționare, precum host_overrides.json.</translation>
+    </message>
+    <message>
+      <source>Nothing to import</source>
+      <translation>Nimic de importat</translation>
+    </message>
+    <message>
+      <source>The selected file doesn&apos;t contain any valid entries.</source>
+      <translation>Fișierul selectat nu conține nicio intrare validă.</translation>
+    </message>
+    <message>
+      <source>Found %1 entry/entries in the selected file.
+
+Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</source>
+      <translation>În fișierul selectat s-au găsit %1 intrări.
+
+Înlocuiești întreaga listă curentă sau adaugi aceste intrări (cele cu un criteriu de potrivire deja existent vor fi omise)?</translation>
+    </message>
+    <message>
+      <source>Replace All</source>
+      <translation>Înlocuiește tot</translation>
+    </message>
+    <message>
+      <source>Append</source>
+      <translation>Adaugă la listă</translation>
+    </message>
+    <message>
+      <source>Import complete</source>
+      <translation>Import finalizat</translation>
+    </message>
+    <message>
+      <source>Replaced the list with %1 imported entry/entries.</source>
+      <translation>Lista a fost înlocuită cu %1 intrări importate.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries. Skipped %2 already in the list.</source>
+      <translation>S-au adăugat %1 intrări noi. S-au omis %2 intrări deja existente.</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries.</source>
+      <translation>S-au adăugat %1 intrări noi.</translation>
+    </message>
+    <message>
+      <source>Cannot export</source>
+      <translation>Nu se poate exporta</translation>
+    </message>
+    <message>
+      <source>Please fix the following before exporting:
+
+%1</source>
+      <translation>Corectează următoarele înainte de export:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Nothing to export</source>
+      <translation>Nimic de exportat</translation>
+    </message>
+    <message>
+      <source>The list doesn&apos;t have any entries yet.</source>
+      <translation>Lista nu conține încă nicio intrare.</translation>
+    </message>
+    <message>
+      <source>Export Host Overrides</source>
+      <translation>Exportă redirecționările gazdelor</translation>
+    </message>
+    <message>
+      <source>Export failed</source>
+      <translation>Exportul a eșuat</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file for writing.</source>
+      <translation>Nu s-a putut deschide fișierul selectat pentru scriere.</translation>
+    </message>
+    <message>
+      <source>An error occurred while writing.</source>
+      <translation>A apărut o eroare în timpul scrierii.</translation>
+    </message>
+    <message>
+      <source>Export complete</source>
+      <translation>Export finalizat</translation>
+    </message>
+    <message>
+      <source>Exported %1 entry/entries.</source>
+      <translation>S-au exportat %1 intrări.</translation>
+    </message>
+    <message>
+      <source>No per-game file yet: this game uses the global host overrides.</source>
+      <translation>Nu există încă un fișier pentru acest joc: se folosesc redirecționările globale ale gazdelor.</translation>
+    </message>
+    <message>
+      <source>Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</source>
+      <translation>Sursă: descărcat de pe shad-net. Emulatorul îl poate actualiza automat; salvarea modificărilor îl transformă într-un fișier local.</translation>
+    </message>
+    <message>
+      <source>Source: local file (edited by you). It is never replaced automatically.</source>
+      <translation>Sursă: fișier local (editat de tine). Nu este înlocuit niciodată automat.</translation>
+    </message>
+    <message>
+      <source>The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</source>
+      <translation>Fișierul existent host_overrides.json nu a putut fi analizat. Se pornește cu o listă goală; salvarea va suprascrie fișierul.</translation>
+    </message>
+    <message>
+      <source>host_overrides.json must be a JSON object. Starting empty.</source>
+      <translation>host_overrides.json trebuie să fie un obiect JSON. Se pornește cu o listă goală.</translation>
+    </message>
+    <message>
+      <source>Cannot save</source>
+      <translation>Nu se poate salva</translation>
+    </message>
+    <message>
+      <source>Please fix the following before saving:
+
+%1</source>
+      <translation>Corectează următoarele înainte de salvare:
+
+%1</translation>
+    </message>
+    <message>
+      <source>Save failed</source>
+      <translation>Salvarea a eșuat</translation>
+    </message>
+    <message>
+      <source>Could not open the file for writing:
+%1</source>
+      <translation>Nu s-a putut deschide fișierul pentru scriere:
+%1</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>Înlocuiești redirecționările locale?</translation>
+    </message>
+    <message>
+      <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>Ai editat redirecționările gazdelor pentru acest joc. Le înlocuiești cu versiunea publicată pe shad-net?</translation>
+    </message>
+    <message>
+      <source>Downloading...</source>
+      <translation>Se descarcă...</translation>
+    </message>
+    <message>
+      <source>Download complete</source>
+      <translation>Descărcare finalizată</translation>
+    </message>
+    <message>
+      <source>%1
+
+Loaded %2 entry/entries.</source>
+      <translation>%1
+
+S-au încărcat %2 intrări.</translation>
+    </message>
+    <message>
+      <source>Nothing to download</source>
+      <translation>Nimic de descărcat</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>Descărcarea a eșuat</translation>
     </message>
   </context>
   <context>
@@ -2229,6 +2566,14 @@ Dosare procesate: %1</translation>
       <source>Show Serial in Grid View</source>
       <translation>Afișează seria în vizualizarea grilă</translation>
     </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>Redirecționări ale gazdelor de rețea</translation>
+    </message>
+    <message>
+      <source>Redirect game network traffic to another server</source>
+      <translation>Redirecționează traficul de rețea al jocului către alt server</translation>
+    </message>
   </context>
   <context>
     <name>QObject</name>
@@ -2263,6 +2608,46 @@ Dosare procesate: %1</translation>
     <message>
       <source>Text Input Languages</source>
       <translation>Limbi pentru introducerea textului</translation>
+    </message>
+    <message>
+      <source>Redirect target is empty.</source>
+      <translation>Destinația de redirecționare este goală.</translation>
+    </message>
+    <message>
+      <source>Target scheme must be http or https.</source>
+      <translation>Protocolul destinației trebuie să fie http sau https.</translation>
+    </message>
+    <message>
+      <source>Redirect target has no host.</source>
+      <translation>Destinația de redirecționare nu are o gazdă.</translation>
+    </message>
+    <message>
+      <source>Port must be a number between 1 and 65535.</source>
+      <translation>Portul trebuie să fie un număr între 1 și 65535.</translation>
+    </message>
+    <message>
+      <source>Match host is empty.</source>
+      <translation>Gazda din criteriul de potrivire este goală.</translation>
+    </message>
+    <message>
+      <source>Match scheme must be http or https (or omit it).</source>
+      <translation>Protocolul din criteriul de potrivire trebuie să fie http sau https (sau să fie omis).</translation>
+    </message>
+    <message>
+      <source>Match has no host.</source>
+      <translation>Criteriul de potrivire nu are o gazdă.</translation>
+    </message>
+    <message>
+      <source>Match port must be a number between 1 and 65535.</source>
+      <translation>Portul din criteriul de potrivire trebuie să fie un număr între 1 și 65535.</translation>
+    </message>
+    <message>
+      <source>Row %1: %2</source>
+      <translation>Rândul %1: %2</translation>
+    </message>
+    <message>
+      <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
+      <translation>Rândul %1: intrare duplicată pentru „%2”.</translation>
     </message>
   </context>
   <context>
@@ -3615,10 +4000,6 @@ Selectează tastaturile disponibile pentru introducerea textului. Jocurile pot r
       <translation>Descarcă</translation>
     </message>
     <message>
-      <source>Check for Pre-release updates at startup</source>
-      <translation>Verifică la pornire actualizările preliminare</translation>
-    </message>
-    <message>
       <source>Check for Pre-release Updates</source>
       <translation>Verifică actualizările preliminare</translation>
     </message>
@@ -3827,6 +4208,38 @@ Selectează tastaturile disponibile pentru introducerea textului. Jocurile pot r
     <message>
       <source>Downloading Pre-release (Nightly), please wait...</source>
       <translation>Se descarcă versiunea preliminară (Nightly), vă rugăm să așteptați...</translation>
+    </message>
+    <message>
+      <source>Check for Pre-release and Canary updates at startup</source>
+      <translation>Verifică la pornire actualizările Pre-release și Canary</translation>
+    </message>
+    <message>
+      <source>Check for Canary Updates</source>
+      <translation>Verifică actualizările Canary</translation>
+    </message>
+    <message>
+      <source>No canary builds found.</source>
+      <translation>Nu s-au găsit versiuni Canary.</translation>
+    </message>
+    <message>
+      <source>You already have the latest canary version.</source>
+      <translation>Ai deja cea mai recentă versiune Canary.</translation>
+    </message>
+    <message>
+      <source>Update Available (Canary)</source>
+      <translation>Actualizare disponibilă (Canary)</translation>
+    </message>
+    <message>
+      <source>No release notes.</source>
+      <translation>Nu există note de lansare.</translation>
+    </message>
+    <message>
+      <source>Downloading %1, please wait...</source>
+      <translation>Se descarcă %1, te rugăm să aștepți...</translation>
+    </message>
+    <message>
+      <source>Canary updated successfully</source>
+      <translation>Versiunea Canary a fost actualizată cu succes</translation>
     </message>
   </context>
   <context>

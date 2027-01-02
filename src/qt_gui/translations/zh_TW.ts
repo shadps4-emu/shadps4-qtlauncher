@@ -867,7 +867,7 @@ Please enter your keys and save them.</source>
     <name>GameGridFrame</name>
     <message>
       <source>Compatibility</source>
-      <translation type="unfinished">Compatibility</translation>
+      <translation>相容性</translation>
     </message>
   </context>
   <context>
@@ -1436,7 +1436,35 @@ This game has a separate update/patch folder. Only the base game will be archive
     </message>
     <message>
       <source>Launch without patches</source>
-      <translation type="unfinished">Launch without patches</translation>
+      <translation>不套用修補程式情況下啟動</translation>
+    </message>
+    <message>
+      <source>Network &amp;Host Overrides</source>
+      <translation>網路與主機覆寫</translation>
+    </message>
+    <message>
+      <source>&amp;Edit...</source>
+      <translation>&amp;編輯...</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;從 shad-net 下載</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>取代本機覆寫？</translation>
+    </message>
+    <message>
+      <source>%1 has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>%1 包含你自行編輯的主機覆寫設定。是否要將其替換為 shad-net 上發佈的版本？</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>下載失敗</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>網路主機覆寫</translation>
     </message>
   </context>
   <context>
@@ -1460,6 +1488,316 @@ This game has a separate update/patch folder. Only the base game will be archive
     <message>
       <source>Keybindings</source>
       <translation>按鍵連結</translation>
+    </message>
+  </context>
+  <context>
+    <name>HostOverridesDialog</name>
+    <message>
+      <source>&apos;%1&apos; is not a valid title id.</source>
+      <translation>&apos;%1&apos;不是有效的標題 ID。</translation>
+    </message>
+    <message>
+      <source>%1 already has locally edited host overrides; they were left unchanged.</source>
+      <translation>%1 已包含本機編輯的主機覆寫設定；這些設定未經變更。</translation>
+    </message>
+    <message>
+      <source>No host overrides are published for %1 yet.</source>
+      <translation>尚未針對 %1 發佈任何主機覆寫設定。</translation>
+    </message>
+    <message>
+      <source>Download failed: %1</source>
+      <translation>下載失敗：%1</translation>
+    </message>
+    <message>
+      <source>Download failed: unexpected HTTP status %1.</source>
+      <translation>下載失敗：未預期的 HTTP 狀態 %1。</translation>
+    </message>
+    <message>
+      <source>The published file is too large (%1 bytes).</source>
+      <translation>發佈的檔案太大（%1 位元組）。</translation>
+    </message>
+    <message>
+      <source>The published file is not a JSON object.</source>
+      <translation>發佈的檔案並非 JSON 物件。</translation>
+    </message>
+    <message>
+      <source>The published file is not valid JSON.</source>
+      <translation>發佈的檔案並非有效的 JSON。</translation>
+    </message>
+    <message>
+      <source>Could not write %1</source>
+      <translation>無法寫入 %1</translation>
+    </message>
+    <message>
+      <source>Downloaded host overrides for %1.</source>
+      <translation>已下載 %1 的主機覆寫設定。</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1</source>
+      <translation>網路主機覆寫 - %1</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides - %1 (%2)</source>
+      <translation>網路主機覆寫 - %1 (%2)</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>網路主機覆寫</translation>
+    </message>
+    <message>
+      <source>Redirect a game&apos;s network requests to a different server (for example a local private server). Each row maps a &lt;b&gt;match&lt;/b&gt; to a &lt;b&gt;redirect target&lt;/b&gt;. Matches are tried most-specific first:&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt; (catch-all)&lt;br&gt;Targets look like &lt;tt&gt;host&lt;/tt&gt;, &lt;tt&gt;host:port&lt;/tt&gt;, or &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;. Unchecked rows are saved but ignored by the emulator.</source>
+      <translation>將遊戲的網路請求重新導向至其他伺服器（例如本機私服）。每一列設定都將一個&lt;b&gt;比對條件&lt;/b&gt;對應至一個&lt;b&gt;重新導向目標&lt;/b&gt;。系統會優先嘗試最精確的比對條件：&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;tt&gt;host&lt;/tt&gt; &amp;middot; &lt;tt&gt;host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;scheme://host:port&lt;/tt&gt; &amp;middot; &lt;tt&gt;*&lt;/tt&gt;（通用比對）&lt;br&gt;目標格式可為 &lt;tt&gt;host&lt;/tt&gt;、&lt;tt&gt;host:port&lt;/tt&gt; 或 &lt;tt&gt;http(s)://host[:port]&lt;/tt&gt;。未勾選的列仍會被儲存，但模擬器將會忽略它們。</translation>
+    </message>
+    <message>
+      <source>To set or download overrides for a single game, right-click it in the game list and choose &lt;b&gt;Network Host Overrides&lt;/b&gt;.</source>
+      <translation>若要針對單一遊戲去設定或下載覆寫項目，請在遊戲列表中對該遊戲按一下滑鼠右鍵，並選擇「&lt;b&gt;網路主機覆寫&lt;/b&gt;」。</translation>
+    </message>
+    <message>
+      <source>These overrides apply only to this game and replace the global list while it runs. Use &lt;b&gt;Download from shad-net&lt;/b&gt; to get the overrides published for this game at &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;. Saving an empty list removes the per-game file, so the global list is used again.</source>
+      <translation>這些覆寫設定僅適用於本遊戲，並在遊戲執行期間會取代全域列表。請使用「&lt;b&gt;從 shad-net 下載&lt;/b&gt;」功能，取得發佈於 &lt;a href=&quot;%1&quot;&gt;shad-net/http_host_overrides&lt;/a&gt;、專為本遊戲提供的覆寫設定。若儲存為空列表，將會移除該遊戲專屬的設定檔，並恢復使用全域列表。</translation>
+    </message>
+    <message>
+      <source>Enabled</source>
+      <translation>已啟用</translation>
+    </message>
+    <message>
+      <source>Match (host / endpoint)</source>
+      <translation>對比（主機 / 端點）</translation>
+    </message>
+    <message>
+      <source>Redirect to</source>
+      <translation>重新導向至</translation>
+    </message>
+    <message>
+      <source>&amp;Add</source>
+      <translation>&amp;新增</translation>
+    </message>
+    <message>
+      <source>Add &amp;catch-all</source>
+      <translation>新增 &amp;通用比對</translation>
+    </message>
+    <message>
+      <source>&amp;Remove</source>
+      <translation>&amp;移除</translation>
+    </message>
+    <message>
+      <source>&amp;Import...</source>
+      <translation>&amp;匯入…</translation>
+    </message>
+    <message>
+      <source>&amp;Export...</source>
+      <translation>&amp;匯出...
+</translation>
+    </message>
+    <message>
+      <source>File: %1</source>
+      <translation>檔案：%1</translation>
+    </message>
+    <message>
+      <source>Open Folder</source>
+      <translation>開啟資料夾</translation>
+    </message>
+    <message>
+      <source>&amp;Download from shad-net</source>
+      <translation>&amp;從 shad-net 下載</translation>
+    </message>
+    <message>
+      <source>Catch-all exists</source>
+      <translation>已存在通用比對</translation>
+    </message>
+    <message>
+      <source>A catch-all (*) row already exists.</source>
+      <translation>已存在通用比封 (*) 列。</translation>
+    </message>
+    <message>
+      <source>Import Host Overrides</source>
+      <translation>匯入主機覆寫</translation>
+    </message>
+    <message>
+      <source>JSON Files (*.json);;All Files (*)</source>
+      <translation>JSON 檔案 (*.json);;所有檔案 (*)</translation>
+    </message>
+    <message>
+      <source>Import failed</source>
+      <translation>匯入失敗</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file.</source>
+      <translation>無法開啟所選檔案。</translation>
+    </message>
+    <message>
+      <source>Parse error</source>
+      <translation>解析錯誤</translation>
+    </message>
+    <message>
+      <source>The selected file could not be parsed as JSON.</source>
+      <translation>選取的檔案無法解析為JSON。</translation>
+    </message>
+    <message>
+      <source>Format error</source>
+      <translation>格式錯誤</translation>
+    </message>
+    <message>
+      <source>The selected file must be a JSON object mapping match keys to redirect targets, like host_overrides.json.</source>
+      <translation>所選檔案必須為一個 JSON 物件，將比對鍵值對應到重新導向目標，例如 host_overrides.json。</translation>
+    </message>
+    <message>
+      <source>Nothing to import</source>
+      <translation>沒有可匯入的內容</translation>
+    </message>
+    <message>
+      <source>The selected file doesn&apos;t contain any valid entries.</source>
+      <translation>所選檔案不包含任何有效的項目。</translation>
+    </message>
+    <message>
+      <source>Found %1 entry/entries in the selected file.
+
+Replace the current list entirely, or append these entries to it (entries whose match already exists in the list will be skipped)?</source>
+      <translation>在選取的檔案中找到 %1 個項目。
+
+要完全取代目前的列表，還是將這些項目附加到列表中（若列表中已有相符項目，則會略過）？</translation>
+    </message>
+    <message>
+      <source>Replace All</source>
+      <translation>全部取代</translation>
+    </message>
+    <message>
+      <source>Append</source>
+      <translation>附加</translation>
+    </message>
+    <message>
+      <source>Import complete</source>
+      <translation>匯入完成</translation>
+    </message>
+    <message>
+      <source>Replaced the list with %1 imported entry/entries.</source>
+      <translation>已將列表替換為 %1 個匯入的項目。</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries. Skipped %2 already in the list.</source>
+      <translation>已新增 %1 個項目。已略過列表中的 %2 個既有項目。</translation>
+    </message>
+    <message>
+      <source>Added %1 new entry/entries.</source>
+      <translation>已新增 %1 個項目。</translation>
+    </message>
+    <message>
+      <source>Cannot export</source>
+      <translation>無法匯出</translation>
+    </message>
+    <message>
+      <source>Please fix the following before exporting:
+
+%1</source>
+      <translation>請在匯出前先修正以下內容：
+
+%1</translation>
+    </message>
+    <message>
+      <source>Nothing to export</source>
+      <translation>沒有可匯出的內容</translation>
+    </message>
+    <message>
+      <source>The list doesn&apos;t have any entries yet.</source>
+      <translation>列表中尚未有任何項目。</translation>
+    </message>
+    <message>
+      <source>Export Host Overrides</source>
+      <translation>匯出主機覆寫</translation>
+    </message>
+    <message>
+      <source>Export failed</source>
+      <translation>匯出失敗</translation>
+    </message>
+    <message>
+      <source>Could not open the selected file for writing.</source>
+      <translation>無法開啟所選檔案以進行寫入。</translation>
+    </message>
+    <message>
+      <source>An error occurred while writing.</source>
+      <translation>發生錯誤，無法寫入。</translation>
+    </message>
+    <message>
+      <source>Export complete</source>
+      <translation>匯出完成</translation>
+    </message>
+    <message>
+      <source>Exported %1 entry/entries.</source>
+      <translation>已匯出 %1 個項目。</translation>
+    </message>
+    <message>
+      <source>No per-game file yet: this game uses the global host overrides.</source>
+      <translation>未有個別遊戲的檔案：這款遊戲使用全域主機覆寫。</translation>
+    </message>
+    <message>
+      <source>Source: downloaded from shad-net. The emulator may refresh it automatically; saving edits makes it local.</source>
+      <translation>來源：從 shad-net 下載。模擬器可能會自動更新它；儲存修改會儲存在本機。</translation>
+    </message>
+    <message>
+      <source>Source: local file (edited by you). It is never replaced automatically.</source>
+      <translation>來源：本機檔案（你編輯過）。它不會自動替換。</translation>
+    </message>
+    <message>
+      <source>The existing host_overrides.json could not be parsed. Starting with an empty list; saving will overwrite the file.</source>
+      <translation>現有的 host_overrides.json 無法解析。將以空列表開始，儲存將會覆寫該檔案。</translation>
+    </message>
+    <message>
+      <source>host_overrides.json must be a JSON object. Starting empty.</source>
+      <translation>host_overrides.json 必須是一個 JSON 物件。 初始時為空白的。</translation>
+    </message>
+    <message>
+      <source>Cannot save</source>
+      <translation>無法儲存</translation>
+    </message>
+    <message>
+      <source>Please fix the following before saving:
+
+%1</source>
+      <translation>請在儲存之前先修正以下內容：
+
+%1</translation>
+    </message>
+    <message>
+      <source>Save failed</source>
+      <translation>儲存失敗</translation>
+    </message>
+    <message>
+      <source>Could not open the file for writing:
+%1</source>
+      <translation>無法開啟檔案以進行寫入：
+%1</translation>
+    </message>
+    <message>
+      <source>Replace local overrides?</source>
+      <translation>取代本機覆寫？</translation>
+    </message>
+    <message>
+      <source>This game has host overrides you edited yourself. Replace them with the version published on shad-net?</source>
+      <translation>這個遊戲已被你編輯了主機覆蓋，要將它們替換成在 shad-net 上發佈的版本嗎？</translation>
+    </message>
+    <message>
+      <source>Downloading...</source>
+      <translation>正在下載...</translation>
+    </message>
+    <message>
+      <source>Download complete</source>
+      <translation>下載完成</translation>
+    </message>
+    <message>
+      <source>%1
+
+Loaded %2 entry/entries.</source>
+      <translation>%1
+
+已載入 %2 個項目。</translation>
+    </message>
+    <message>
+      <source>Nothing to download</source>
+      <translation>沒有可下載的內容</translation>
+    </message>
+    <message>
+      <source>Download failed</source>
+      <translation>下載失敗</translation>
     </message>
   </context>
   <context>
@@ -2219,7 +2557,15 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Show Serial in Grid View</source>
-      <translation type="unfinished">Show Serial in Grid View</translation>
+      <translation>顯示序列資料於網格檢視</translation>
+    </message>
+    <message>
+      <source>Network Host Overrides</source>
+      <translation>網路主機覆寫</translation>
+    </message>
+    <message>
+      <source>Redirect game network traffic to another server</source>
+      <translation>將遊戲網路流量重新導向另一個伺服器</translation>
     </message>
   </context>
   <context>
@@ -2246,15 +2592,55 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>英文與主機語言</translation>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation type="unfinished">%1 languages selected</translation>
+      <translation>已選取 %1 個語言</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
-      <translation type="unfinished">Text Input Languages</translation>
+      <translation>文字輸入語言</translation>
+    </message>
+    <message>
+      <source>Redirect target is empty.</source>
+      <translation>重新導向目標為空白的。</translation>
+    </message>
+    <message>
+      <source>Target scheme must be http or https.</source>
+      <translation>目標協議必須是 http 或 https。</translation>
+    </message>
+    <message>
+      <source>Redirect target has no host.</source>
+      <translation>重新導向目標沒有主機。</translation>
+    </message>
+    <message>
+      <source>Port must be a number between 1 and 65535.</source>
+      <translation>連接埠必須是介於 1 和 65535 之間的數字。</translation>
+    </message>
+    <message>
+      <source>Match host is empty.</source>
+      <translation>比對主機為空白的。</translation>
+    </message>
+    <message>
+      <source>Match scheme must be http or https (or omit it).</source>
+      <translation>比對協議必須為 http 或 https（亦可省略）。</translation>
+    </message>
+    <message>
+      <source>Match has no host.</source>
+      <translation>比對方沒有主機。</translation>
+    </message>
+    <message>
+      <source>Match port must be a number between 1 and 65535.</source>
+      <translation>比對連接埠必須是介於 1 和 65535 之間的數字。</translation>
+    </message>
+    <message>
+      <source>Row %1: %2</source>
+      <translation>列 %1：%2</translation>
+    </message>
+    <message>
+      <source>Row %1: duplicate entry for &apos;%2&apos;.</source>
+      <translation>第 %1 列：為&apos;%2&apos;的重複項目。</translation>
     </message>
   </context>
   <context>
@@ -3217,87 +3603,87 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</source>
-      <translation type="unfinished">Display Mode:\nWindowed: Runs the game in a resizable window.\nFullscreen: Exclusive fullscreen at the display&apos;s current video mode.\nFullscreen (Borderless): Borderless fullscreen window at the desktop resolution.</translation>
+      <translation>顯示模式:\n視窗模式：以可調整大小的視窗執行遊戲。\n全螢幕模式：在顯示器目前影像模式下以獨佔全螢幕方式執行。\n無邊框全螢幕模式：在桌面解析度下以無邊框全螢幕視窗方式執行。</translation>
     </message>
     <message>
       <source>FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</source>
-      <translation type="unfinished">FSR Settings:\nFSR upscales the game&apos;s image to the size of the window and RCAS sharpens the result.\nThey only have an effect while the window is larger than the game&apos;s resolution.</translation>
+      <translation>FSR 設定:\nFSR 將遊戲圖像調整至視窗大小，RCAS 則會使最終呈現的圖像更銳利。\n它們只會在視窗大小超過遊戲解析度時才會生效。</translation>
     </message>
     <message>
       <source>Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</source>
-      <translation type="unfinished">Enable FSR:\nUpscales the game&apos;s image to the size of the window with FidelityFX Super Resolution.\nIt is skipped when the game&apos;s resolution is already as large as the window.</translation>
+      <translation>啟用 FSR：\n將遊戲圖像調整至視窗大小，利用 FidelityFX 超高解析度技術放大畫面。若遊戲解析度已等於視窗大小，則會略過此功能。</translation>
     </message>
     <message>
       <source>Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</source>
-      <translation type="unfinished">Enable RCAS (sharpening):\nSharpens the image after FSR upscaling.\nIt only applies while FSR is enabled and active.</translation>
+      <translation>啟用 RCAS (銳化)：\n圖像放大後會將圖像銳利化。\n只有在啟用 FSR 時才會生效。</translation>
     </message>
     <message>
       <source>RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</source>
-      <translation type="unfinished">RCAS Attenuation:\nControls how strongly RCAS sharpens, from 0 to 3. 0 is the sharpest and each +1 halves the sharpness.\nThe default is 0.25.</translation>
+      <translation>RCAS 衰減：\n控制 RCAS 的銳利程度，範圍從 0 到 3。 0 最銳利，每次 +1 將銳利度減半。\n預設值為 0.25。</translation>
     </message>
     <message>
       <source>Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</source>
-      <translation type="unfinished">Audio Backend:\nChooses the library used to play game audio, SDL or OpenAL.\nThe audio device lists change with the backend.</translation>
+      <translation>音訊後端:\n選擇用於播放遊戲音訊的程式庫， SDL 或 OpenAL。\n後端變更會影響音訊裝置列表。</translation>
     </message>
     <message>
       <source>Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</source>
-      <translation type="unfinished">Audio Device (general):\nThe device the game&apos;s main audio is played on.\nDefault Device uses the system default.</translation>
+      <translation>音訊裝置（一般）：\n遊戲主要音訊播放的裝置。\n預設裝置會使用系統預設的裝置。</translation>
     </message>
     <message>
       <source>Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</source>
-      <translation type="unfinished">Audio Device (DS4 speaker):\nThe device used for audio the game sends to the controller speaker.\nIf it is the same device as the general one, that audio is mixed with the main audio.</translation>
+      <translation>音訊裝置 (DS4 喇叭)：\n遊戲發送的音訊傳給控掣器喇叭所使用的裝置。\n若該裝置與一般裝置相同，則該音訊會與主要音訊混合。</translation>
     </message>
     <message>
       <source>Text Input (IME)</source>
-      <translation type="unfinished">Text Input (IME)</translation>
+      <translation>文字輸入 (輸入法)</translation>
     </message>
     <message>
       <source>Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>請直接使用電腦鍵盤輸入。遊戲可能會停用外部鍵盤輸入。</translation>
     </message>
     <message>
       <source>Direct Input</source>
-      <translation type="unfinished">Direct Input</translation>
+      <translation>直接輸入</translation>
     </message>
     <message>
       <source>English and console language</source>
-      <translation type="unfinished">English and console language</translation>
+      <translation>英文與主機語言</translation>
     </message>
     <message>
       <source>Select languages...</source>
-      <translation type="unfinished">Select languages...</translation>
+      <translation>選取語言…</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path</translation>
+      <translation>PS4 輸入法詞典路徑</translation>
     </message>
     <message>
       <source>Use English and the console language</source>
-      <translation type="unfinished">Use English and the console language</translation>
+      <translation>使用英文與主機語言</translation>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation type="unfinished">Select the IME dictionary folder</translation>
+      <translation>選取輸入法詞典資料夾</translation>
     </message>
     <message>
       <source>Direct Input:
 Type directly using a PC keyboard. Games can disable external keyboard input.</source>
-      <translation type="unfinished">Direct Input:
-Type directly using a PC keyboard. Games can disable external keyboard input.</translation>
+      <translation>直接輸入：
+使用電腦鍵盤直接輸入。遊戲可能會停用外部鍵盤輸入。</translation>
     </message>
     <message>
       <source>Text Input Languages:
 Select the keyboards available for text entry. Games can restrict these languages or request a different set.</source>
-      <translation type="unfinished">Text Input Languages:
-Select the keyboards available for text entry. Games can restrict these languages or request a different set.</translation>
+      <translation>文字輸入語言：
+選取可用的鍵盤，用於文字輸入。遊戲可能會限制這些語言，或者要求使用不同的鍵盤集。</translation>
     </message>
     <message>
       <source>PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</source>
-      <translation type="unfinished">PS4 IME Dictionaries Path:\nThe folder containing the console IME dictionaries. Select preinst/priv/ime/dic from your console dump.</translation>
+      <translation>PS4 輸入法辭典路徑：\n包含主機輸入法辭典的資料夾。請從你的主機傾印備份中選取preinst/priv/ime/dic。</translation>
     </message>
     <message>
       <source>Browse:\nBrowse for a folder to set as the IME dictionaries path.</source>
-      <translation type="unfinished">Browse:\nBrowse for a folder to set as the IME dictionaries path.</translation>
+      <translation>瀏覽：\n選取要設定為存放輸入法詞典的資料夾路徑。</translation>
     </message>
   </context>
   <context>
@@ -3545,15 +3931,15 @@ Select the keyboards available for text entry. Games can restrict these language
     </message>
     <message>
       <source>Text Input Languages...</source>
-      <translation type="unfinished">Text Input Languages...</translation>
+      <translation>文字輸入語言...</translation>
     </message>
     <message>
       <source>Use default input languages</source>
-      <translation type="unfinished">Use default input languages</translation>
+      <translation>使用預設輸入語言</translation>
     </message>
     <message>
       <source>Text Input Languages - %1</source>
-      <translation type="unfinished">Text Input Languages - %1</translation>
+      <translation>文字輸入語言 - %1</translation>
     </message>
   </context>
   <context>
@@ -3605,10 +3991,6 @@ Select the keyboards available for text entry. Games can restrict these language
     <message>
       <source>Download</source>
       <translation>下載</translation>
-    </message>
-    <message>
-      <source>Check for Pre-release updates at startup</source>
-      <translation>啟動時檢查預覽版更新</translation>
     </message>
     <message>
       <source>Check for Pre-release Updates</source>
@@ -3818,6 +4200,38 @@ Select the keyboards available for text entry. Games can restrict these language
     <message>
       <source>Downloading Pre-release (Nightly), please wait...</source>
       <translation>正在下載預覽版 (Nightly)，請稍候....</translation>
+    </message>
+    <message>
+      <source>Check for Pre-release and Canary updates at startup</source>
+      <translation>啟動時檢查預覽版及Canary版更新</translation>
+    </message>
+    <message>
+      <source>Check for Canary Updates</source>
+      <translation>檢查Canary版更新</translation>
+    </message>
+    <message>
+      <source>No canary builds found.</source>
+      <translation>未找到Canary版本。</translation>
+    </message>
+    <message>
+      <source>You already have the latest canary version.</source>
+      <translation>你已經擁有最新的Canary版本。</translation>
+    </message>
+    <message>
+      <source>Update Available (Canary)</source>
+      <translation>有更新可用（Canary版本）</translation>
+    </message>
+    <message>
+      <source>No release notes.</source>
+      <translation>沒有發行說明。</translation>
+    </message>
+    <message>
+      <source>Downloading %1, please wait...</source>
+      <translation>正在下載 %1，請稍候…</translation>
+    </message>
+    <message>
+      <source>Canary updated successfully</source>
+      <translation>已成功更新Canary版本</translation>
     </message>
   </context>
   <context>
