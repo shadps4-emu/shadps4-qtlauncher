@@ -3668,7 +3668,7 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>Select the IME dictionary folder</source>
-      <translation>Välj mappen IME</translation>
+      <translation>Välj mappen med IME-ordboken</translation>
     </message>
     <message>
       <source>Direct Input:
