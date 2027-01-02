@@ -2601,7 +2601,7 @@ Folders processed: %1</source>
     </message>
     <message>
       <source>%1 languages selected</source>
-      <translation>%1 - språk valda</translation>
+      <translation>%1 språk valda</translation>
     </message>
     <message>
       <source>Text Input Languages</source>
