@@ -1,6 +1,8 @@
 // SPDX-FileCopyrightText: Copyright 2024-2026 shadPS4 Emulator Project
 // SPDX-License-Identifier: GPL-2.0-or-later
 
+#include <charconv>
+
 #include "common/aes.h"
 #include "common/key_manager.h"
 #include "common/logging/log.h"
@@ -42,6 +44,18 @@ static void hexToBytes(const char* hex, unsigned char* dst) {
     }
 }
 
+static bool TryParseTrophyIndex(const std::filesystem::path& path, int& out_index) {
+    const std::string filename = path.filename().string();
+    // standard filename: trophyXX.trp
+    if (filename.size() < 8 || !filename.starts_with("trophy")) {
+        return false;
+    }
+    const char* begin = filename.data() + 6;
+    const char* end = begin + 2;
+    auto [ptr, ec] = std::from_chars(begin, end, out_index);
+    return ec == std::errc{} && ptr == end;
+}
+
 bool TRP::Extract(const std::filesystem::path& trophyPath, int index, std::string npCommId,
                   const std::filesystem::path& outputPath, bool mergeBasePath) {
     std::filesystem::path trophyDir = trophyPath / "sce_sys/trophy";
@@ -60,8 +74,12 @@ bool TRP::Extract(const std::filesystem::path& trophyPath, int index, std::strin
         if (std::filesystem::exists(trophyDir)) {
             for (const auto& entry : std::filesystem::directory_iterator(trophyDir)) {
                 if (entry.is_regular_file() && entry.path().extension() == ".trp") {
-                    // standard filename: trophyXX.trp
-                    int fileIndex = std::stoi(entry.path().filename().string().substr(6, 2));
+                    int fileIndex = 0;
+                    if (!TryParseTrophyIndex(entry.path(), fileIndex)) {
+                        LOG_WARNING(Common_Filesystem, "Skipping unexpected trophy filename: {}",
+                                    entry.path().filename().string());
+                        continue;
+                    }
                     trophyFileMap.insert({fileIndex, entry.path()});
                 }
             }
@@ -77,10 +95,14 @@ bool TRP::Extract(const std::filesystem::path& trophyPath, int index, std::strin
         if (std::filesystem::exists(trophyBaseDir)) {
             for (const auto& entry : std::filesystem::directory_iterator(trophyBaseDir)) {
                 if (entry.is_regular_file() && entry.path().extension() == ".trp") {
-                    // standard filename: trophyXX.trp
-                    bool skip = false;
-                    int fileIndex = std::stoi(entry.path().filename().string().substr(6, 2));
+                    int fileIndex = 0;
+                    if (!TryParseTrophyIndex(entry.path(), fileIndex)) {
+                        LOG_WARNING(Common_Filesystem, "Skipping unexpected trophy filename: {}",
+                                    entry.path().filename().string());
+                        continue;
+                    }
 
+                    bool skip = false;
                     // file already mapped
                     for (auto const& [key, value] : trophyFileMap) {
                         if (key == fileIndex) {
@@ -100,6 +122,12 @@ bool TRP::Extract(const std::filesystem::path& trophyPath, int index, std::strin
             trpFiles.push_back(value);
         }
     } else {
+        if (!std::filesystem::exists(trophyDir)) {
+            LOG_WARNING(Common_Filesystem, "Trophy directory doesn't exist: {}",
+                        trophyDir.string());
+            return false;
+        }
+
         for (const auto& entry : std::filesystem::directory_iterator(trophyDir)) {
             if (entry.is_regular_file() && entry.path().extension() == ".trp") {
                 trpFiles.push_back(entry.path());
